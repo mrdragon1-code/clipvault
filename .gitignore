@@ -1,0 +1,6 @@
+bin/
+obj/
+core/target/
+*.user
+.vs/
+installer/Output/

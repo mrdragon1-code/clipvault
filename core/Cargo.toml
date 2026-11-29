@@ -1,0 +1,10 @@
+[workspace]
+resolver = "3"
+members = ["clipvault_core", "clipvault_ffi"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "unwind"
+strip = true

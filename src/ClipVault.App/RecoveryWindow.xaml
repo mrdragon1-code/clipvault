@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="ClipVault.App.RecoveryWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="ClipVault">
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+    <StackPanel Padding="32" Spacing="12" MaxWidth="520" HorizontalAlignment="Left">
+        <TextBlock Text="Non riesco ad aprire la cronologia" Style="{StaticResource SubtitleTextBlockStyle}" />
+        <TextBlock TextWrapping="Wrap"
+                   Text="La chiave di questo account Windows non apre l'archivio cifrato. Succede se il file arriva da un altro PC o account, oppure se è danneggiato." />
+        <TextBlock TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                   Text="Puoi ricominciare con un archivio vuoto. I file attuali non vengono cancellati: li sposto accanto con il suffisso .unreadable." />
+        <StackPanel Orientation="Horizontal" Spacing="8" Margin="0,8,0,0">
+            <Button Content="Ricomincia con un archivio vuoto" Style="{StaticResource AccentButtonStyle}" Click="OnReset" />
+            <Button Content="Esci" Click="OnExit" />
+        </StackPanel>
+        <TextBlock x:Name="Error" TextWrapping="Wrap" Visibility="Collapsed"
+                   Foreground="{ThemeResource SystemFillColorCriticalBrush}" />
+    </StackPanel>
+</Window>

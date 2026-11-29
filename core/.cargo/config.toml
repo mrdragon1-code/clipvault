@@ -1,0 +1,10 @@
+[build]
+target = "x86_64-pc-windows-msvc"
+
+[env]
+# OpenSSL (vendored for SQLCipher) needs a native Windows Perl, e.g. Strawberry Perl.
+PERL = { value = 'C:/Strawberry/perl/bin/perl.exe', force = false }
+
+[target.x86_64-pc-windows-msvc]
+# /ignore:4099: vendored OpenSSL ships no PDB; harmless.
+rustflags = ["-C", "target-feature=+crt-static", "-C", "link-arg=/ignore:4099"]

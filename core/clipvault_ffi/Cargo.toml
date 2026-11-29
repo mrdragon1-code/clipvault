@@ -1,0 +1,15 @@
+[package]
+name = "clipvault_ffi"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+clipvault_core = { path = "../clipvault_core" }
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3"
