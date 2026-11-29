@@ -27,6 +27,7 @@ public sealed partial class PopupWindow : Window
     private const int PageSize = 50;
     private static readonly System.Globalization.CultureInfo ItCulture = System.Globalization.CultureInfo.GetCultureInfo("it-IT");
     private const int WidthDip = 400, HeightDip = 540;
+    private const int DragBandDip = 12; // the empty padding above the search box
     private static readonly Tab[] TabOrder = [Tab.All, Tab.Text, Tab.Images, Tab.Videos, Tab.Files, Tab.Notes];
 
     private readonly ObservableCollection<ItemVm> _items = [];
@@ -54,6 +55,10 @@ public sealed partial class PopupWindow : Window
         presenter.SetBorderAndTitleBar(hasBorder: true, hasTitleBar: false);
         AppWindow.SetPresenter(presenter);
         AppWindow.IsShownInSwitchers = false;
+        AppWindow.Changed += (_, e) =>
+        {
+            if (e.DidSizeChange) UpdateDragBand();
+        };
         AppWindow.SetIcon(Path.Combine(AppContext.BaseDirectory, "Assets", "AppIcon.ico"));
         AppWindow.Closing += (_, e) =>
         {
@@ -171,6 +176,19 @@ public sealed partial class PopupWindow : Window
         int y = p.Y + h <= area.Y + area.Height ? p.Y : p.Y - h; // open upward near the bottom edge
         y = Math.Clamp(y, area.Y, area.Y + area.Height - h);
         AppWindow.MoveAndResize(new RectInt32(x, y, w, h));
+        UpdateDragBand();
+    }
+
+    /// <summary>
+    /// Lets the empty band at the top be dragged like a title bar. The window has no title bar, so Windows
+    /// otherwise treats all of it as client area. The rectangle is in pixels, so it is refreshed whenever the
+    /// window size changes (dragging onto a monitor with another scale resizes it).
+    /// </summary>
+    private void UpdateDragBand()
+    {
+        double scale = GetDpiForWindow(_hwnd) / 96.0;
+        var band = new RectInt32(0, 0, AppWindow.ClientSize.Width, (int)(DragBandDip * scale));
+        InputNonClientPointerSource.GetForWindowId(AppWindow.Id).SetRegionRects(NonClientRegionKind.Caption, [band]);
     }
 
     // ---------- data ----------

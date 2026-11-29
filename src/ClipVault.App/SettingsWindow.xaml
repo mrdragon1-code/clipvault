@@ -37,10 +37,12 @@
                 <TextBlock Text="Generale" Style="{StaticResource Section}" />
                 <StackPanel Style="{StaticResource Card}">
                     <ToggleSwitch x:Name="StartWithWindows" Header="Avvia con Windows" Toggled="OnChanged" />
-                    <ToggleSwitch x:Name="DisableHistory" Header="Spegni la cronologia appunti di Windows"
-                                  Toggled="OnChanged" />
-                    <TextBlock Style="{StaticResource Hint}"
-                               Text="Evita due copie della cronologia. Il valore precedente torna com'era se spegni l'opzione o disinstalli." />
+                    <StackPanel Spacing="4">
+                        <ToggleSwitch x:Name="DisableHistory" Header="Spegni la cronologia appunti di Windows"
+                                      Toggled="OnChanged" />
+                        <TextBlock Style="{StaticResource Hint}"
+                                   Text="Evita due copie della cronologia. Il valore precedente torna com'era se spegni l'opzione o disinstalli." />
+                    </StackPanel>
                     <ToggleSwitch x:Name="Paused" Header="Metti in pausa la cattura" Toggled="OnChanged" />
                     <ComboBox x:Name="Theme" Header="Tema" SelectionChanged="OnThemeChanged" MinWidth="200">
                         <ComboBoxItem Content="Come Windows" Tag="system" />

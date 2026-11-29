@@ -49,7 +49,7 @@
                                 <ColumnDefinition Width="*" />
                                 <ColumnDefinition Width="Auto" />
                             </Grid.ColumnDefinitions>
-                            <Border Width="40" Height="40" CornerRadius="6"
+                            <Border Width="40" Height="40" CornerRadius="4"
                                     Background="{ThemeResource SubtleFillColorSecondaryBrush}">
                                 <Grid>
                                     <FontIcon Glyph="{x:Bind Glyph}" FontSize="16"
@@ -108,7 +108,7 @@
                 <ColumnDefinition Width="Auto" />
             </Grid.ColumnDefinitions>
             <TextBlock x:Name="Footer" VerticalAlignment="Center" Style="{StaticResource CaptionTextBlockStyle}"
-                       Foreground="{ThemeResource TextFillColorTertiaryBrush}" TextWrapping="NoWrap"
+                       Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="NoWrap"
                        TextTrimming="CharacterEllipsis" />
             <Button x:Name="NewNote" Grid.Column="1" Click="OnNewNote" Padding="8"
                     ToolTipService.ToolTip="Nuova nota (Ctrl+N)" AutomationProperties.Name="Nuova nota">
