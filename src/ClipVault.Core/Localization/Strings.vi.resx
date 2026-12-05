@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Mở ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Tạm dừng ghi lại</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Thoát</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, đã tạm dừng ghi lại</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, nhấn {1} để mở</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault không khởi động được. Hãy khởi động lại máy; nếu vẫn bị, hãy cài lại ứng dụng. Lịch sử đã mã hóa vẫn ở nguyên chỗ.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Không mở được lịch sử</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Khóa của tài khoản Windows này không mở được kho đã mã hóa. Điều này xảy ra khi tệp đến từ máy hoặc tài khoản khác, hoặc đã hỏng.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Bạn có thể bắt đầu lại với kho trống. Các tệp hiện tại không bị xóa: chúng được cất riêng với đuôi .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Bắt đầu với kho trống</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Thoát</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Không di chuyển được tệp. Hãy đóng các chương trình khác đang dùng chúng rồi thử lại.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Kho mới không mở được. Hãy khởi động lại máy và thử lại; nếu vẫn chưa được, hãy cài lại ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows không cho ClipVault dùng Win+V. Hãy thử lại hoặc khởi động lại ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} đã được ứng dụng khác dùng. Phím tắt trước đó vẫn hoạt động.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} đã được ứng dụng khác dùng. Hãy chọn phím khác trong Cài đặt.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Cài đặt</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Tìm kiếm</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Tìm trong lịch sử bảng tạm</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Tất cả</value></data>
+  <data name="TabText" xml:space="preserve"><value>Văn bản</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Hình ảnh</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Video</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Tệp</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Ghi chú</value></data>
+  <data name="ListName" xml:space="preserve"><value>Lịch sử bảng tạm</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Tiêu đề</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Văn bản</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Hủy</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Lưu ghi chú</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Ghi chú mới</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Ghi chú mới (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Tạo ghi chú</value></data>
+  <data name="KindText" xml:space="preserve"><value>Văn bản</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Liên kết</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Hình ảnh</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Tệp</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} tệp</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} video</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Ghi chú</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Hình ảnh {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(trống)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, đã ghim</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Đã ghim</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>vừa xong</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} phút trước</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>hôm qua {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Hết hạn: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} ngày</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} giờ</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} phút</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Không có kết quả cho “{0}”</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Lọc bằng app:tên, type:image, today, yesterday hoặc date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Chưa có ghi chú</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Ghi chú được giữ cho đến khi bạn xóa</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Không có gì để hiện</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Đang tạm dừng ghi lại. Bật lại từ menu của biểu tượng ở khay hệ thống.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Sao chép gì đó bằng Ctrl+C và bạn sẽ thấy ở đây</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Đã tạm dừng ghi lại</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Mục: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>dán</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>chỉ văn bản</value></data>
+  <data name="HintSave" xml:space="preserve"><value>lưu</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>hủy</value></data>
+  <data name="Paste" xml:space="preserve"><value>Dán</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Dán dưới dạng văn bản thuần</value></data>
+  <data name="Pin" xml:space="preserve"><value>Ghim</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Bỏ ghim</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Sửa ghi chú</value></data>
+  <data name="Delete" xml:space="preserve"><value>Xóa</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Thời hạn</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Sau 1 giờ</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Sau 1 ngày</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>Sau 7 ngày</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Không bao giờ (ghim)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Quy tắc chung</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Thao tác khác</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>Cài đặt ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Chung</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Giao diện</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Ghi lại</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Quyền riêng tư</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Thời hạn</value></data>
+  <data name="NavData" xml:space="preserve"><value>Dữ liệu</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Giới thiệu</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Khởi động cùng Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Tắt lịch sử bảng tạm của Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Tránh giữ lịch sử hai lần. Giá trị trước đó trở lại nếu bạn tắt mục này hoặc gỡ ứng dụng.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Phím tắt để mở</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Chọn ô rồi nhấn phím. Win+V thay cho phím của Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Nhấn phím ngay. Esc để hủy.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Dùng Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Dùng Ctrl, Alt hoặc Win cùng một chữ cái, chữ số hoặc phím F</value></data>
+  <data name="Language" xml:space="preserve"><value>Ngôn ngữ</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ClipVault sẽ khởi động lại để đổi ngôn ngữ</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Giống Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Chế độ</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Sáng</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Tối</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Tạm dừng ghi lại</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Khi tạm dừng, không gì bạn sao chép được lưu</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Lưu những gì</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Liên kết</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Tệp (chỉ giữ đường dẫn)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Video (chỉ đường dẫn, bản xem trước lấy từ Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Ảnh lớn nhất (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Ảnh lớn hơn sẽ không được lưu</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Dữ liệu nhạy cảm không lưu</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Nội dung khớp bị bỏ ngay và không bao giờ vào cơ sở dữ liệu. Bản sao được trình quản lý mật khẩu đánh dấu bí mật luôn bị bỏ qua.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Có thể là mật khẩu</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Mã truy cập (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>Khóa API và khóa riêng</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Số thẻ</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Bỏ qua ứng dụng nhạy cảm</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Không lưu gì sao chép từ các chương trình này</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Trình quản lý mật khẩu</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Ứng dụng xác thực</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Ví tiền mã hóa</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Tiện ích mở rộng chạy bên trong trình duyệt (ví dụ chrome.exe) nên không được nhận ra. Mục đã lưu vẫn còn.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Ứng dụng loại trừ khác</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Thêm chương trình mà bản sao không được lưu</value></data>
+  <data name="AppName" xml:space="preserve"><value>Tên chương trình</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Thêm ứng dụng</value></data>
+  <data name="Remove" xml:space="preserve"><value>Gỡ</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Nhập tên tệp của chương trình, ví dụ keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Số ngày tính từ lần dùng cuối. Quy tắc này không đụng đến mục đã ghim và ghi chú.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Không bao giờ</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 ngày</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 ngày</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 ngày</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 ngày</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 ngày</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Tùy chỉnh</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: số ngày</value></data>
+  <data name="Limits" xml:space="preserve"><value>Giới hạn</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Số mục tối đa</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Dung lượng tối đa (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 nghĩa là không giới hạn</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Đang dùng</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Mục</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Dung lượng</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} trên {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, không giới hạn</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Áp dụng quy tắc mới?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Số mục bị xóa ngay: {0}. Không thể khôi phục. Mục đã ghim và ghi chú vẫn còn.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Áp dụng và xóa</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Mục đã lưu: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Xóa lịch sử</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Xóa tất cả trừ mục đã ghim và ghi chú</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Xóa lịch sử?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Mọi mục bị xóa trừ mục đã ghim và ghi chú. Không thể hoàn tác.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Xóa mọi mục</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Cả mục đã ghim và ghi chú. Cài đặt được giữ.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Xóa mọi mục?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Mọi mục bị xóa, kể cả mục đã ghim và ghi chú. Không thể hoàn tác.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Mọi thứ ở lại trên máy này và được mã hóa. ClipVault không dùng mạng và không gửi dữ liệu.</value></data>
+  <data name="Version" xml:space="preserve"><value>Phiên bản {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Than chì</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Giấy</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Mực</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Rừng</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Đất nung</value></data>
+  <data name="Theme" xml:space="preserve"><value>Chủ đề</value></data>
+  <data name="Accent" xml:space="preserve"><value>Màu nhấn</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Theo chủ đề</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Chọn</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Áp dụng</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Dùng màu của chủ đề</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Nền</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Tự động</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Đặc</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Danh sách</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Thoáng</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Gọn</value></data>
+  <data name="Close" xml:space="preserve"><value>Đóng</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Xóa mọi dữ liệu</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Lịch sử, ghi chú, cài đặt, khóa mã hóa và nhật ký chẩn đoán bị xóa khỏi máy này. ClipVault khởi động lại như mới.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Xóa mọi dữ liệu?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Mục đã ghim và ghi chú cũng mất. Không thể hoàn tác.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Tôi hiểu rằng không thể khôi phục gì</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Xóa và khởi động lại</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault không xóa được hết dữ liệu. Hãy đóng các chương trình đang dùng thư mục của nó rồi chạy lại.</value></data>
+</root>

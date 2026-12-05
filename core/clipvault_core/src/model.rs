@@ -81,6 +81,39 @@ impl Tab {
     }
 }
 
+/// What the user chose for how long one item stays.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Expiry {
+    /// Follow the rule of its category.
+    Rule,
+    /// Keep until deleted: the same as pinning.
+    Never,
+    /// Delete at this instant (Unix ms).
+    At(i64),
+}
+
+impl Expiry {
+    /// ABI form: -1 rule, 0 never, positive an instant.
+    pub fn from_i64(v: i64) -> Option<Self> {
+        Some(match v {
+            -1 => Self::Rule,
+            0 => Self::Never,
+            t if t > 0 => Self::At(t),
+            _ => return None,
+        })
+    }
+}
+
+/// What is stored and visible right now.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct Stats {
+    pub items: u64,
+    /// Items that count toward the item limit: neither pinned nor notes.
+    pub counted: u64,
+    pub bytes: u64,
+}
+
 /// Metadata row for the list. Never contains full content or blobs.
 #[derive(Debug, Clone, Serialize)]
 #[serde(rename_all = "camelCase")]
@@ -99,6 +132,10 @@ pub struct ItemSummary {
     pub height: u32,
     pub size_bytes: u64,
     pub file_count: u32,
+    /// When it will be deleted because of its age (Unix ms); `None` if it will not.
+    pub expires_ms: Option<i64>,
+    /// That instant was chosen for this item instead of coming from its category.
+    pub expiry_set: bool,
 }
 
 #[derive(Debug, Clone, Serialize)]

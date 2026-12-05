@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Buka ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Jeda perekaman</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Keluar</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, perekaman dijeda</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, {1} untuk membuka</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault tidak dapat dimulai. Mulai ulang PC; jika terjadi lagi, pasang ulang aplikasi. Riwayat terenkripsi Anda tetap di tempatnya.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Riwayat tidak dapat dibuka</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Kunci akun Windows ini tidak membuka arsip terenkripsi. Ini terjadi bila berkas berasal dari PC atau akun lain, atau rusak.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Anda bisa mulai lagi dengan arsip kosong. Berkas yang ada tidak dihapus: disisihkan dengan akhiran .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Mulai dengan arsip kosong</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Keluar</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Berkas tidak dapat dipindahkan. Tutup program lain yang memakainya lalu coba lagi.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Arsip baru tidak terbuka. Mulai ulang PC lalu coba lagi; jika belum cukup, pasang ulang ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows tidak mengizinkan ClipVault mengambil Win+V. Coba lagi atau mulai ulang ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} sudah dipakai aplikasi lain. Pintasan sebelumnya tetap aktif.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} sudah dipakai aplikasi lain. Pilih yang lain di Pengaturan.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Pengaturan</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Cari</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Cari di riwayat papan klip</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Semua</value></data>
+  <data name="TabText" xml:space="preserve"><value>Teks</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Gambar</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Video</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Berkas</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Catatan</value></data>
+  <data name="ListName" xml:space="preserve"><value>Riwayat papan klip</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Judul</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Teks</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Batal</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Simpan catatan</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Catatan baru</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Catatan baru (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Buat catatan</value></data>
+  <data name="KindText" xml:space="preserve"><value>Teks</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Tautan</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Gambar</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Berkas</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} berkas</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} video</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Catatan</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Gambar {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(kosong)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, disematkan</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Disematkan</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>sekarang</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} mnt lalu</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>kemarin {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Kedaluwarsa: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} hr</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} jam</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} mnt</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Tidak ada hasil untuk “{0}”</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Saring dengan app:nama, type:image, today, yesterday atau date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Tidak ada catatan</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Catatan tetap ada sampai Anda menghapusnya</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Tidak ada yang ditampilkan</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Perekaman dijeda. Aktifkan lagi dari menu ikon di area notifikasi.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Salin sesuatu dengan Ctrl+C dan Anda akan menemukannya di sini</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Perekaman dijeda</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Item: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>tempel</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>teks polos</value></data>
+  <data name="HintSave" xml:space="preserve"><value>simpan</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>batal</value></data>
+  <data name="Paste" xml:space="preserve"><value>Tempel</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Tempel sebagai teks polos</value></data>
+  <data name="Pin" xml:space="preserve"><value>Sematkan</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Lepas sematan</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Edit catatan</value></data>
+  <data name="Delete" xml:space="preserve"><value>Hapus</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Masa berlaku</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Dalam 1 jam</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Dalam 1 hari</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>Dalam 7 hari</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Tidak pernah (sematkan)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Aturan umum</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Tindakan lain</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>Pengaturan ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Umum</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Tampilan</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Perekaman</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Privasi</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Masa berlaku</value></data>
+  <data name="NavData" xml:space="preserve"><value>Data</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Tentang</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Mulai bersama Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Matikan riwayat papan klip Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Agar riwayat tidak disimpan dua kali. Nilai sebelumnya kembali jika ini dimatikan atau aplikasi dicopot.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Pintasan untuk membuka</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Pilih kotaknya lalu tekan tombol. Win+V menggantikan milik Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Tekan tombol sekarang. Esc membatalkan.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Gunakan Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Gunakan Ctrl, Alt atau Win bersama huruf, angka atau tombol F</value></data>
+  <data name="Language" xml:space="preserve"><value>Bahasa</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ClipVault dimulai ulang untuk mengganti bahasa</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Sama seperti Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Mode</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Terang</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Gelap</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Jeda perekaman</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Selama dijeda, tidak ada salinan yang disimpan</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Yang disimpan</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Tautan</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Berkas (hanya jalurnya yang disimpan)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Video (hanya jalur, pratinjau berasal dari Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Gambar terbesar (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Gambar yang lebih besar tidak disimpan</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Data sensitif yang tidak disimpan</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Yang cocok langsung dibuang dan tidak pernah masuk basis data. Salinan yang ditandai rahasia oleh pengelola kata sandi selalu dilewati.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Kemungkinan kata sandi</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Token akses (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>Kunci API dan kunci privat</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Nomor kartu</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Lewati aplikasi sensitif</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Tidak ada salinan dari program ini yang disimpan</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Pengelola kata sandi</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Aplikasi autentikator</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Dompet kripto</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Ekstensi berjalan di dalam peramban (misalnya chrome.exe), jadi tidak dikenali. Item yang sudah tersimpan tetap ada.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Aplikasi lain yang dikecualikan</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Tambahkan program yang salinannya tidak boleh disimpan</value></data>
+  <data name="AppName" xml:space="preserve"><value>Nama program</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Tambah aplikasi</value></data>
+  <data name="Remove" xml:space="preserve"><value>Buang</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Tulis nama berkas program, misalnya keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Hari dihitung sejak terakhir dipakai. Aturan ini tidak menyentuh item tersemat dan catatan.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Tidak pernah</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 hari</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 hari</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 hari</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 hari</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 hari</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Khusus</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: hari</value></data>
+  <data name="Limits" xml:space="preserve"><value>Batas</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Item terbanyak</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Ruang terbesar (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 berarti tanpa batas</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Terpakai</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Item</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Ruang</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} dari {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, tanpa batas</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Terapkan aturan baru?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Item yang langsung dihapus: {0}. Tidak dapat dipulihkan. Item tersemat dan catatan tetap ada.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Terapkan dan hapus</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Item tersimpan: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Bersihkan riwayat</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Menghapus semua kecuali item tersemat dan catatan</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Bersihkan riwayat?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Semua item dihapus kecuali yang tersemat dan catatan. Ini tidak dapat dibatalkan.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Hapus semua item</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Termasuk yang tersemat dan catatan. Pengaturan tetap ada.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Hapus semua item?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Semua item dihapus, termasuk yang tersemat dan catatan. Ini tidak dapat dibatalkan.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Semuanya tetap di PC ini, terenkripsi. ClipVault tidak memakai jaringan dan tidak mengirim data.</value></data>
+  <data name="Version" xml:space="preserve"><value>Versi {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafit</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Kertas</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Tinta</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Hutan</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terakota</value></data>
+  <data name="Theme" xml:space="preserve"><value>Tema</value></data>
+  <data name="Accent" xml:space="preserve"><value>Warna aksen</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Dari tema</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Pilih</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Terapkan</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Pakai warna tema</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Latar belakang</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Otomatis</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Akrilik</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Polos</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Daftar</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Lega</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Rapat</value></data>
+  <data name="Close" xml:space="preserve"><value>Tutup</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Hapus semua data</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Riwayat, catatan, pengaturan, kunci enkripsi dan log diagnostik dihapus dari PC ini. ClipVault mulai lagi seperti baru.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Hapus semua data?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Item tersemat dan catatan juga hilang. Ini tidak dapat dibatalkan.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Saya paham tidak ada yang bisa dipulihkan</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Hapus dan mulai ulang</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault tidak dapat menghapus semua data. Tutup program yang memakai foldernya lalu jalankan lagi.</value></data>
+</root>

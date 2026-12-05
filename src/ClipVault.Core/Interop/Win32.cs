@@ -21,6 +21,8 @@ internal static unsafe partial class Win32
     public const uint WM_RBUTTONUP = 0x0205;
     public const uint WM_CONTEXTMENU = 0x007B;
 
+    public const uint MUI_LANGUAGE_NAME = 0x8;
+
     public const uint CF_UNICODETEXT = 13;
     public const uint CF_HDROP = 15;
     public const uint CF_DIB = 8;
@@ -49,8 +51,11 @@ internal static unsafe partial class Win32
     public const uint NIF_MESSAGE = 1, NIF_ICON = 2, NIF_TIP = 4, NIF_SHOWTIP = 0x80;
     public const uint NOTIFYICON_VERSION_4 = 4;
     public const uint MF_STRING = 0, MF_SEPARATOR = 0x800, MF_CHECKED = 0x8;
-    public const uint TPM_RIGHTBUTTON = 0x2, TPM_RETURNCMD = 0x100, TPM_NONOTIFY = 0x80;
+    public const uint TPM_RIGHTBUTTON = 0x2, TPM_RETURNCMD = 0x100, TPM_NONOTIFY = 0x80, TPM_LAYOUTRTL = 0x8000;
+    public const int GWL_EXSTYLE = -20;
+    public const nint WS_EX_LAYOUTRTL = 0x400000;
     public const uint IMAGE_ICON = 1, LR_LOADFROMFILE = 0x10, LR_DEFAULTSIZE = 0x40;
+    public const int SM_CXSMICON = 49;
 
     public delegate nint WndProc(nint hwnd, uint msg, nint wParam, nint lParam);
     public delegate nint HookProc(int code, nint wParam, nint lParam);
@@ -150,6 +155,10 @@ internal static unsafe partial class Win32
     public static partial bool UnregisterClassW(string className, nint instance);
     [LibraryImport("user32.dll", StringMarshalling = StringMarshalling.Utf16)]
     public static partial int MessageBoxW(nint owner, string text, string caption, uint type);
+    /// <summary><paramref name="languages"/> is a list of tags, each ended by a null.</summary>
+    [LibraryImport("kernel32.dll", StringMarshalling = StringMarshalling.Utf16)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    public static partial bool SetProcessPreferredUILanguages(uint flags, string languages, out uint count);
     [LibraryImport("user32.dll")] public static partial nint DefWindowProcW(nint hwnd, uint msg, nint wParam, nint lParam);
     [LibraryImport("user32.dll")] public static partial int GetMessageW(MSG* msg, nint hwnd, uint min, uint max);
     [LibraryImport("user32.dll")] [return: MarshalAs(UnmanagedType.Bool)] public static partial bool TranslateMessage(MSG* msg);
@@ -198,6 +207,9 @@ internal static unsafe partial class Win32
     [LibraryImport("user32.dll")] public static partial nint GetAncestor(nint hwnd, uint flags);
     [LibraryImport("kernel32.dll")] public static partial uint GetCurrentProcessId();
     [LibraryImport("user32.dll")] public static partial uint GetDpiForWindow(nint hwnd);
+    [LibraryImport("user32.dll")] public static partial nint GetWindowLongPtrW(nint hwnd, int index);
+    [LibraryImport("user32.dll")] public static partial nint SetWindowLongPtrW(nint hwnd, int index, nint value);
+    [LibraryImport("user32.dll")] public static partial int GetSystemMetricsForDpi(int index, uint dpi);
 
     // ----- keyboard -----
     [LibraryImport("user32.dll", SetLastError = true)] public static partial nint SetWindowsHookExW(int id, nint proc, nint module, uint threadId);

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>開啟 ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>暫停記錄</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>結束</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}，記錄已暫停</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}，按 {1} 開啟</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault 無法啟動。請重新啟動電腦；如果再次發生，請重新安裝應用程式。加密的歷程記錄會留在原處。</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>無法開啟歷程記錄</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>此 Windows 帳戶的金鑰無法開啟加密封存。當檔案來自另一台電腦或另一個帳戶，或檔案已損毀時就會這樣。</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>你可以用空白封存重新開始。現有檔案不會刪除：它們會加上 .unreadable 尾碼另行保存。</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>以空白封存開始</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>結束</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>無法移動檔案。請關閉正在使用這些檔案的其他程式後再試一次。</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>新封存無法開啟。請重新啟動電腦後再試；若仍不行，請重新安裝 ClipVault。</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows 不允許 ClipVault 使用 Win+V。請再試一次或重新啟動 ClipVault。</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} 已被其他應用程式使用。原本的快速鍵仍然有效。</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} 已被其他應用程式使用。請在設定中選擇其他快速鍵。</value></data>
+  <data name="Settings" xml:space="preserve"><value>設定</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>搜尋</value></data>
+  <data name="SearchName" xml:space="preserve"><value>搜尋剪貼簿歷程記錄</value></data>
+  <data name="TabAll" xml:space="preserve"><value>全部</value></data>
+  <data name="TabText" xml:space="preserve"><value>文字</value></data>
+  <data name="TabImages" xml:space="preserve"><value>圖片</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>影片</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>檔案</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>筆記</value></data>
+  <data name="ListName" xml:space="preserve"><value>剪貼簿歷程記錄</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>標題</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>內文</value></data>
+  <data name="Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>儲存筆記</value></data>
+  <data name="NewNote" xml:space="preserve"><value>新增筆記</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>新增筆記 (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>建立一則筆記</value></data>
+  <data name="KindText" xml:space="preserve"><value>文字</value></data>
+  <data name="KindLink" xml:space="preserve"><value>連結</value></data>
+  <data name="KindImage" xml:space="preserve"><value>圖片</value></data>
+  <data name="KindFile" xml:space="preserve"><value>檔案</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} 個檔案</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>影片</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} 部影片</value></data>
+  <data name="KindNote" xml:space="preserve"><value>筆記</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>圖片 {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>（空白）</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}：{1}，已釘選</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>已釘選</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>剛剛</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} 分鐘前</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>昨天 {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>到期：{0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} 天</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} 小時</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} 分鐘</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>找不到「{0}」的結果</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>可以用 app:名稱、type:image、today、yesterday 或 date:2026-11-28 篩選</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>沒有筆記</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>筆記會一直保留，直到你刪除</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>沒有可顯示的內容</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>記錄已暫停。請從通知區域圖示的功能表重新開啟</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>用 Ctrl+C 複製內容，就能在這裡找到</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>記錄已暫停</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>項目：{0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>貼上</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>純文字</value></data>
+  <data name="HintSave" xml:space="preserve"><value>儲存</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>取消</value></data>
+  <data name="Paste" xml:space="preserve"><value>貼上</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>以純文字貼上</value></data>
+  <data name="Pin" xml:space="preserve"><value>釘選</value></data>
+  <data name="Unpin" xml:space="preserve"><value>取消釘選</value></data>
+  <data name="EditNote" xml:space="preserve"><value>編輯筆記</value></data>
+  <data name="Delete" xml:space="preserve"><value>刪除</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>有效期限</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>1 小時後</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>1 天後</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>7 天後</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>永不到期（釘選）</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>通用規則</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>更多動作</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>ClipVault 設定</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>一般</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>外觀</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>記錄</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>隱私權</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>有效期限</value></data>
+  <data name="NavData" xml:space="preserve"><value>資料</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>關於</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>隨 Windows 啟動</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>關閉 Windows 剪貼簿歷程記錄</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>避免歷程記錄保存兩份。關閉此項或解除安裝後會恢復原本的值。</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>開啟快速鍵</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>選取方塊後按下按鍵。Win+V 會取代 Windows 內建的功能。</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>現在按下按鍵。按 Esc 取消。</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>使用 Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>請將 Ctrl、Alt 或 Win 與字母、數字或 F 鍵組合使用</value></data>
+  <data name="Language" xml:space="preserve"><value>語言</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>變更語言時 ClipVault 會重新啟動</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>跟隨 Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>模式</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>淺色</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>深色</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>暫停記錄</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>暫停期間不會儲存你複製的任何內容</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>儲存哪些內容</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>連結</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>檔案（只保留路徑）</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>影片（只保留路徑，預覽由 Windows 提供）</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>圖片大小上限 (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>超過上限的圖片不會儲存</value></data>
+  <data name="SecretData" xml:space="preserve"><value>不儲存的敏感資料</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>符合的內容會立即丟棄，絕不會進入資料庫。密碼管理員標示為機密的複製內容一律略過。</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>疑似密碼</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>存取權杖（JWT、Bearer）</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API 金鑰和私密金鑰</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>卡號</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>略過敏感應用程式</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>從這些程式複製的內容不會儲存</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>密碼管理員</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>驗證器</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>加密貨幣錢包</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>瀏覽器擴充功能在瀏覽器內執行（例如 chrome.exe），因此無法辨識。已儲存的項目會保留。</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>其他排除的應用程式</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>新增那些複製內容不應儲存的程式</value></data>
+  <data name="AppName" xml:space="preserve"><value>程式名稱</value></data>
+  <data name="AddApp" xml:space="preserve"><value>新增應用程式</value></data>
+  <data name="Remove" xml:space="preserve"><value>移除</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>請輸入程式的檔案名稱，例如 keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>天數從最後一次使用起算。這些規則不影響已釘選的項目和筆記。</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>永不到期</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 天</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 天</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 天</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 天</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 天</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>自訂</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}：天數</value></data>
+  <data name="Limits" xml:space="preserve"><value>上限</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>項目數上限</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>空間上限 (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 表示不限制</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>使用情形</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>項目</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>空間</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}，不限</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>要套用新規則嗎？</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>將立即刪除的項目：{0}。刪除後無法復原。已釘選的項目和筆記會保留。</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>套用並刪除</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>已儲存項目：{0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>清除歷程記錄</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>刪除已釘選項目和筆記以外的所有內容</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>要清除歷程記錄嗎？</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>除了已釘選項目和筆記，所有項目都會刪除。此動作無法復原。</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>刪除所有項目</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>包含已釘選項目和筆記。設定會保留。</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>要刪除所有項目嗎？</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>所有項目都會刪除，包含已釘選項目和筆記。此動作無法復原。</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>所有內容都加密保存在這台電腦上。ClipVault 不使用網路，也不傳送任何資料。</value></data>
+  <data name="Version" xml:space="preserve"><value>版本 {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>石墨</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>紙張</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>墨水</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>森林</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>陶土</value></data>
+  <data name="Theme" xml:space="preserve"><value>佈景主題</value></data>
+  <data name="Accent" xml:space="preserve"><value>輔色</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>跟隨佈景主題</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>選擇</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>套用</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>使用佈景主題色彩</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>背景</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>自動</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>壓克力</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>純色</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>清單</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>寬鬆</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>緊密</value></data>
+  <data name="Close" xml:space="preserve"><value>關閉</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>刪除所有資料</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>歷程記錄、筆記、設定、加密金鑰和診斷記錄檔都會從這台電腦清除。ClipVault 會像全新安裝一樣重新啟動。</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>要刪除所有資料嗎？</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>已釘選項目和筆記也會刪除。此動作無法復原。</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>我了解任何內容都無法復原</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>刪除並重新啟動</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault 無法清除全部資料。請關閉正在使用其資料夾的程式後重新啟動。</value></data>
+</root>

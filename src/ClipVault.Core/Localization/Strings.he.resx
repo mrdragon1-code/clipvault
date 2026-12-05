@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>פתיחת ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>השהיית הלכידה</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>יציאה</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>&#x200F;{0}, הלכידה מושהית</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>&#x200F;{0}, {1} לפתיחה</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>לא ניתן להפעיל את ClipVault. הפעילו מחדש את המחשב; אם זה חוזר, התקינו מחדש את היישום. ההיסטוריה המוצפנת נשארת במקומה.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>לא ניתן לפתוח את ההיסטוריה</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>המפתח של חשבון Windows הזה אינו פותח את הארכיון המוצפן. זה קורה כשהקובץ הגיע ממחשב או מחשבון אחר, או כשהוא פגום.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>אפשר להתחיל מחדש עם ארכיון ריק. הקבצים הנוכחיים לא נמחקים: הם מוזזים הצידה עם הסיומת ‎.unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>התחלה עם ארכיון ריק</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>יציאה</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>לא ניתן להזיז את הקבצים. סגרו תוכנות אחרות שמשתמשות בהם ונסו שוב.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>הארכיון החדש לא נפתח. הפעילו מחדש את המחשב ונסו שוב; אם זה לא מספיק, התקינו מחדש את ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>&#x200F;Windows לא אפשר ל-ClipVault לקחת את Win+V. נסו שוב או הפעילו מחדש את ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>&#x200F;{0} כבר בשימוש ביישום אחר. קיצור הדרך הקודם נשאר פעיל.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>&#x200F;{0} כבר בשימוש ביישום אחר. בחרו אחר בהגדרות.</value></data>
+  <data name="Settings" xml:space="preserve"><value>הגדרות</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>חיפוש</value></data>
+  <data name="SearchName" xml:space="preserve"><value>חיפוש בהיסטוריית הלוח</value></data>
+  <data name="TabAll" xml:space="preserve"><value>הכול</value></data>
+  <data name="TabText" xml:space="preserve"><value>טקסט</value></data>
+  <data name="TabImages" xml:space="preserve"><value>תמונות</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>סרטונים</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>קבצים</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>פתקים</value></data>
+  <data name="ListName" xml:space="preserve"><value>היסטוריית הלוח</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>כותרת</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>טקסט</value></data>
+  <data name="Cancel" xml:space="preserve"><value>ביטול</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>שמירת הפתק</value></data>
+  <data name="NewNote" xml:space="preserve"><value>פתק חדש</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>פתק חדש (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>יצירת פתק</value></data>
+  <data name="KindText" xml:space="preserve"><value>טקסט</value></data>
+  <data name="KindLink" xml:space="preserve"><value>קישור</value></data>
+  <data name="KindImage" xml:space="preserve"><value>תמונה</value></data>
+  <data name="KindFile" xml:space="preserve"><value>קובץ</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>&#x200F;{0} קבצים</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>סרטון</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>&#x200F;{0} סרטונים</value></data>
+  <data name="KindNote" xml:space="preserve"><value>פתק</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>תמונה {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(ריק)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>&#x200F;{0}: {1}, מוצמד</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>מוצמד</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>עכשיו</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>לפני {0} דק׳</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>אתמול {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>פג: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>&#x200F;{0} ימ׳</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>&#x200F;{0} שע׳</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>&#x200F;{0} דק׳</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>אין תוצאות עבור "{0}"</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>אפשר לסנן עם app:שם, type:image, today, yesterday או date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>אין פתקים</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>הפתקים נשארים עד שתמחקו אותם</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>אין מה להציג</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>הלכידה מושהית. הפעילו אותה מחדש מתפריט הסמל באזור ההודעות</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>העתיקו משהו עם Ctrl+C ותמצאו אותו כאן</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>הלכידה מושהית</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>פריטים: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>הדבקה</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>טקסט בלבד</value></data>
+  <data name="HintSave" xml:space="preserve"><value>שמירה</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>ביטול</value></data>
+  <data name="Paste" xml:space="preserve"><value>הדבקה</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>הדבקה כטקסט רגיל</value></data>
+  <data name="Pin" xml:space="preserve"><value>הצמדה</value></data>
+  <data name="Unpin" xml:space="preserve"><value>ביטול הצמדה</value></data>
+  <data name="EditNote" xml:space="preserve"><value>עריכת פתק</value></data>
+  <data name="Delete" xml:space="preserve"><value>מחיקה</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>תפוגה</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>בעוד שעה</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>בעוד יום</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>בעוד 7 ימים</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>לעולם לא (הצמדה)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>כלל כללי</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>פעולות נוספות</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>הגדרות ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>כללי</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>מראה</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>לכידה</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>פרטיות</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>תפוגה</value></data>
+  <data name="NavData" xml:space="preserve"><value>נתונים</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>אודות</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>הפעלה עם Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>כיבוי היסטוריית הלוח של Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>כדי לא לשמור את ההיסטוריה פעמיים. הערך הקודם חוזר אם מכבים זאת או מסירים את היישום.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>קיצור דרך לפתיחה</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>בחרו את התיבה ולחצו על המקשים. Win+V מחליף את זה של Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>לחצו עכשיו על המקשים. Esc מבטל.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>שימוש ב-Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>השתמשו ב-Ctrl, ב-Alt או ב-Win יחד עם אות, ספרה או מקש F</value></data>
+  <data name="Language" xml:space="preserve"><value>שפה</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>&#x200F;ClipVault מופעל מחדש כדי להחליף שפה</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>כמו ב-Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>מצב</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>בהיר</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>כהה</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>השהיית הלכידה</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>בזמן ההשהיה לא נשמר דבר ממה שמעתיקים</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>מה לשמור</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>קישורים</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>קבצים (רק הנתיב נשמר)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>סרטונים (רק הנתיב, התצוגה המקדימה מגיעה מ-Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>התמונה הגדולה ביותר (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>תמונות גדולות יותר לא נשמרות</value></data>
+  <data name="SecretData" xml:space="preserve"><value>מידע רגיש שלא לשמור</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>כל מה שתואם נזרק מיד ולעולם לא מגיע למסד הנתונים. העתקים שמנהלי סיסמאות מסמנים כסודיים תמיד מדולגים.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>סיסמאות סבירות</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>אסימוני גישה (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>מפתחות API ומפתחות פרטיים</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>מספרי כרטיס</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>דילוג על יישומים רגישים</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>דבר שהועתק מהתוכנות האלה לא נשמר</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>מנהלי סיסמאות</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>יישומי אימות</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>ארנקי קריפטו</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>הרחבות דפדפן רצות בתוך הדפדפן (למשל chrome.exe), ולכן אינן מזוהות. פריטים שכבר נשמרו נשארים.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>יישומים נוספים שהוחרגו</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>הוסיפו תוכנות שאין לשמור את ההעתקים שלהן</value></data>
+  <data name="AppName" xml:space="preserve"><value>שם התוכנה</value></data>
+  <data name="AddApp" xml:space="preserve"><value>הוספת יישום</value></data>
+  <data name="Remove" xml:space="preserve"><value>הסרה</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>כתבו את שם הקובץ של התוכנה, למשל keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>הימים נספרים מהשימוש האחרון. הכללים לא נוגעים בפריטים מוצמדים ובפתקים.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>לעולם לא</value></data>
+  <data name="Quick1" xml:space="preserve"><value>יום אחד</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 ימים</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 ימים</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 ימים</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 ימים</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>מותאם אישית</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>&#x200F;{0}: ימים</value></data>
+  <data name="Limits" xml:space="preserve"><value>מגבלות</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>מספר פריטים מרבי</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>נפח מרבי (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 פירושו ללא מגבלה</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>בשימוש</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>פריטים</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>נפח</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>&#x200F;{0} מתוך {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>&#x200F;{0}, ללא מגבלה</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>&#x200E;{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>להחיל את הכלל החדש?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>פריטים שיימחקו מיד: {0}. לא ניתן לשחזר אותם. פריטים מוצמדים ופתקים נשארים.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>החלה ומחיקה</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>פריטים שמורים: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>ניקוי ההיסטוריה</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>מוחק הכול חוץ מפריטים מוצמדים ופתקים</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>לנקות את ההיסטוריה?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>כל הפריטים נמחקים חוץ מהמוצמדים והפתקים. אין דרך לבטל.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>מחיקת כל הפריטים</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>גם המוצמדים והפתקים. ההגדרות נשארות.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>למחוק את כל הפריטים?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>כל הפריטים נמחקים, כולל מוצמדים ופתקים. אין דרך לבטל.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>הכול נשאר במחשב הזה, מוצפן. ClipVault לא משתמש ברשת ולא שולח נתונים.</value></data>
+  <data name="Version" xml:space="preserve"><value>גרסה {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>גרפיט</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>נייר</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>דיו</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>יער</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>טרקוטה</value></data>
+  <data name="Theme" xml:space="preserve"><value>ערכת נושא</value></data>
+  <data name="Accent" xml:space="preserve"><value>צבע הדגשה</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>מערכת הנושא</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>בחירה</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>החלה</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>שימוש בצבע ערכת הנושא</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>רקע</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>אוטומטי</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>אקרילי</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>אחיד</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>רשימה</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>מרווחת</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>צפופה</value></data>
+  <data name="Close" xml:space="preserve"><value>סגירה</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>מחיקת כל הנתונים</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>ההיסטוריה, הפתקים, ההגדרות, מפתח ההצפנה ויומן האבחון נמחקים מהמחשב הזה. ClipVault מופעל מחדש כחדש.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>למחוק את כל הנתונים?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>גם פריטים מוצמדים ופתקים נעלמים. אין דרך לבטל.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>ברור לי שלא ניתן יהיה לשחזר דבר</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>מחיקה והפעלה מחדש</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>&#x200F;ClipVault לא הצליח למחוק את כל הנתונים. סגרו את התוכנות שמשתמשות בתיקייה שלו והפעילו אותו שוב.</value></data>
+</root>

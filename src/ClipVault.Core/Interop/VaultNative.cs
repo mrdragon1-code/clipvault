@@ -10,7 +10,7 @@ namespace ClipVault.Core.Interop;
 internal static unsafe partial class VaultNative
 {
     private const string Dll = "clipvault_ffi";
-    public const uint AbiVersion = 1;
+    public const uint AbiVersion = 2;
 
     public const int Ok = 0;
     public const int ErrInvalidArg = -1;
@@ -58,10 +58,14 @@ internal static unsafe partial class VaultNative
     [LibraryImport(Dll)] public static partial int cv_get_content(nint db, long id, out int kind, out CvBuf text);
     [LibraryImport(Dll)] public static partial int cv_get_thumb(nint db, long id, out CvBuf png);
     [LibraryImport(Dll)] public static partial int cv_get_image(nint db, long id, int format, out CvBuf data);
-    [LibraryImport(Dll)] public static partial int cv_set_pinned(nint db, long id, byte pinned);
+    [LibraryImport(Dll)] public static partial int cv_set_pinned(nint db, long id, byte pinned, long nowMs);
     [LibraryImport(Dll)] public static partial int cv_touch(nint db, long id, long nowMs);
     [LibraryImport(Dll)] public static partial int cv_delete(nint db, long id);
     [LibraryImport(Dll)] public static partial int cv_clear_all(nint db, byte keepProtected, out ulong removed);
+    [LibraryImport(Dll)] public static partial int cv_set_expiry(nint db, long id, long expiry, long nowMs);
+    [LibraryImport(Dll)] public static partial int cv_stats(nint db, long nowMs, out CvBuf json);
+    [LibraryImport(Dll)] public static partial int cv_preview_retention(nint db, byte* json, nuint len, long nowMs, out ulong count);
+    [LibraryImport(Dll)] public static partial int cv_sensitive_apps(out CvBuf json);
 
     [LibraryImport(Dll)]
     public static partial int cv_upsert_note(nint db, long id, byte* title, nuint titleLen, byte* body, nuint bodyLen, long nowMs, out long outId);

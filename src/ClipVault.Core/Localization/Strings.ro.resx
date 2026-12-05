@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Deschide ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pune captarea în pauză</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Ieșire</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, captarea e în pauză</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, {1} pentru deschidere</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault nu poate porni. Reporniți PC-ul; dacă se repetă, reinstalați aplicația. Istoricul criptat rămâne unde este.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Istoricul nu poate fi deschis</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Cheia acestui cont Windows nu deschide arhiva criptată. Se întâmplă când fișierul vine de pe alt PC sau din alt cont, ori când e deteriorat.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Puteți începe din nou cu o arhivă goală. Fișierele actuale nu se șterg: sunt puse deoparte cu sufixul .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Începe cu o arhivă goală</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Ieșire</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Fișierele nu pot fi mutate. Închideți alte programe care le folosesc și încercați din nou.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Arhiva nouă nu se deschide. Reporniți PC-ul și încercați din nou; dacă nu ajunge, reinstalați ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows nu a permis ca ClipVault să preia Win+V. Încercați din nou sau reporniți ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} e deja folosită de altă aplicație. Comanda rapidă anterioară rămâne activă.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} e deja folosită de altă aplicație. Alegeți alta în setări.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Setări</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Căutare</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Caută în istoricul clipboardului</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Toate</value></data>
+  <data name="TabText" xml:space="preserve"><value>Text</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Imagini</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Videoclipuri</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Fișiere</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Note</value></data>
+  <data name="ListName" xml:space="preserve"><value>Istoricul clipboardului</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Titlu</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Text</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Anulare</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Salvează nota</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Notă nouă</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Notă nouă (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Creează o notă</value></data>
+  <data name="KindText" xml:space="preserve"><value>Text</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Link</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Imagine</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Fișier</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} fișiere</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Videoclip</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} videoclipuri</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Notă</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Imagine {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(gol)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, fixat</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Fixat</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>acum</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>acum {0} min</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>ieri {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Expiră: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} z</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Niciun rezultat pentru „{0}”</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Filtrați cu app:nume, type:image, today, yesterday sau date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Nicio notă</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Notele rămân până le ștergeți</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Nimic de afișat</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Captarea e în pauză. Reporniți-o din meniul pictogramei din zona de notificare.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Copiați ceva cu Ctrl+C și îl veți găsi aici</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Captare în pauză</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Elemente: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>lipire</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>doar text</value></data>
+  <data name="HintSave" xml:space="preserve"><value>salvare</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>anulare</value></data>
+  <data name="Paste" xml:space="preserve"><value>Lipește</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Lipește ca text simplu</value></data>
+  <data name="Pin" xml:space="preserve"><value>Fixează</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Anulează fixarea</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Editează nota</value></data>
+  <data name="Delete" xml:space="preserve"><value>Șterge</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Expirare</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Peste 1 oră</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Peste 1 zi</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>Peste 7 zile</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Niciodată (fixează)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Regula generală</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Mai multe acțiuni</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>Setări ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>General</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Aspect</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Captare</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Confidențialitate</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Expirare</value></data>
+  <data name="NavData" xml:space="preserve"><value>Date</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Despre</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Pornește odată cu Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Dezactivează istoricul clipboardului din Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Evită păstrarea a două copii ale istoricului. Valoarea anterioară revine dacă dezactivați opțiunea sau dezinstalați aplicația.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Comandă rapidă de deschidere</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Selectați caseta și apăsați tastele. Win+V o înlocuiește pe cea din Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Apăsați tastele acum. Esc anulează.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Folosește Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Folosiți Ctrl, Alt sau Win împreună cu o literă, o cifră sau o tastă F</value></data>
+  <data name="Language" xml:space="preserve"><value>Limbă</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ClipVault repornește pentru a schimba limba</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Ca în Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Mod</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Luminos</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Întunecat</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Pune captarea în pauză</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>În pauză nu se salvează nimic din ce copiați</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Ce se salvează</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Linkuri</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Fișiere (se păstrează doar calea)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Videoclipuri (doar calea, previzualizarea vine din Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Cea mai mare imagine (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Imaginile mai mari nu se salvează</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Date sensibile care nu se salvează</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Tot ce se potrivește este eliminat imediat și nu ajunge niciodată în baza de date. Copiile marcate ca secrete de managerii de parole sunt mereu ignorate.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Parole probabile</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Tokenuri de acces (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>Chei API și chei private</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Numere de card</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Ignoră aplicațiile sensibile</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Nimic copiat din aceste programe nu se salvează</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Manageri de parole</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Aplicații de autentificare</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Portofele cripto</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Extensiile de browser rulează în browser (de exemplu chrome.exe), deci nu sunt recunoscute. Elementele deja salvate rămân.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Alte aplicații excluse</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Adăugați programele ale căror copii nu trebuie salvate</value></data>
+  <data name="AppName" xml:space="preserve"><value>Numele programului</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Adaugă</value></data>
+  <data name="Remove" xml:space="preserve"><value>Elimină</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Scrieți numele fișierului programului, de exemplu keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Zilele se numără de la ultima folosire. Regulile nu ating elementele fixate și notele.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Niciodată</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 zi</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 zile</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 de zile</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 de zile</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 de zile</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Personalizat</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: zile</value></data>
+  <data name="Limits" xml:space="preserve"><value>Limite</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Număr maxim de elemente</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Spațiu maxim (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 înseamnă fără limită</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Utilizare</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Elemente</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Spațiu</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} din {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, fără limită</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Aplicați regula nouă?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Elemente șterse imediat: {0}. Nu pot fi recuperate. Elementele fixate și notele rămân.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Aplică și șterge</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Elemente salvate: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Golește istoricul</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Șterge tot în afară de elementele fixate și note</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Goliți istoricul?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Se șterg toate elementele, în afară de cele fixate și de note. Acțiunea nu poate fi anulată.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Șterge toate elementele</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Și cele fixate și notele. Setările rămân.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Ștergeți toate elementele?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Se șterg toate elementele, inclusiv cele fixate și notele. Acțiunea nu poate fi anulată.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Totul rămâne pe acest PC, criptat. ClipVault nu folosește rețeaua și nu trimite date.</value></data>
+  <data name="Version" xml:space="preserve"><value>Versiunea {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafit</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Hârtie</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Cerneală</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Pădure</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Teracotă</value></data>
+  <data name="Theme" xml:space="preserve"><value>Temă</value></data>
+  <data name="Accent" xml:space="preserve"><value>Culoare de accent</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Cea a temei</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Alege</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Aplică</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Folosește culoarea temei</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Fundal</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automat</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Acrilic</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Plin</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Listă</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Aerisită</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Compactă</value></data>
+  <data name="Close" xml:space="preserve"><value>Închide</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Șterge toate datele</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Istoricul, notele, setările, cheia de criptare și jurnalul de diagnostic se șterg de pe acest PC. ClipVault repornește ca nou.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Ștergeți toate datele?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Dispar și elementele fixate și notele. Acțiunea nu poate fi anulată.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Înțeleg că nimic nu va putea fi recuperat</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Șterge și repornește</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault nu a putut șterge toate datele. Închideți programele care îi folosesc dosarul și porniți-l din nou.</value></data>
+</root>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Відкрити ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Призупинити захоплення</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Вийти</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, захоплення призупинено</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, відкрити: {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>Не вдається запустити ClipVault. Перезавантажте комп’ютер; якщо це повториться, перевстановіть застосунок. Зашифрована історія залишиться на місці.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Не вдається відкрити історію</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Ключ цього облікового запису Windows не відкриває зашифрований архів. Так буває, коли файл перенесено з іншого комп’ютера чи облікового запису або він пошкоджений.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Можна почати спочатку з порожнім архівом. Поточні файли не видаляються: їх відкладають із суфіксом .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Почати з порожнім архівом</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Вийти</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Не вдається перемістити файли. Закрийте інші програми, які їх використовують, і спробуйте ще раз.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Новий архів не відкривається. Перезавантажте комп’ютер і спробуйте ще раз; якщо це не допоможе, перевстановіть ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows не дозволила ClipVault зайняти Win+V. Спробуйте ще раз або перезапустіть ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>Сполучення {0} вже зайняте іншим застосунком. Попереднє сполучення залишається активним.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>Сполучення {0} вже зайняте іншим застосунком. Виберіть інше в налаштуваннях.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Налаштування</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Пошук</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Пошук в історії буфера обміну</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Усе</value></data>
+  <data name="TabText" xml:space="preserve"><value>Текст</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Зображення</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Відео</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Файли</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Нотатки</value></data>
+  <data name="ListName" xml:space="preserve"><value>Історія буфера обміну</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Заголовок</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Текст</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Скасувати</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Зберегти нотатку</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Нова нотатка</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Нова нотатка (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Створити нотатку</value></data>
+  <data name="KindText" xml:space="preserve"><value>Текст</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Посилання</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Зображення</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Файл</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>Файли: {0}</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Відео</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>Відео: {0}</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Нотатка</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Зображення {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(порожньо)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, закріплено</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Закріплено</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>зараз</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} хв тому</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>учора {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Спливає: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} дн</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} год</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} хв</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Немає результатів за запитом «{0}»</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Фільтри: app:назва, type:image, today, yesterday або date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Немає нотаток</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Нотатки зберігаються, доки ви їх не видалите</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Нічого показати</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Захоплення призупинено. Увімкніть його знову в меню значка в області сповіщень.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Скопіюйте щось за допомогою Ctrl+C, і воно з’явиться тут</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Захоплення призупинено</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Елементи: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>вставити</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>лише текст</value></data>
+  <data name="HintSave" xml:space="preserve"><value>зберегти</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>скасувати</value></data>
+  <data name="Paste" xml:space="preserve"><value>Вставити</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Вставити як звичайний текст</value></data>
+  <data name="Pin" xml:space="preserve"><value>Закріпити</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Відкріпити</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Редагувати нотатку</value></data>
+  <data name="Delete" xml:space="preserve"><value>Видалити</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Термін зберігання</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Через 1 годину</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Через 1 день</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>Через 7 днів</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Ніколи (закріпити)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Загальне правило</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Інші дії</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>Налаштування ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Загальні</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Вигляд</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Захоплення</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Конфіденційність</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Терміни зберігання</value></data>
+  <data name="NavData" xml:space="preserve"><value>Дані</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Про програму</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Запускати разом із Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Вимкнути історію буфера обміну Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Щоб історія не зберігалася двічі. Попереднє значення повернеться, якщо вимкнути цей параметр або видалити застосунок.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Сполучення клавіш для відкриття</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Виберіть поле й натисніть клавіші. Win+V замінює сполучення Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Натисніть клавіші. Esc скасовує.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Використовувати Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Використовуйте Ctrl, Alt або Win разом із літерою, цифрою чи клавішею F</value></data>
+  <data name="Language" xml:space="preserve"><value>Мова</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Щоб змінити мову, ClipVault перезапуститься</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Як у Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Режим</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Світлий</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Темний</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Призупинити захоплення</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Під час паузи нічого зі скопійованого не зберігається</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Що зберігати</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Посилання</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Файли (зберігається лише шлях)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Відео (лише шлях, ескіз надає Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Найбільше зображення (МБ)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Більші зображення не зберігаються</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Чутливі дані, які не зберігати</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Усе, що збігається, одразу відкидається й ніколи не потрапляє до бази даних. Копії, які менеджери паролів позначають як секретні, пропускаються завжди.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Імовірні паролі</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Токени доступу (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>Ключі API та приватні ключі</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Номери карток</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Пропускати чутливі застосунки</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Нічого скопійованого з цих програм не зберігається</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Менеджери паролів</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Застосунки автентифікації</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Криптогаманці</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Розширення браузера працюють усередині браузера (наприклад, chrome.exe), тому не розпізнаються. Уже збережені елементи залишаються.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Інші виключені застосунки</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Додайте програми, копії з яких не треба зберігати</value></data>
+  <data name="AppName" xml:space="preserve"><value>Назва програми</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Додати</value></data>
+  <data name="Remove" xml:space="preserve"><value>Прибрати</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Введіть ім’я файлу програми, наприклад keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Дні рахуються від останнього використання. Правила не стосуються закріплених елементів і нотаток.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Ніколи</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 день</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 днів</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 днів</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 днів</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 днів</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Інше</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: днів</value></data>
+  <data name="Limits" xml:space="preserve"><value>Обмеження</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Найбільше елементів</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Найбільше місця (МБ)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 означає без обмеження</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Використано</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Елементи</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Місце</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} з {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, без обмеження</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} МБ</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Застосувати нове правило?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Елементи, які буде видалено одразу: {0}. Відновити їх не можна. Закріплені елементи й нотатки залишаться.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Застосувати й видалити</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Збережені елементи: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Очистити історію</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Видаляє все, крім закріплених елементів і нотаток</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Очистити історію?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Видаляються всі елементи, крім закріплених і нотаток. Це не можна скасувати.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Видалити всі елементи</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Разом із закріпленими й нотатками. Налаштування залишаються.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Видалити всі елементи?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Видаляються всі елементи, разом із закріпленими й нотатками. Це не можна скасувати.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Усе залишається на цьому комп’ютері в зашифрованому вигляді. ClipVault не використовує мережу й не надсилає даних.</value></data>
+  <data name="Version" xml:space="preserve"><value>Версія {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Графіт</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Папір</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Чорнило</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Ліс</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Теракота</value></data>
+  <data name="Theme" xml:space="preserve"><value>Тема</value></data>
+  <data name="Accent" xml:space="preserve"><value>Колір акценту</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>З теми</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Вибрати</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Застосувати</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Повернути колір теми</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Тло</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Автоматично</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Акрил</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Суцільне</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Список</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Просторий</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Компактний</value></data>
+  <data name="Close" xml:space="preserve"><value>Закрити</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Видалити всі дані</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Історію, нотатки, налаштування, ключ шифрування та журнал діагностики буде стерто з цього комп’ютера. ClipVault запуститься як новий.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Видалити всі дані?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Закріплені елементи й нотатки теж зникнуть. Це не можна скасувати.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Я розумію, що нічого не вдасться відновити</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Видалити й перезапустити</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault не зміг стерти всі дані. Закрийте програми, що використовують його папку, і запустіть його знову.</value></data>
+</root>

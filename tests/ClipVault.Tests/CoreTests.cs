@@ -3,6 +3,7 @@ using ClipVault.Core;
 using ClipVault.Core.Platform;
 using ClipVault.Core.Security;
 using ClipVault.Core.Vault;
+using ClipVault.Core.ViewModels;
 using Microsoft.Win32;
 
 namespace ClipVault.Tests;
@@ -15,6 +16,31 @@ public sealed class TempDir : IDisposable
     public void Dispose()
     {
         try { Directory.Delete(Path, recursive: true); } catch (IOException) { }
+    }
+}
+
+public class AppProfileTests
+{
+    /// <summary>The installer and an installed 1.1.0 find the running app by these exact names.</summary>
+    [Fact]
+    public void Real_profile_keeps_the_installed_names()
+    {
+        var real = AppProfile.Real;
+        Assert.Equal(@"Local\ClipVault.Instance", real.InstanceMutex);
+        Assert.Equal("ClipVault.Shell", real.ShellWindowClass);
+        Assert.Equal(System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "ClipVault"), real.DataDir);
+        Assert.True(real.ChangesWindows);
+    }
+
+    [Fact]
+    public void Sandbox_shares_nothing_with_the_installed_app()
+    {
+        var (real, box) = (AppProfile.Real, AppProfile.Sandbox);
+        Assert.NotEqual(real.InstanceMutex, box.InstanceMutex);
+        Assert.NotEqual(real.ShellWindowClass, box.ShellWindowClass);
+        Assert.NotEqual(real.DataDir, box.DataDir);
+        Assert.False(box.DataDir.StartsWith(real.DataDir + System.IO.Path.DirectorySeparatorChar, StringComparison.OrdinalIgnoreCase));
+        Assert.False(box.ChangesWindows);
     }
 }
 
@@ -162,6 +188,58 @@ public class VaultBoundaryTests
     }
 
     [Fact]
+    public void Own_expiry_stats_and_retention_preview()
+    {
+        using var dir = new TempDir();
+        var clock = new ManualClock(DateTimeOffset.Parse("2026-11-01T10:00:00Z"));
+        using var v = Vault.Open(dir.File("v.db"), Key, clock);
+        long a = v.IngestText("primo", null).Id;
+        long b = v.IngestText("secondo", null).Id;
+        v.ExpireAfter(a, TimeSpan.FromHours(1));
+        var item = v.Query("", Tab.All, 0, 10).Items.Single(i => i.Id == a);
+        Assert.True(item.ExpirySet);
+        Assert.Equal(clock.Now.AddHours(1).ToUnixTimeMilliseconds(), item.ExpiresMs);
+        v.KeepForever(b);
+        Assert.True(v.Query("", Tab.All, 0, 10).Items.Single(i => i.Id == b).Pinned);
+        v.UseDefaultExpiry(b);
+
+        clock.Now = clock.Now.AddHours(2);
+        Assert.Equal([b], v.Query("", Tab.All, 0, 10).Items.Select(i => i.Id));
+        var stats = v.GetStats();
+        Assert.Equal((1UL, 1UL, 7UL), (stats.Items, stats.Counted, stats.Bytes));
+
+        v.IngestText("terzo", null);
+        var stricter = v.GetSettings().Retention;
+        stricter.MaxItems = 1;
+        Assert.Equal(1UL, v.PreviewRetention(stricter));
+        Assert.Equal(2UL, v.GetStats().Items);
+    }
+
+    [Fact]
+    public void Sensitive_apps_language_and_appearance_cross_the_boundary()
+    {
+        using var dir = new TempDir();
+        using var v = Vault.Open(dir.File("v.db"), Key);
+        var apps = Vault.SensitiveApps();
+        Assert.Equal(["passwordManagers", "authenticators", "wallets"], apps.Select(c => c.Category));
+        Assert.Contains("keepass.exe", apps[0].Apps);
+        Assert.Equal(IngestStatus.ExcludedApp, v.IngestText("x", "KeePass.exe").Status);
+
+        var s = v.GetSettings();
+        s.Sensitive.Enabled = false;
+        s.Language = "pt-BR";
+        s.Preset = "carta";
+        s.Accent = "#112233";
+        s.Backdrop = "solid";
+        s.Density = "compact";
+        v.SetSettings(s);
+        var back = v.GetSettings();
+        Assert.False(back.Sensitive.Enabled);
+        Assert.Equal(("pt-BR", "carta", "#112233", "solid", "compact"), (back.Language, back.Preset, back.Accent, back.Backdrop, back.Density));
+        Assert.Equal(IngestStatus.Stored, v.IngestText("x", "KeePass.exe").Status);
+    }
+
+    [Fact]
     public void Parallel_calls_are_safe()
     {
         using var dir = new TempDir();
@@ -235,6 +313,24 @@ public class PlatformLogicTests
     [InlineData("Ctrl+V+B")]
     [InlineData("Ctrl+Nope")]
     public void Hotkey_rejects(string text) => Assert.False(Hotkey.TryParse(text, out _));
+
+    [Fact]
+    public void A_reset_that_cannot_be_requested_does_not_restart()
+    {
+        using var dir = new TempDir();
+        using var vault = Vault.Open(dir.File("v.db"), Enumerable.Repeat((byte)7, 32).ToArray());
+        string saved = DiagLog.Path;
+        DiagLog.Path = dir.File("e.log");
+        try
+        {
+            var page = new DataViewModel(vault, new NowWorker(), dir.File("gone"), () => Assert.Fail("restarted"));
+            Assert.False(page.ResetAll());
+        }
+        finally
+        {
+            DiagLog.Path = saved;
+        }
+    }
 
     [Fact]
     public void Event_log_never_accepts_free_text()

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>ClipVault megnyitása</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Rögzítés szüneteltetése</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Kilépés</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, a rögzítés szünetel</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, megnyitás: {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>A ClipVault nem tud elindulni. Indítsa újra a számítógépet; ha megint előfordul, telepítse újra az alkalmazást. A titkosított előzmények a helyükön maradnak.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Az előzmények nem nyithatók meg</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Ennek a Windows-fióknak a kulcsa nem nyitja a titkosított archívumot. Ez akkor történik, ha a fájl másik gépről vagy fiókból származik, vagy megsérült.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Újrakezdheti üres archívummal. A mostani fájlok nem törlődnek: .unreadable utótaggal félrekerülnek.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Kezdés üres archívummal</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Kilépés</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>A fájlok nem helyezhetők át. Zárja be a többi programot, amely használja őket, és próbálja újra.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Az új archívum nem nyílik meg. Indítsa újra a számítógépet, és próbálja újra; ha ez nem elég, telepítse újra a ClipVaultot.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>A Windows nem engedte, hogy a ClipVault átvegye a Win+V billentyűt. Próbálja újra, vagy indítsa újra a ClipVaultot.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>A(z) {0} már foglalt egy másik alkalmazásban. Az előző billentyűparancs marad érvényben.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>A(z) {0} már foglalt egy másik alkalmazásban. Válasszon másikat a beállításokban.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Beállítások</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Keresés</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Keresés a vágólap előzményeiben</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Mind</value></data>
+  <data name="TabText" xml:space="preserve"><value>Szöveg</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Képek</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Videók</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Fájlok</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Jegyzetek</value></data>
+  <data name="ListName" xml:space="preserve"><value>Vágólap előzményei</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Cím</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Szöveg</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Mégse</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Jegyzet mentése</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Új jegyzet</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Új jegyzet (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Jegyzet készítése</value></data>
+  <data name="KindText" xml:space="preserve"><value>Szöveg</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Hivatkozás</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Kép</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Fájl</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} fájl</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Videó</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} videó</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Jegyzet</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Kép {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(üres)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, kitűzve</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Kitűzve</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>most</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} perce</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>tegnap {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Lejár: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} nap</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} ó</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} p</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Nincs találat erre: „{0}”</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Szűrhet így: app:név, type:image, today, yesterday vagy date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Nincsenek jegyzetek</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>A jegyzetek addig maradnak, amíg nem törli őket</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Nincs mit mutatni</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>A rögzítés szünetel. Kapcsolja vissza az értesítési területen lévő ikon menüjéből.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Másoljon valamit a Ctrl+C billentyűkkel, és itt megtalálja</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>A rögzítés szünetel</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Elemek: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>beillesztés</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>csak szöveg</value></data>
+  <data name="HintSave" xml:space="preserve"><value>mentés</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>mégse</value></data>
+  <data name="Paste" xml:space="preserve"><value>Beillesztés</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Beillesztés egyszerű szövegként</value></data>
+  <data name="Pin" xml:space="preserve"><value>Kitűzés</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Kitűzés megszüntetése</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Jegyzet szerkesztése</value></data>
+  <data name="Delete" xml:space="preserve"><value>Törlés</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Lejárat</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>1 óra múlva</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>1 nap múlva</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>7 nap múlva</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Soha (kitűzés)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Általános szabály</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>További műveletek</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>A ClipVault beállításai</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Általános</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Megjelenés</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Rögzítés</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Adatvédelem</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Lejárat</value></data>
+  <data name="NavData" xml:space="preserve"><value>Adatok</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Névjegy</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Indítás a Windowszal együtt</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>A Windows vágólapelőzményeinek kikapcsolása</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Így az előzmények nem tárolódnak kétszer. A korábbi érték visszaáll, ha ezt kikapcsolja vagy eltávolítja az alkalmazást.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Megnyitás billentyűparancsa</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Jelölje ki a mezőt, és nyomja le a billentyűket. A Win+V a Windowsét váltja ki.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Most nyomja le a billentyűket. Az Esc megszakítja.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Win+V használata</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Használja a Ctrl, Alt vagy Win billentyűt betűvel, számmal vagy F billentyűvel</value></data>
+  <data name="Language" xml:space="preserve"><value>Nyelv</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>A nyelvváltáshoz a ClipVault újraindul</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Mint a Windowsban</value></data>
+  <data name="Mode" xml:space="preserve"><value>Mód</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Világos</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Sötét</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Rögzítés szüneteltetése</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Szünet alatt semmi sem mentődik abból, amit másol</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Mit mentsen</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Hivatkozások</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Fájlok (csak az elérési út marad meg)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Videók (csak az elérési út, az előnézet a Windowstól jön)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Legnagyobb kép (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>A nagyobb képek nem mentődnek</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Nem mentendő bizalmas adatok</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Ami egyezik, azonnal eldobódik, és sosem jut el az adatbázisba. A jelszókezelők által titkosnak jelölt másolatok mindig kimaradnak.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Valószínű jelszavak</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Hozzáférési tokenek (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API-kulcsok és privát kulcsok</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Kártyaszámok</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Bizalmas alkalmazások kihagyása</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Ezekből a programokból másolt tartalom nem mentődik</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Jelszókezelők</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Hitelesítő alkalmazások</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Kriptotárcák</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>A bővítmények a böngészőn belül futnak (például chrome.exe), ezért nem ismerhetők fel. A már mentett elemek megmaradnak.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Egyéb kizárt alkalmazások</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Adja hozzá azokat a programokat, amelyek másolatai nem menthetők</value></data>
+  <data name="AppName" xml:space="preserve"><value>Program neve</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Hozzáadás</value></data>
+  <data name="Remove" xml:space="preserve"><value>Eltávolítás</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Írja be a program fájlnevét, például keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>A napok az utolsó használattól számítanak. A szabályok nem érintik a kitűzött elemeket és a jegyzeteket.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Soha</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 nap</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 nap</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 nap</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 nap</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 nap</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Egyéni</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: napok</value></data>
+  <data name="Limits" xml:space="preserve"><value>Korlátok</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Legfeljebb ennyi elem</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Legfeljebb ennyi hely (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>A 0 azt jelenti, nincs korlát</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Használatban</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Elemek</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Hely</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, korlát nélkül</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Alkalmazza az új szabályt?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Azonnal törlődő elemek: {0}. Nem állíthatók vissza. A kitűzött elemek és a jegyzetek megmaradnak.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Alkalmazás és törlés</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Mentett elemek: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Előzmények törlése</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Mindent töröl a kitűzött elemek és a jegyzetek kivételével</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Törli az előzményeket?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Minden elem törlődik a kitűzöttek és a jegyzetek kivételével. Ez nem vonható vissza.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Minden elem törlése</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>A kitűzöttek és a jegyzetek is. A beállítások megmaradnak.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Törli az összes elemet?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Minden elem törlődik, a kitűzöttek és a jegyzetek is. Ez nem vonható vissza.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Minden ezen a gépen marad, titkosítva. A ClipVault nem használja a hálózatot, és nem küld adatot.</value></data>
+  <data name="Version" xml:space="preserve"><value>{0} verzió</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafit</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Papír</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Tinta</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Erdő</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terrakotta</value></data>
+  <data name="Theme" xml:space="preserve"><value>Téma</value></data>
+  <data name="Accent" xml:space="preserve"><value>Kiemelőszín</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>A témából</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Választás</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Alkalmazás</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>A téma színe</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Háttér</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automatikus</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Akril</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Egyszínű</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Lista</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Szellős</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Tömör</value></data>
+  <data name="Close" xml:space="preserve"><value>Bezárás</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Minden adat törlése</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Az előzmények, jegyzetek, beállítások, a titkosítási kulcs és a diagnosztikai napló törlődnek erről a gépről. A ClipVault újként indul.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Töröl minden adatot?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>A kitűzött elemek és a jegyzetek is eltűnnek. Ez nem vonható vissza.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Megértettem, hogy semmi sem állítható vissza</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Törlés és újraindítás</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>A ClipVault nem tudta törölni az összes adatot. Zárja be a mappáját használó programokat, és indítsa el újra.</value></data>
+</root>

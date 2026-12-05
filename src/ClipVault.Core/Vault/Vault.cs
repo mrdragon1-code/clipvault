@@ -166,11 +166,46 @@ public sealed unsafe class Vault : IDisposable
         return Take(buf);
     });
 
-    public void SetPinned(long id, bool pinned) => Use(db => { Check(cv_set_pinned(db, id, pinned ? (byte)1 : (byte)0)); return 0; });
+    public void SetPinned(long id, bool pinned) => Use(db => { Check(cv_set_pinned(db, id, pinned ? (byte)1 : (byte)0, Now)); return 0; });
 
     public void Touch(long id) => Use(db => { Check(cv_touch(db, id, Now)); return 0; });
 
     public void Delete(long id) => Use(db => { Check(cv_delete(db, id)); return 0; });
+
+    /// <summary>The item follows the rule of its category again.</summary>
+    public void UseDefaultExpiry(long id) => SetExpiry(id, -1);
+
+    /// <summary>The item stays until deleted: the same as pinning it.</summary>
+    public void KeepForever(long id) => SetExpiry(id, 0);
+
+    /// <summary>The item is deleted after <paramref name="time"/>, even if it is a note; a pin is removed.</summary>
+    public void ExpireAfter(long id, TimeSpan time) => SetExpiry(id, Now + (long)time.TotalMilliseconds);
+
+    private void SetExpiry(long id, long expiry) => Use(db => { Check(cv_set_expiry(db, id, expiry, Now)); return 0; });
+
+    public VaultStats GetStats() => Use(db =>
+    {
+        Check(cv_stats(db, Now, out CvBuf buf));
+        return JsonSerializer.Deserialize(Take(buf), VaultJson.Default.VaultStats)!;
+    });
+
+    /// <summary>How many visible items would be deleted if these rules replaced the current ones.</summary>
+    public ulong PreviewRetention(RetentionSettings rules) => Use(db =>
+    {
+        byte[] j = JsonSerializer.SerializeToUtf8Bytes(rules, VaultJson.Default.RetentionSettings);
+        ulong n;
+        fixed (byte* jp = j)
+            Check(cv_preview_retention(db, jp, (nuint)j.Length, Now, out n));
+        return n;
+    });
+
+    /// <summary>The list of sensitive apps shipped with the program.</summary>
+    public static IReadOnlyList<SensitiveCategory> SensitiveApps()
+    {
+        EnsureAbi();
+        Check(cv_sensitive_apps(out CvBuf buf));
+        return JsonSerializer.Deserialize(Take(buf), VaultJson.Default.IReadOnlyListSensitiveCategory)!;
+    }
 
     public ulong ClearAll(bool keepPinnedAndNotes) => Use(db =>
     {

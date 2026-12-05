@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>เปิด ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>หยุดการบันทึกชั่วคราว</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>ออก</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, หยุดการบันทึกอยู่</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, กด {1} เพื่อเปิด</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault เริ่มทำงานไม่ได้ โปรดรีสตาร์ตพีซี หากยังเกิดอีกให้ติดตั้งแอปใหม่ ประวัติที่เข้ารหัสไว้ยังอยู่ที่เดิม</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>เปิดประวัติไม่ได้</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>คีย์ของบัญชี Windows นี้เปิดคลังที่เข้ารหัสไว้ไม่ได้ มักเกิดเมื่อไฟล์มาจากพีซีหรือบัญชีอื่น หรือไฟล์เสียหาย</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>คุณเริ่มใหม่ด้วยคลังว่างได้ ไฟล์ปัจจุบันจะไม่ถูกลบ แต่จะถูกแยกเก็บโดยต่อท้ายชื่อด้วย .unreadable</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>เริ่มด้วยคลังว่าง</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>ออก</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>ย้ายไฟล์ไม่ได้ โปรดปิดโปรแกรมอื่นที่ใช้ไฟล์อยู่แล้วลองอีกครั้ง</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>คลังใหม่เปิดไม่ได้ โปรดรีสตาร์ตพีซีแล้วลองอีกครั้ง หากยังไม่ได้ให้ติดตั้ง ClipVault ใหม่</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows ไม่ยอมให้ ClipVault ใช้ Win+V โปรดลองอีกครั้งหรือรีสตาร์ต ClipVault</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} ถูกแอปอื่นใช้อยู่แล้ว ทางลัดเดิมยังใช้งานได้</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} ถูกแอปอื่นใช้อยู่แล้ว โปรดเลือกปุ่มอื่นในการตั้งค่า</value></data>
+  <data name="Settings" xml:space="preserve"><value>การตั้งค่า</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>ค้นหา</value></data>
+  <data name="SearchName" xml:space="preserve"><value>ค้นหาในประวัติคลิปบอร์ด</value></data>
+  <data name="TabAll" xml:space="preserve"><value>ทั้งหมด</value></data>
+  <data name="TabText" xml:space="preserve"><value>ข้อความ</value></data>
+  <data name="TabImages" xml:space="preserve"><value>รูปภาพ</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>วิดีโอ</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>ไฟล์</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>โน้ต</value></data>
+  <data name="ListName" xml:space="preserve"><value>ประวัติคลิปบอร์ด</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>ชื่อเรื่อง</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>ข้อความ</value></data>
+  <data name="Cancel" xml:space="preserve"><value>ยกเลิก</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>บันทึกโน้ต</value></data>
+  <data name="NewNote" xml:space="preserve"><value>โน้ตใหม่</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>โน้ตใหม่ (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>สร้างโน้ต</value></data>
+  <data name="KindText" xml:space="preserve"><value>ข้อความ</value></data>
+  <data name="KindLink" xml:space="preserve"><value>ลิงก์</value></data>
+  <data name="KindImage" xml:space="preserve"><value>รูปภาพ</value></data>
+  <data name="KindFile" xml:space="preserve"><value>ไฟล์</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} ไฟล์</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>วิดีโอ</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} วิดีโอ</value></data>
+  <data name="KindNote" xml:space="preserve"><value>โน้ต</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>รูปภาพ {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(ว่าง)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, ปักหมุดไว้</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>ปักหมุดไว้</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>ตอนนี้</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} นาทีที่แล้ว</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>เมื่อวาน {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>หมดอายุ: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} วัน</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} ชม.</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} นาที</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>ไม่พบผลลัพธ์สำหรับ “{0}”</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>กรองได้ด้วย app:ชื่อ, type:image, today, yesterday หรือ date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>ยังไม่มีโน้ต</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>โน้ตจะอยู่จนกว่าคุณจะลบ</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>ไม่มีอะไรให้แสดง</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>หยุดการบันทึกอยู่ เปิดอีกครั้งได้จากเมนูของไอคอนในถาดระบบ</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>คัดลอกบางอย่างด้วย Ctrl+C แล้วจะพบได้ที่นี่</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>หยุดการบันทึกอยู่</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>รายการ: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>วาง</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>ข้อความล้วน</value></data>
+  <data name="HintSave" xml:space="preserve"><value>บันทึก</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>ยกเลิก</value></data>
+  <data name="Paste" xml:space="preserve"><value>วาง</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>วางเป็นข้อความล้วน</value></data>
+  <data name="Pin" xml:space="preserve"><value>ปักหมุด</value></data>
+  <data name="Unpin" xml:space="preserve"><value>เลิกปักหมุด</value></data>
+  <data name="EditNote" xml:space="preserve"><value>แก้ไขโน้ต</value></data>
+  <data name="Delete" xml:space="preserve"><value>ลบ</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>อายุการเก็บ</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>ในอีก 1 ชั่วโมง</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>ในอีก 1 วัน</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>ในอีก 7 วัน</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>ไม่หมดอายุ (ปักหมุด)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>กฎทั่วไป</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>การดำเนินการอื่น</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>การตั้งค่า ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>ทั่วไป</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>ลักษณะที่ปรากฏ</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>การบันทึก</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>ความเป็นส่วนตัว</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>อายุการเก็บ</value></data>
+  <data name="NavData" xml:space="preserve"><value>ข้อมูล</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>เกี่ยวกับ</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>เริ่มพร้อม Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>ปิดประวัติคลิปบอร์ดของ Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>เพื่อไม่ให้เก็บประวัติซ้ำสองที่ ค่าเดิมจะกลับมาเมื่อคุณปิดตัวเลือกนี้หรือถอนการติดตั้ง</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>ทางลัดสำหรับเปิด</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>เลือกช่องแล้วกดปุ่ม Win+V จะแทนที่ของ Windows</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>กดปุ่มได้เลย กด Esc เพื่อยกเลิก</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>ใช้ Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>ใช้ Ctrl, Alt หรือ Win ร่วมกับตัวอักษร ตัวเลข หรือปุ่ม F</value></data>
+  <data name="Language" xml:space="preserve"><value>ภาษา</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ClipVault จะรีสตาร์ตเพื่อเปลี่ยนภาษา</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>เหมือน Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>โหมด</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>สว่าง</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>มืด</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>หยุดการบันทึกชั่วคราว</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>ขณะหยุดจะไม่บันทึกสิ่งที่คุณคัดลอก</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>สิ่งที่จะบันทึก</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>ลิงก์</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>ไฟล์ (เก็บเฉพาะเส้นทาง)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>วิดีโอ (เฉพาะเส้นทาง ภาพตัวอย่างมาจาก Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>รูปภาพใหญ่สุด (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>รูปที่ใหญ่กว่านี้จะไม่ถูกบันทึก</value></data>
+  <data name="SecretData" xml:space="preserve"><value>ข้อมูลละเอียดอ่อนที่ไม่บันทึก</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>สิ่งที่ตรงเงื่อนไขจะถูกทิ้งทันทีและไม่เข้าฐานข้อมูลเลย สำเนาที่ตัวจัดการรหัสผ่านทำเครื่องหมายว่าเป็นความลับจะถูกข้ามเสมอ</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>ข้อความที่น่าจะเป็นรหัสผ่าน</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>โทเค็นการเข้าถึง (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>คีย์ API และคีย์ส่วนตัว</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>หมายเลขบัตร</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>ข้ามแอปละเอียดอ่อน</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>ไม่บันทึกสิ่งที่คัดลอกจากโปรแกรมเหล่านี้</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>ตัวจัดการรหัสผ่าน</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>แอปยืนยันตัวตน</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>กระเป๋าคริปโต</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>ส่วนขยายทำงานอยู่ในเบราว์เซอร์ (เช่น chrome.exe) จึงตรวจไม่พบ รายการที่บันทึกแล้วจะยังอยู่</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>แอปอื่นที่ยกเว้น</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>เพิ่มโปรแกรมที่ไม่ต้องการให้บันทึกสำเนา</value></data>
+  <data name="AppName" xml:space="preserve"><value>ชื่อโปรแกรม</value></data>
+  <data name="AddApp" xml:space="preserve"><value>เพิ่มแอป</value></data>
+  <data name="Remove" xml:space="preserve"><value>นำออก</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>พิมพ์ชื่อไฟล์ของโปรแกรม เช่น keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>นับวันจากการใช้ครั้งล่าสุด กฎเหล่านี้ไม่แตะรายการที่ปักหมุดและโน้ต</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>ไม่หมดอายุ</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 วัน</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 วัน</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 วัน</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 วัน</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 วัน</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>กำหนดเอง</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: จำนวนวัน</value></data>
+  <data name="Limits" xml:space="preserve"><value>ขีดจำกัด</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>จำนวนรายการสูงสุด</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>พื้นที่สูงสุด (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 หมายถึงไม่จำกัด</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>ใช้อยู่</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>รายการ</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>พื้นที่</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} จาก {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, ไม่จำกัด</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>ใช้กฎใหม่หรือไม่</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>รายการที่จะถูกลบทันที: {0} กู้คืนไม่ได้ รายการที่ปักหมุดและโน้ตจะยังอยู่</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>ใช้และลบ</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>รายการที่บันทึก: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>ล้างประวัติ</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>ลบทุกอย่างยกเว้นรายการที่ปักหมุดและโน้ต</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>ล้างประวัติหรือไม่</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>ทุกรายการจะถูกลบ ยกเว้นที่ปักหมุดและโน้ต ย้อนกลับไม่ได้</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>ลบทุกรายการ</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>รวมที่ปักหมุดและโน้ต การตั้งค่ายังอยู่</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>ลบทุกรายการหรือไม่</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>ทุกรายการจะถูกลบ รวมที่ปักหมุดและโน้ต ย้อนกลับไม่ได้</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>ทุกอย่างอยู่ในพีซีเครื่องนี้แบบเข้ารหัส ClipVault ไม่ใช้เครือข่ายและไม่ส่งข้อมูล</value></data>
+  <data name="Version" xml:space="preserve"><value>เวอร์ชัน {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>แกรไฟต์</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>กระดาษ</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>หมึก</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>ป่า</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>ดินเผา</value></data>
+  <data name="Theme" xml:space="preserve"><value>ธีม</value></data>
+  <data name="Accent" xml:space="preserve"><value>สีเน้น</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>ตามธีม</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>เลือก</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>ใช้</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>ใช้สีของธีม</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>พื้นหลัง</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>อัตโนมัติ</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>อะคริลิก</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>สีทึบ</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>รายการ</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>โปร่ง</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>กระชับ</value></data>
+  <data name="Close" xml:space="preserve"><value>ปิด</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>ลบข้อมูลทั้งหมด</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>ประวัติ โน้ต การตั้งค่า คีย์เข้ารหัส และบันทึกการวินิจฉัยจะถูกลบจากพีซีนี้ ClipVault จะเริ่มใหม่เหมือนเพิ่งติดตั้ง</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>ลบข้อมูลทั้งหมดหรือไม่</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>รายการที่ปักหมุดและโน้ตจะหายไปด้วย ย้อนกลับไม่ได้</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>ฉันเข้าใจว่าจะกู้คืนอะไรไม่ได้</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>ลบและรีสตาร์ต</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault ลบข้อมูลทั้งหมดไม่ได้ โปรดปิดโปรแกรมที่ใช้โฟลเดอร์ของมันแล้วเปิดใหม่</value></data>
+</root>

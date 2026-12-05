@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>ClipVault openen</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Vastleggen pauzeren</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Afsluiten</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, vastleggen gepauzeerd</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, openen met {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault kan niet starten. Start de pc opnieuw op; gebeurt het weer, installeer de app dan opnieuw. Je versleutelde geschiedenis blijft bewaard.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>De geschiedenis kan niet worden geopend</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>De sleutel van dit Windows-account opent het versleutelde archief niet. Dat gebeurt als het bestand van een andere pc of account komt, of beschadigd is.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Je kunt opnieuw beginnen met een leeg archief. De huidige bestanden worden niet verwijderd: ze worden opzijgezet met de extensie .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Beginnen met een leeg archief</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Afsluiten</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>De bestanden kunnen niet worden verplaatst. Sluit andere programma's die ze gebruiken en probeer het opnieuw.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Het nieuwe archief gaat niet open. Start de pc opnieuw op en probeer het nog eens; helpt dat niet, installeer ClipVault dan opnieuw.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows liet ClipVault Win+V niet overnemen. Probeer het opnieuw of start ClipVault opnieuw.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} wordt al door een andere app gebruikt. De vorige sneltoets blijft actief.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} wordt al door een andere app gebruikt. Kies een andere in de instellingen.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Instellingen</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Zoeken</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Klembordgeschiedenis doorzoeken</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Alles</value></data>
+  <data name="TabText" xml:space="preserve"><value>Tekst</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Afbeeldingen</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Video's</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Bestanden</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Notities</value></data>
+  <data name="ListName" xml:space="preserve"><value>Klembordgeschiedenis</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Titel</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Tekst</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Annuleren</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Notitie opslaan</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Nieuwe notitie</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Nieuwe notitie (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Een notitie maken</value></data>
+  <data name="KindText" xml:space="preserve"><value>Tekst</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Koppeling</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Afbeelding</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Bestand</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} bestanden</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} video's</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Notitie</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Afbeelding {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(leeg)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, vastgemaakt</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Vastgemaakt</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>nu</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} min geleden</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>gisteren {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Verloopt: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} d</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} u</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Geen resultaten voor ‘{0}’</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Filter met app:naam, type:image, today, yesterday of date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Geen notities</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Notities blijven tot je ze verwijdert</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Niets om te tonen</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Vastleggen is gepauzeerd. Zet het weer aan via het menu van het pictogram in het systeemvak.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Kopieer iets met Ctrl+C en je vindt het hier terug</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Vastleggen gepauzeerd</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Items: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>plakken</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>alleen tekst</value></data>
+  <data name="HintSave" xml:space="preserve"><value>opslaan</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>annuleren</value></data>
+  <data name="Paste" xml:space="preserve"><value>Plakken</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Plakken als platte tekst</value></data>
+  <data name="Pin" xml:space="preserve"><value>Vastmaken</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Losmaken</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Notitie bewerken</value></data>
+  <data name="Delete" xml:space="preserve"><value>Verwijderen</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Vervaltijd</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Over 1 uur</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Over 1 dag</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>Over 7 dagen</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Nooit (vastmaken)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Algemene regel</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Meer acties</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>Instellingen van ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Algemeen</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Weergave</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Vastleggen</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Privacy</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Vervaltijd</value></data>
+  <data name="NavData" xml:space="preserve"><value>Gegevens</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Info</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Starten met Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Klembordgeschiedenis van Windows uitschakelen</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Zo wordt de geschiedenis niet dubbel bewaard. De vorige waarde komt terug als je dit uitzet of de app verwijdert.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Sneltoets om te openen</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Selecteer het vak en druk op de toetsen. Win+V vervangt die van Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Druk nu op de toetsen. Esc annuleert.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Win+V gebruiken</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Gebruik Ctrl, Alt of Win samen met een letter, een cijfer of een F-toets</value></data>
+  <data name="Language" xml:space="preserve"><value>Taal</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ClipVault start opnieuw om van taal te wisselen</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Zoals Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Modus</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Licht</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Donker</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Vastleggen pauzeren</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Tijdens de pauze wordt niets bewaard van wat je kopieert</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Wat bewaren</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Koppelingen</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Bestanden (alleen het pad wordt bewaard)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Video's (alleen het pad, het voorbeeld komt van Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Grootste afbeelding (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Grotere afbeeldingen worden niet bewaard</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Gevoelige gegevens niet bewaren</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Wat overeenkomt, wordt meteen weggegooid en bereikt de database nooit. Kopieën die wachtwoordbeheerders als geheim markeren, worden altijd overgeslagen.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Waarschijnlijke wachtwoorden</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Toegangstokens (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API-sleutels en privésleutels</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Kaartnummers</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Gevoelige apps overslaan</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Niets wat je uit deze programma's kopieert, wordt bewaard</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Wachtwoordbeheerders</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Authenticatie-apps</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Cryptowallets</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Browserextensies draaien in de browser (bijvoorbeeld chrome.exe) en worden daarom niet herkend. Al bewaarde items blijven.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Andere uitgesloten apps</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Voeg programma's toe waarvan kopieën niet bewaard mogen worden</value></data>
+  <data name="AppName" xml:space="preserve"><value>Programmanaam</value></data>
+  <data name="AddApp" xml:space="preserve"><value>App toevoegen</value></data>
+  <data name="Remove" xml:space="preserve"><value>Verwijderen</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Typ de bestandsnaam van het programma, bijvoorbeeld keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>De dagen tellen vanaf het laatste gebruik. De regels raken vastgemaakte items en notities niet.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Nooit</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 dag</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 dagen</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 dagen</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 dagen</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 dagen</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Aangepast</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: dagen</value></data>
+  <data name="Limits" xml:space="preserve"><value>Limieten</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Meeste items</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Meeste ruimte (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 betekent geen limiet</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>In gebruik</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Items</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Ruimte</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} van {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, geen limiet</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Nieuwe regel toepassen?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Meteen verwijderde items: {0}. Ze kunnen niet worden teruggehaald. Vastgemaakte items en notities blijven.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Toepassen en verwijderen</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Bewaarde items: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Geschiedenis wissen</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Verwijdert alles behalve vastgemaakte items en notities</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Geschiedenis wissen?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Alle items worden verwijderd, behalve vastgemaakte items en notities. Dit kan niet ongedaan worden gemaakt.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Alle items verwijderen</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Ook vastgemaakte items en notities. De instellingen blijven.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Alle items verwijderen?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Alle items worden verwijderd, ook vastgemaakte items en notities. Dit kan niet ongedaan worden gemaakt.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Alles blijft versleuteld op deze pc. ClipVault gebruikt het netwerk niet en verstuurt geen gegevens.</value></data>
+  <data name="Version" xml:space="preserve"><value>Versie {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafiet</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Papier</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Inkt</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Bos</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terracotta</value></data>
+  <data name="Theme" xml:space="preserve"><value>Thema</value></data>
+  <data name="Accent" xml:space="preserve"><value>Accentkleur</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Van het thema</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Kiezen</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Toepassen</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Die van het thema</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Achtergrond</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automatisch</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Acryl</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Effen</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Lijst</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Ruim</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Compact</value></data>
+  <data name="Close" xml:space="preserve"><value>Sluiten</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Alle gegevens wissen</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Geschiedenis, notities, instellingen, versleutelingssleutel en diagnoselogboek worden van deze pc gewist. ClipVault start als nieuw.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Alle gegevens wissen?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Ook vastgemaakte items en notities verdwijnen. Dit kan niet ongedaan worden gemaakt.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Ik begrijp dat niets kan worden teruggehaald</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Wissen en opnieuw starten</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault kon niet alle gegevens wissen. Sluit de programma's die zijn map gebruiken en start het opnieuw.</value></data>
+</root>

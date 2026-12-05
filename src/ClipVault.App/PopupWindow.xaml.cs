@@ -1,13 +1,17 @@
-using System.Collections.ObjectModel;
+using System.ComponentModel;
 using System.Diagnostics;
 using ClipVault.Core;
+using ClipVault.Core.Localization;
 using ClipVault.Core.Platform;
+using ClipVault.Core.ViewModels;
 using ClipVault.Core.Vault;
 using Microsoft.UI.Dispatching;
 using Microsoft.UI.Input;
 using Microsoft.UI.Windowing;
 using Microsoft.UI.Xaml;
+using Microsoft.UI.Xaml.Automation;
 using Microsoft.UI.Xaml.Controls;
+using Microsoft.UI.Xaml.Controls.Primitives;
 using Microsoft.UI.Xaml.Input;
 using Microsoft.UI.Xaml.Media;
 using Windows.Graphics;
@@ -20,34 +24,36 @@ namespace ClipVault.App;
 
 /// <summary>
 /// The Win+V popup. Created once at start and only shown or hidden, so opening it costs a query and a
-/// layout pass, not a window creation.
+/// layout pass, not a window creation. What it shows and does lives in <see cref="PopupViewModel"/>.
 /// </summary>
 public sealed partial class PopupWindow : Window
 {
-    private const int PageSize = 50;
-    private static readonly System.Globalization.CultureInfo ItCulture = System.Globalization.CultureInfo.GetCultureInfo("it-IT");
     private const int WidthDip = 400, HeightDip = 540;
     private const int DragBandDip = 12; // the empty padding above the search box
     private static readonly Tab[] TabOrder = [Tab.All, Tab.Text, Tab.Images, Tab.Videos, Tab.Files, Tab.Notes];
 
-    private readonly ObservableCollection<ItemVm> _items = [];
     private readonly nint _hwnd;
-    private readonly DispatcherQueueTimer _searchDebounce;
     private readonly DispatcherQueueTimer _trim;
     private nint _target;
-    private ulong _total;
-    private bool _loadingMore;
-    private long? _editingNote;
+    private bool _opening;
     private bool _visible;
     private bool _exiting;
 
     private static Vault Vault => App.Current.Vault;
 
+    public PopupViewModel Vm { get; }
+
     public PopupWindow()
     {
+        Vm = new PopupViewModel(Vault, new ThreadPoolWorker(), TimeProvider.System, () => App.Current.Settings.Paused,
+            (summary, clock) => new ItemView(summary, clock));
         InitializeComponent();
+        ThemeService.Dress(this, Root, new DesktopAcrylicBackdrop());
+        NameTabs();
         _hwnd = WindowNative.GetWindowHandle(this);
-        List.ItemsSource = _items;
+        // Set here, not bound: the rows must be in place before the first activation.
+        List.ItemsSource = Vm.Items;
+        Vm.PropertyChanged += OnModelChanged;
 
         var presenter = OverlappedPresenter.CreateForDialog();
         presenter.IsAlwaysOnTop = true;
@@ -63,7 +69,7 @@ public sealed partial class PopupWindow : Window
         AppWindow.Closing += (_, e) =>
         {
             if (_exiting) return;
-            e.Cancel = true; // Alt+F4 hides, the tray "Esci" quits
+            e.Cancel = true; // Alt+F4 hides, the tray exit command quits
             Hide();
         };
         Activated += (_, e) =>
@@ -71,12 +77,7 @@ public sealed partial class PopupWindow : Window
             if (e.WindowActivationState == WindowActivationState.Deactivated && _visible) Hide();
         };
 
-        var q = DispatcherQueue;
-        _searchDebounce = q.CreateTimer();
-        _searchDebounce.Interval = TimeSpan.FromMilliseconds(60);
-        _searchDebounce.IsRepeating = false;
-        _searchDebounce.Tick += (_, _) => Reload();
-        _trim = q.CreateTimer();
+        _trim = DispatcherQueue.CreateTimer();
         _trim.Interval = TimeSpan.FromSeconds(10);
         _trim.IsRepeating = false;
         _trim.Tick += (_, _) => TrimMemory();
@@ -95,37 +96,54 @@ public sealed partial class PopupWindow : Window
         Close();
     }
 
+    public void OnCaptured()
+    {
+        if (_visible) _ = Vm.OnCapturedAsync();
+    }
+
     // ---------- show / hide ----------
 
     public void ShowAtCursor()
     {
-        if (_visible)
+        if (_visible) Hide();
+        else if (!_opening) _ = ShowAsync();
+    }
+
+    private async Task ShowAsync()
+    {
+        _opening = true;
+        try
         {
-            Hide();
-            return;
+            var sw = Stopwatch.StartNew();
+            _trim.Stop();
+            _target = PasteService.CaptureTarget();
+            if (_target == _hwnd) _target = 0;
+
+            Tabs.SelectedItem = Tabs.Items[0];
+            await Vm.OpenAsync(); // shown with the first page already listed
+            PlaceNearCursor();
+            AppWindow.Show(true);
+            Activate();
+            PasteService.Focus(_hwnd);
+            _visible = true;
+            Search.Focus(FocusState.Programmatic);
+            CompositionTarget.Rendering += FirstFrame;
+            _ = EnsureForegroundAsync();
+
+            void FirstFrame(object? s, object e)
+            {
+                CompositionTarget.Rendering -= FirstFrame;
+                DiagLog.Write($"popup-ms:{sw.ElapsedMilliseconds}");
+            }
         }
-        var sw = Stopwatch.StartNew();
-        _trim.Stop();
-        _target = PasteService.CaptureTarget();
-        if (_target == _hwnd) _target = 0;
-
-        Search.Text = "";
-        Tabs.SelectedItem = Tabs.Items[0];
-        CloseEditor();
-        Reload();
-        PlaceNearCursor();
-        AppWindow.Show(true);
-        Activate();
-        PasteService.Focus(_hwnd);
-        _visible = true;
-        Search.Focus(FocusState.Programmatic);
-        CompositionTarget.Rendering += FirstFrame;
-        _ = EnsureForegroundAsync();
-
-        void FirstFrame(object? s, object e)
+        catch (Exception e)
         {
-            CompositionTarget.Rendering -= FirstFrame;
-            DiagLog.Write($"popup-ms:{sw.ElapsedMilliseconds}");
+            // Fire-and-forget caller: never lose a failure silently.
+            DiagLog.Write("popup-open-failed-" + e.GetType().Name);
+        }
+        finally
+        {
+            _opening = false;
         }
     }
 
@@ -155,7 +173,7 @@ public sealed partial class PopupWindow : Window
     {
         _visible = false;
         AppWindow.Hide();
-        _items.Clear(); // drop thumbnails while hidden
+        Vm.Close();
         _trim.Start();
     }
 
@@ -172,7 +190,8 @@ public sealed partial class PopupWindow : Window
         var area = DisplayArea.GetFromPoint(new PointInt32(p.X, p.Y), DisplayAreaFallback.Nearest).WorkArea;
         double scale = GetDpiForWindow(_hwnd) / 96.0;
         int w = (int)(WidthDip * scale), h = (int)(HeightDip * scale);
-        int x = Math.Clamp(p.X, area.X, area.X + area.Width - w);
+        // Opens to the side the language reads toward.
+        int x = Math.Clamp(AppLanguage.IsRightToLeft ? p.X - w : p.X, area.X, area.X + area.Width - w);
         int y = p.Y + h <= area.Y + area.Height ? p.Y : p.Y - h; // open upward near the bottom edge
         y = Math.Clamp(y, area.Y, area.Y + area.Height - h);
         AppWindow.MoveAndResize(new RectInt32(x, y, w, h));
@@ -191,68 +210,59 @@ public sealed partial class PopupWindow : Window
         InputNonClientPointerSource.GetForWindowId(AppWindow.Id).SetRegionRects(NonClientRegionKind.Caption, [band]);
     }
 
-    // ---------- data ----------
+    // ---------- list ----------
 
-    private Tab CurrentTab => TabOrder[Math.Max(0, Tabs.Items.IndexOf(Tabs.SelectedItem))];
-
-    public void OnCaptured()
+    /// <summary>Keeps the controls that are not bound in step with the model.</summary>
+    private void OnModelChanged(object? sender, PropertyChangedEventArgs e)
     {
-        if (_visible && _editingNote == null) Reload();
+        if (e.PropertyName == nameof(PopupViewModel.Selected))
+        {
+            List.SelectedItem = Vm.Selected;
+            if (Vm.Selected != null) List.ScrollIntoView(Vm.Selected);
+        }
+        else if (e.PropertyName == nameof(PopupViewModel.Tab))
+        {
+            Tabs.SelectedItem = Tabs.Items[Array.IndexOf(TabOrder, Vm.Tab)];
+            NameTabs();
+        }
     }
 
-    private void Reload()
+    private void OnSelectionChanged(object sender, SelectionChangedEventArgs e) =>
+        Vm.Selected = List.SelectedItem as ItemViewModel;
+
+    /// <summary>Tabs are icons, with the name on the selected one only: the names do not fit side by side in
+    /// every language. Set from code, since the window's bindings start only when it is first shown.</summary>
+    private void NameTabs()
     {
-        long? keep = (List.SelectedItem as ItemVm)?.Id;
-        _items.Clear();
-        _total = 0;
-        try
+        for (int i = 0; i < TabOrder.Length; i++)
         {
-            var page = Vault.Query(Search.Text, CurrentTab, 0, PageSize);
-            _total = page.Total;
-            foreach (var s in page.Items) _items.Add(new ItemVm(s));
+            var item = Tabs.Items[i];
+            string name = TabName(TabOrder[i]);
+            AutomationProperties.SetName(item, name);
+            ToolTipService.SetToolTip(item, name);
+            item.Text = TabOrder[i] == Vm.Tab ? name : "";
         }
-        catch (VaultException e)
-        {
-            DiagLog.Write($"query-failed:{e.Code}");
-        }
-        int idx = keep is long k ? Math.Max(0, IndexOf(k)) : 0;
-        List.SelectedIndex = _items.Count > 0 ? idx : -1;
-        if (_items.Count > 0) List.ScrollIntoView(_items[List.SelectedIndex]);
-        UpdateEmptyState();
-        UpdateFooter();
     }
 
-    private int IndexOf(long id)
+    private static string TabName(Tab tab) => tab switch
     {
-        for (int i = 0; i < _items.Count; i++)
-            if (_items[i].Id == id) return i;
-        return -1;
+        Tab.Text => Strings.TabText,
+        Tab.Images => Strings.TabImages,
+        Tab.Videos => Strings.TabVideos,
+        Tab.Files => Strings.TabFiles,
+        Tab.Notes => Strings.TabNotes,
+        _ => Strings.TabAll,
+    };
+
+    private void OnTabChanged(SelectorBar sender, SelectorBarSelectionChangedEventArgs args)
+    {
+        int i = sender.Items.IndexOf(sender.SelectedItem);
+        if (i >= 0) Vm.Tab = TabOrder[i];
     }
 
     private void MaybeLoadMore(ScrollViewer sv)
     {
-        if (_loadingMore || (ulong)_items.Count >= _total) return;
-        if (sv.VerticalOffset < sv.ScrollableHeight - sv.ViewportHeight) return;
-        LoadMore();
-    }
-
-    private void LoadMore()
-    {
-        _loadingMore = true;
-        try
-        {
-            var page = Vault.Query(Search.Text, CurrentTab, _items.Count, PageSize);
-            foreach (var s in page.Items) _items.Add(new ItemVm(s));
-            _total = page.Total;
-        }
-        catch (VaultException e)
-        {
-            DiagLog.Write($"query-failed:{e.Code}");
-        }
-        finally
-        {
-            _loadingMore = false;
-        }
+        if (sv.VerticalOffset >= sv.ScrollableHeight - sv.ViewportHeight) _ = Vm.LoadMoreAsync();
     }
 
     private ScrollViewer? FindScrollViewer()
@@ -263,109 +273,48 @@ public sealed partial class PopupWindow : Window
         return d as ScrollViewer;
     }
 
-    private void UpdateEmptyState()
-    {
-        bool empty = _items.Count == 0 && _editingNote == null;
-        Empty.Visibility = empty ? Visibility.Visible : Visibility.Collapsed;
-        EmptyAction.Visibility = Visibility.Collapsed;
-        if (!empty) return;
-        if (Search.Text.Length > 0)
-        {
-            EmptyTitle.Text = $"Nessun risultato per “{Search.Text}”";
-            EmptyHint.Text = "Puoi filtrare con app:nome, tipo:immagine, oggi, ieri o data:2026-11-28.";
-        }
-        else if (CurrentTab == Tab.Notes)
-        {
-            EmptyTitle.Text = "Nessuna nota";
-            EmptyHint.Text = "Le note restano finché non le elimini.";
-            EmptyAction.Visibility = Visibility.Visible;
-        }
-        else
-        {
-            EmptyTitle.Text = "Niente da mostrare";
-            EmptyHint.Text = App.Current.Settings.Paused
-                ? "La cattura è in pausa. Riattivala dal menu dell'icona nella barra."
-                : "Copia qualcosa con Ctrl+C e lo ritrovi qui.";
-        }
-    }
-
-    private void UpdateFooter()
-    {
-        if (_editingNote != null)
-            Footer.Text = "Ctrl+Invio salva · Esc annulla";
-        else if (App.Current.Settings.Paused)
-            Footer.Text = "Cattura in pausa";
-        else
-            Footer.Text = _total switch
-            {
-                0 => "",
-                1 => "1 voce · Invio incolla · Maiusc+Invio testo semplice",
-                _ => $"{_total.ToString("N0", ItCulture)} voci · Invio incolla · Maiusc+Invio testo semplice",
-            };
-        NewNote.Visibility = _editingNote == null ? Visibility.Visible : Visibility.Collapsed;
-    }
-
-    // ---------- events ----------
-
-    private void OnSearchChanged(object sender, TextChangedEventArgs e)
-    {
-        if (!_visible) return;
-        _searchDebounce.Stop();
-        _searchDebounce.Start();
-    }
-
-    private void OnTabChanged(SelectorBar sender, SelectorBarSelectionChangedEventArgs args)
-    {
-        if (_visible) Reload();
-    }
-
-    private void OnItemClick(object sender, ItemClickEventArgs e)
-    {
-        if (e.ClickedItem is ItemVm vm) _ = PasteAsync(vm, plain: false);
-    }
-
     private void OnContainerContentChanging(ListViewBase sender, ContainerContentChangingEventArgs args)
     {
-        if (!args.InRecycleQueue && args.Item is ItemVm vm) _ = vm.EnsureThumbnailAsync(Vault);
+        if (!args.InRecycleQueue && args.Item is ItemView row) _ = row.EnsureThumbnailAsync(Vault);
     }
 
-    private void OnOpenSettings(object sender, RoutedEventArgs e)
-    {
-        Hide();
-        App.Current.ShowSettings();
-    }
+    // ---------- keys and pointer ----------
 
     private void OnPreviewKeyDown(object sender, KeyRoutedEventArgs e)
     {
         bool ctrl = IsDown(VirtualKey.Control), shift = IsDown(VirtualKey.Shift);
-        if (_editingNote != null)
+        if (Vm.IsEditing)
         {
-            if (e.Key == VirtualKey.Escape) { CloseEditor(); e.Handled = true; }
-            else if (ctrl && (e.Key == VirtualKey.Enter || e.Key == VirtualKey.S)) { SaveEditor(); e.Handled = true; }
+            if (e.Key == VirtualKey.Escape) { CancelNote(); e.Handled = true; }
+            else if (ctrl && (e.Key == VirtualKey.Enter || e.Key == VirtualKey.S)) { _ = SaveNoteAsync(); e.Handled = true; }
             return;
         }
-        var selected = List.SelectedItem as ItemVm;
+        // A focused button keeps Enter for itself.
+        if (e.Key == VirtualKey.Enter && FocusManager.GetFocusedElement(Root.XamlRoot) is ButtonBase) return;
+        var selected = Vm.Selected;
         switch (e.Key)
         {
             case VirtualKey.Escape:
-                if (Search.Text.Length > 0) Search.Text = "";
+                if (Vm.SearchText.Length > 0) Vm.SearchText = "";
                 else Hide();
                 break;
-            case VirtualKey.Enter when selected != null:
-                _ = PasteAsync(selected, plain: shift);
+            case VirtualKey.Enter:
+                _ = PasteSelectionAsync(plain: shift);
                 break;
-            case VirtualKey.Down: Move(1); break;
-            case VirtualKey.Up: Move(-1); break;
-            case VirtualKey.PageDown: Move(6); break;
-            case VirtualKey.PageUp: Move(-6); break;
-            case VirtualKey.Tab when ctrl: SwitchTab(shift ? -1 : 1); break;
+            case VirtualKey.Down: Vm.Move(1); break;
+            case VirtualKey.Up: Vm.Move(-1); break;
+            case VirtualKey.PageDown: Vm.Move(6); break;
+            case VirtualKey.PageUp: Vm.Move(-6); break;
+            case VirtualKey.Tab when ctrl:
+                Vm.Tab = TabOrder[(Array.IndexOf(TabOrder, Vm.Tab) + (shift ? -1 : 1) + TabOrder.Length) % TabOrder.Length];
+                break;
             case >= VirtualKey.Number1 and <= VirtualKey.Number6 when ctrl:
-                Tabs.SelectedItem = Tabs.Items[e.Key - VirtualKey.Number1];
+                Vm.Tab = TabOrder[e.Key - VirtualKey.Number1];
                 break;
-            case VirtualKey.P when ctrl && selected != null: TogglePin(selected); break;
-            case VirtualKey.Delete when shift && selected != null: DeleteItem(selected); break;
-            case VirtualKey.N when ctrl: OpenEditor(null); break;
-            case VirtualKey.E when ctrl && selected?.Kind == ItemKind.Note: OpenEditor(selected); break;
+            case VirtualKey.P when ctrl && selected != null: _ = Vm.TogglePinAsync(selected); break;
+            case VirtualKey.Delete when shift && selected != null: _ = Vm.DeleteAsync(selected); break;
+            case VirtualKey.N when ctrl: _ = EditNoteAsync(null); break;
+            case VirtualKey.E when ctrl && selected?.Kind == ItemKind.Note: _ = EditNoteAsync(selected); break;
             default: return;
         }
         e.Handled = true;
@@ -374,75 +323,101 @@ public sealed partial class PopupWindow : Window
     private static bool IsDown(VirtualKey k) =>
         InputKeyboardSource.GetKeyStateForCurrentThread(k).HasFlag(Windows.UI.Core.CoreVirtualKeyStates.Down);
 
-    private void Move(int delta)
+    private static ItemViewModel? Row(object sender) => (sender as FrameworkElement)?.DataContext as ItemViewModel;
+
+    private void OnItemClick(object sender, ItemClickEventArgs e)
     {
-        if (_items.Count == 0) return;
-        int i = Math.Clamp(List.SelectedIndex + delta, 0, _items.Count - 1);
-        if (i == _items.Count - 1 && (ulong)_items.Count < _total) LoadMore();
-        List.SelectedIndex = i;
-        List.ScrollIntoView(_items[i]);
+        if (e.ClickedItem is ItemViewModel item) _ = PasteAsync(item, plain: false);
     }
 
-    private void SwitchTab(int delta)
+    private void OnRowEntered(object sender, PointerRoutedEventArgs e)
     {
-        int i = (Tabs.Items.IndexOf(Tabs.SelectedItem) + delta + Tabs.Items.Count) % Tabs.Items.Count;
-        Tabs.SelectedItem = Tabs.Items[i];
+        if (Row(sender) is { } item) item.IsHovered = true;
+    }
+
+    private void OnRowExited(object sender, PointerRoutedEventArgs e)
+    {
+        if (Row(sender) is { } item) item.IsHovered = false;
+    }
+
+    private void OnRowPin(object sender, RoutedEventArgs e)
+    {
+        if (Row(sender) is not { } item) return;
+        Search.Focus(FocusState.Programmatic); // the button goes away with the old row
+        _ = Vm.TogglePinAsync(item);
+    }
+
+    private void OnRowDelete(object sender, RoutedEventArgs e)
+    {
+        if (Row(sender) is not { } item) return;
+        Search.Focus(FocusState.Programmatic);
+        _ = Vm.DeleteAsync(item);
+    }
+
+    private void OnRowMore(object sender, RoutedEventArgs e)
+    {
+        if (Row(sender) is { } item) RowMenu(item).ShowAt((FrameworkElement)sender);
     }
 
     private void OnItemContextRequested(UIElement sender, ContextRequestedEventArgs args)
     {
-        if ((sender as FrameworkElement)?.DataContext is not ItemVm vm) return;
-        List.SelectedItem = vm;
-        var menu = new MenuFlyout();
-        menu.Items.Add(Item("Incolla", "Invio", () => _ = PasteAsync(vm, false)));
-        if (vm.Kind is not ItemKind.Image)
-            menu.Items.Add(Item("Incolla come testo semplice", "Maiusc+Invio", () => _ = PasteAsync(vm, true)));
-        menu.Items.Add(Item(vm.Summary.Pinned ? "Sblocca" : "Fissa", "Ctrl+P", () => TogglePin(vm)));
-        if (vm.Kind == ItemKind.Note) menu.Items.Add(Item("Modifica nota", "Ctrl+E", () => OpenEditor(vm)));
-        menu.Items.Add(new MenuFlyoutSeparator());
-        menu.Items.Add(Item("Elimina", "Maiusc+Canc", () => DeleteItem(vm)));
-        menu.ShowAt(sender, new Microsoft.UI.Xaml.Controls.Primitives.FlyoutShowOptions());
+        if (Row(sender) is not { } item) return;
+        Vm.Selected = item;
+        RowMenu(item).ShowAt(sender, new FlyoutShowOptions());
         args.Handled = true;
-
-        static MenuFlyoutItem Item(string text, string keys, Action a)
-        {
-            var mi = new MenuFlyoutItem { Text = text, KeyboardAcceleratorTextOverride = keys };
-            mi.Click += (_, _) => a();
-            return mi;
-        }
     }
 
-    // ---------- actions ----------
-
-    private void TogglePin(ItemVm vm)
+    private MenuFlyout RowMenu(ItemViewModel item)
     {
-        try
+        var menu = new MenuFlyout();
+        menu.Items.Add(Entry(Strings.Paste, Strings.KeyEnter, "", () => _ = PasteAsync(item, false)));
+        if (item.Kind != ItemKind.Image)
+            menu.Items.Add(Entry(Strings.PastePlain, $"{Strings.KeyShift}+{Strings.KeyEnter}", "", () => _ = PasteAsync(item, true)));
+        menu.Items.Add(Entry(item.PinLabel, "Ctrl+P", item.PinGlyph, () => _ = Vm.TogglePinAsync(item)));
+
+        var expiry = new MenuFlyoutSubItem { Text = Strings.ExpiryMenu, Icon = new FontIcon { Glyph = "" } };
+        foreach (var (text, choice) in new[]
         {
-            Vault.SetPinned(vm.Id, !vm.Summary.Pinned);
-            Reload();
-        }
-        catch (VaultException e) { DiagLog.Write($"pin-failed:{e.Code}"); }
+            (Strings.ExpiryHour, ExpiryChoice.Hour), (Strings.ExpiryDay, ExpiryChoice.Day),
+            (Strings.ExpiryWeek, ExpiryChoice.Week), (Strings.ExpiryNever, ExpiryChoice.Never),
+            (Strings.ExpiryDefault, ExpiryChoice.Default),
+        })
+            expiry.Items.Add(Entry(text, "", null, () => _ = Vm.SetExpiryAsync(item, choice)));
+        menu.Items.Add(expiry);
+
+        if (item.Kind == ItemKind.Note) menu.Items.Add(Entry(Strings.EditNote, "Ctrl+E", "", () => _ = EditNoteAsync(item)));
+        menu.Items.Add(new MenuFlyoutSeparator());
+        menu.Items.Add(Entry(Strings.Delete, $"{Strings.KeyShift}+{Strings.KeyDelete}", "", () => _ = Vm.DeleteAsync(item)));
+        return menu;
     }
 
-    private void DeleteItem(ItemVm vm)
+    private static MenuFlyoutItem Entry(string text, string keys, string? glyph, Action run)
     {
-        int idx = List.SelectedIndex;
-        try
-        {
-            Vault.Delete(vm.Id);
-            _items.Remove(vm);
-            _total = _total > 0 ? _total - 1 : 0;
-            if (_items.Count > 0) List.SelectedIndex = Math.Min(idx, _items.Count - 1);
-            UpdateEmptyState();
-            UpdateFooter();
-        }
-        catch (VaultException e) { DiagLog.Write($"delete-failed:{e.Code}"); }
+        var entry = new MenuFlyoutItem { Text = text, KeyboardAcceleratorTextOverride = keys };
+        if (glyph != null) entry.Icon = new FontIcon { Glyph = glyph };
+        entry.Click += (_, _) => run();
+        return entry;
     }
 
-    private async Task PasteAsync(ItemVm vm, bool plain)
+    private void OnOpenSettings(object sender, RoutedEventArgs e)
     {
+        Hide();
+        App.Current.ShowSettings();
+    }
+
+    // ---------- paste ----------
+
+    private async Task PasteSelectionAsync(bool plain)
+    {
+        Vm.SearchText = Search.Text; // in case the binding has not caught up with the last key
+        if (await Vm.AcceptAsync() is { } item) await PasteAsync(item, plain);
+    }
+
+    private async Task PasteAsync(ItemViewModel item, bool plain)
+    {
+        if (!_visible) return; // a second request for the same popup
         nint target = _target;
-        var summary = vm.Summary;
+        var summary = item.Summary;
         Hide();
         try
         {
@@ -487,63 +462,25 @@ public sealed partial class PopupWindow : Window
 
     // ---------- notes ----------
 
-    private void OnNewNote(object sender, RoutedEventArgs e) => OpenEditor(null);
-    private void OnSaveNote(object sender, RoutedEventArgs e) => SaveEditor();
-    private void OnCancelNote(object sender, RoutedEventArgs e) => CloseEditor();
+    private void OnNewNote(object sender, RoutedEventArgs e) => _ = EditNoteAsync(null);
+    private void OnSaveNote(object sender, RoutedEventArgs e) => _ = SaveNoteAsync();
+    private void OnCancelNote(object sender, RoutedEventArgs e) => CancelNote();
 
-    private void OpenEditor(ItemVm? note)
+    private async Task EditNoteAsync(ItemViewModel? note)
     {
-        _editingNote = note?.Id ?? 0;
-        NoteTitle.Text = note?.Summary.Title ?? "";
-        NoteBody.Text = "";
-        if (note != null)
-        {
-            try { NoteBody.Text = Vault.GetContent(note.Id).Content; }
-            catch (VaultException e) { DiagLog.Write($"note-read-failed:{e.Code}"); }
-        }
-        Editor.Visibility = Visibility.Visible;
-        List.Visibility = Visibility.Collapsed;
-        Empty.Visibility = Visibility.Collapsed;
-        Search.IsEnabled = false;
-        Tabs.IsEnabled = false;
-        UpdateFooter();
-        (note == null ? NoteTitle : NoteBody).Focus(FocusState.Programmatic);
+        await Vm.EditNoteAsync(note);
+        if (Vm.IsEditing) (note == null ? NoteTitle : NoteBody).Focus(FocusState.Programmatic);
     }
 
-    private void SaveEditor()
+    private async Task SaveNoteAsync()
     {
-        if (string.IsNullOrWhiteSpace(NoteBody.Text) && string.IsNullOrWhiteSpace(NoteTitle.Text))
-        {
-            CloseEditor();
-            return;
-        }
-        try
-        {
-            Vault.UpsertNote(_editingNote is > 0 ? _editingNote : null, NoteTitle.Text, NoteBody.Text);
-        }
-        catch (VaultException e)
-        {
-            DiagLog.Write($"note-save-failed:{e.Code}");
-            return;
-        }
-        CloseEditor();
-        Tabs.SelectedItem = Tabs.Items[Array.IndexOf(TabOrder, Tab.Notes)];
-        Reload();
+        await Vm.SaveNoteAsync();
+        if (!Vm.IsEditing) Search.Focus(FocusState.Programmatic);
     }
 
-    private void CloseEditor()
+    private void CancelNote()
     {
-        bool wasOpen = _editingNote != null;
-        _editingNote = null;
-        Editor.Visibility = Visibility.Collapsed;
-        List.Visibility = Visibility.Visible;
-        Search.IsEnabled = true;
-        Tabs.IsEnabled = true;
-        if (wasOpen)
-        {
-            UpdateEmptyState();
-            UpdateFooter();
-            Search.Focus(FocusState.Programmatic);
-        }
+        Vm.CancelNote();
+        Search.Focus(FocusState.Programmatic);
     }
 }

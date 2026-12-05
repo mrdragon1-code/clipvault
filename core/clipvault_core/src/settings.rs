@@ -49,6 +49,33 @@ impl Default for RetentionConfig {
     }
 }
 
+/// Built-in exclusion of password managers, authenticators and crypto wallets (see `sensitive`).
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(default, rename_all = "camelCase")]
+pub struct SensitiveConfig {
+    pub enabled: bool,
+    pub password_managers: bool,
+    pub authenticators: bool,
+    pub wallets: bool,
+}
+
+impl Default for SensitiveConfig {
+    fn default() -> Self {
+        Self { enabled: true, password_managers: true, authenticators: true, wallets: true }
+    }
+}
+
+impl SensitiveConfig {
+    pub fn includes(&self, category: &str) -> bool {
+        match category {
+            "passwordManagers" => self.password_managers,
+            "authenticators" => self.authenticators,
+            "wallets" => self.wallets,
+            _ => false,
+        }
+    }
+}
+
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(default, rename_all = "camelCase")]
 pub struct Settings {
@@ -57,6 +84,7 @@ pub struct Settings {
     pub retention: RetentionConfig,
     /// Executable names (e.g. "keepass.exe"), compared case-insensitively.
     pub excluded_apps: Vec<String>,
+    pub sensitive: SensitiveConfig,
     pub max_image_bytes: u64,
     // Values below are only used by the Windows shell side; kept here so all settings live in one encrypted place.
     pub start_with_windows: bool,
@@ -67,6 +95,16 @@ pub struct Settings {
     pub paused: bool,
     /// Turn off the built-in Windows clipboard history while ClipVault runs.
     pub disable_windows_history: bool,
+    /// BCP-47 tag chosen by the user; empty follows Windows.
+    pub language: String,
+    /// Colour preset name.
+    pub preset: String,
+    /// "#RRGGBB"; empty uses the preset's own accent.
+    pub accent: String,
+    /// "auto" | "mica" | "acrylic" | "solid"
+    pub backdrop: String,
+    /// "comfortable" | "compact"
+    pub density: String,
 }
 
 impl Default for Settings {
@@ -76,12 +114,18 @@ impl Default for Settings {
             filters: FilterConfig::default(),
             retention: RetentionConfig::default(),
             excluded_apps: Vec::new(),
+            sensitive: SensitiveConfig::default(),
             max_image_bytes: 20 * 1024 * 1024,
             start_with_windows: true,
             theme: "system".into(),
             hotkey: "Win+V".into(),
             paused: false,
             disable_windows_history: true,
+            language: String::new(),
+            preset: "windows".into(),
+            accent: String::new(),
+            backdrop: "auto".into(),
+            density: "comfortable".into(),
         }
     }
 }
@@ -108,6 +152,29 @@ impl Settings {
         }
         if self.hotkey.trim().is_empty() {
             self.hotkey = "Win+V".into();
+        }
+        let tag = self.language.trim();
+        self.language = if tag.len() <= 16 && tag.chars().all(|c| c.is_ascii_alphanumeric() || c == '-') {
+            tag.to_string()
+        } else {
+            String::new()
+        };
+        let preset = self.preset.trim().to_lowercase();
+        self.preset = if !preset.is_empty() && preset.len() <= 24 && preset.chars().all(|c| c.is_ascii_alphanumeric()) {
+            preset
+        } else {
+            "windows".into()
+        };
+        let accent = self.accent.trim();
+        self.accent = match accent.strip_prefix('#') {
+            Some(hex) if hex.len() == 6 && hex.chars().all(|c| c.is_ascii_hexdigit()) => accent.to_ascii_uppercase(),
+            _ => String::new(),
+        };
+        if !matches!(self.backdrop.as_str(), "auto" | "mica" | "acrylic" | "solid") {
+            self.backdrop = "auto".into();
+        }
+        if !matches!(self.density.as_str(), "comfortable" | "compact") {
+            self.density = "comfortable".into();
         }
         self
     }
@@ -139,6 +206,42 @@ mod tests {
         assert_eq!(s.theme, "dark");
         assert_eq!(s.retention.text_days, 3);
         assert_eq!(s.retention.image_days, 7);
+    }
+
+    #[test]
+    fn settings_written_by_1_1_0_get_the_new_defaults() {
+        let old = r#"{"capture":{"text":true},"filters":{},"retention":{"textDays":30},"excludedApps":[],"maxImageBytes":20971520,"startWithWindows":true,"theme":"dark","hotkey":"Win+V","paused":false,"disableWindowsHistory":true}"#;
+        let s = serde_json::from_str::<Settings>(old).unwrap().normalized();
+        assert_eq!(s.theme, "dark");
+        assert!(s.sensitive.enabled && s.sensitive.password_managers && s.sensitive.authenticators && s.sensitive.wallets);
+        assert_eq!((s.language.as_str(), s.preset.as_str(), s.accent.as_str()), ("", "windows", ""));
+        assert_eq!((s.backdrop.as_str(), s.density.as_str()), ("auto", "comfortable"));
+    }
+
+    #[test]
+    fn appearance_and_language_values_are_cleaned() {
+        let s = Settings {
+            language: " pt-BR ".into(),
+            preset: "Carta".into(),
+            accent: "#3b82a0".into(),
+            backdrop: "mica".into(),
+            density: "compact".into(),
+            ..Settings::default()
+        }
+        .normalized();
+        assert_eq!((s.language.as_str(), s.preset.as_str(), s.accent.as_str()), ("pt-BR", "carta", "#3B82A0"));
+        assert_eq!((s.backdrop.as_str(), s.density.as_str()), ("mica", "compact"));
+        let bad = Settings {
+            language: "..\\x".into(),
+            preset: "a b".into(),
+            accent: "#12345é".into(),
+            backdrop: "glass".into(),
+            density: "tiny".into(),
+            ..Settings::default()
+        }
+        .normalized();
+        assert_eq!((bad.language.as_str(), bad.preset.as_str(), bad.accent.as_str()), ("", "windows", ""));
+        assert_eq!((bad.backdrop.as_str(), bad.density.as_str()), ("auto", "comfortable"));
     }
 
     #[test]

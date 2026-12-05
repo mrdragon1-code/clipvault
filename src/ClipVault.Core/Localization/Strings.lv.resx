@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Atvērt ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pauzēt tveršanu</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Iziet</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, tveršana pauzēta</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, atvērt: {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault nevar palaist. Restartējiet datoru; ja tas atkārtojas, pārinstalējiet lietotni. Šifrētā vēsture paliek, kur ir.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Vēsturi nevar atvērt</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Šī Windows konta atslēga neatver šifrēto arhīvu. Tā notiek, ja fails ir no cita datora vai konta vai ir bojāts.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Varat sākt no jauna ar tukšu arhīvu. Pašreizējie faili netiek dzēsti: tie tiek nolikti malā ar galotni .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Sākt ar tukšu arhīvu</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Iziet</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Failus nevar pārvietot. Aizveriet citas programmas, kas tos izmanto, un mēģiniet vēlreiz.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Jaunais arhīvs neatveras. Restartējiet datoru un mēģiniet vēlreiz; ja nepietiek, pārinstalējiet ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows neļāva ClipVault pārņemt Win+V. Mēģiniet vēlreiz vai restartējiet ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} jau izmanto cita lietotne. Iepriekšējais īsinājumtaustiņš paliek aktīvs.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} jau izmanto cita lietotne. Iestatījumos izvēlieties citu.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Iestatījumi</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Meklēt</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Meklēt starpliktuves vēsturē</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Viss</value></data>
+  <data name="TabText" xml:space="preserve"><value>Teksts</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Attēli</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Video</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Faili</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Piezīmes</value></data>
+  <data name="ListName" xml:space="preserve"><value>Starpliktuves vēsture</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Virsraksts</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Teksts</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Atcelt</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Saglabāt piezīmi</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Jauna piezīme</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Jauna piezīme (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Izveidot piezīmi</value></data>
+  <data name="KindText" xml:space="preserve"><value>Teksts</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Saite</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Attēls</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Fails</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>Faili: {0}</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>Video: {0}</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Piezīme</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Attēls {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(tukšs)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, piesprausts</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Piesprausts</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>tikko</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>pirms {0} min</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>vakar {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Beidzas: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} d.</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Nav rezultātu vaicājumam “{0}”</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Filtrējiet: app:nosaukums, type:image, today, yesterday vai date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Piezīmju nav</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Piezīmes paliek, līdz tās izdzēšat</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Nav ko rādīt</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Tveršana ir pauzēta. Ieslēdziet to atkal paziņojumu apgabala ikonas izvēlnē.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Nokopējiet kaut ko ar Ctrl+C, un atradīsiet to šeit</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Tveršana pauzēta</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Vienumi: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>ielīmēt</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>tikai teksts</value></data>
+  <data name="HintSave" xml:space="preserve"><value>saglabāt</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>atcelt</value></data>
+  <data name="Paste" xml:space="preserve"><value>Ielīmēt</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Ielīmēt kā vienkāršu tekstu</value></data>
+  <data name="Pin" xml:space="preserve"><value>Piespraust</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Atspraust</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Rediģēt piezīmi</value></data>
+  <data name="Delete" xml:space="preserve"><value>Dzēst</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Derīgums</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Pēc 1 stundas</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Pēc 1 dienas</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>Pēc 7 dienām</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Nekad (piespraust)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Vispārīgais noteikums</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Citas darbības</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>ClipVault iestatījumi</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Vispārīgi</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Izskats</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Tveršana</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Konfidencialitāte</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Derīgums</value></data>
+  <data name="NavData" xml:space="preserve"><value>Dati</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Par</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Palaist kopā ar Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Izslēgt Windows starpliktuves vēsturi</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Tā vēsture netiek glabāta divreiz. Iepriekšējā vērtība atgriežas, ja šo izslēdzat vai atinstalējat lietotni.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Atvēršanas īsinājumtaustiņš</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Atlasiet lodziņu un nospiediet taustiņus. Win+V aizstāj Windows kombināciju.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Tagad nospiediet taustiņus. Esc atceļ.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Izmantot Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Izmantojiet Ctrl, Alt vai Win kopā ar burtu, ciparu vai F taustiņu</value></data>
+  <data name="Language" xml:space="preserve"><value>Valoda</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Lai mainītu valodu, ClipVault restartējas</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Kā sistēmā Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Režīms</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Gaišs</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Tumšs</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Pauzēt tveršanu</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Pauzes laikā nekas no kopētā netiek saglabāts</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Ko saglabāt</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Saites</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Faili (tiek glabāts tikai ceļš)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Video (tikai ceļš, priekšskatījumu nodrošina Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Lielākais attēls (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Lielāki attēli netiek saglabāti</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Nesaglabājami sensitīvi dati</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Viss atbilstošais tiek uzreiz atmests un nekad nenonāk datubāzē. Kopijas, ko paroļu pārvaldnieki atzīmē kā slepenas, vienmēr tiek izlaistas.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Iespējamas paroles</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Piekļuves pilnvaras (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API atslēgas un privātās atslēgas</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Karšu numuri</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Izlaist sensitīvas lietotnes</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Nekas, kas kopēts no šīm programmām, netiek saglabāts</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Paroļu pārvaldnieki</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Autentifikācijas lietotnes</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Kriptomaki</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Pārlūka paplašinājumi darbojas pārlūkā (piemēram, chrome.exe), tāpēc netiek atpazīti. Jau saglabātie vienumi paliek.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Citas izslēgtās lietotnes</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Pievienojiet programmas, kuru kopijas nedrīkst saglabāt</value></data>
+  <data name="AppName" xml:space="preserve"><value>Programmas nosaukums</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Pievienot</value></data>
+  <data name="Remove" xml:space="preserve"><value>Noņemt</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Ierakstiet programmas faila nosaukumu, piemēram, keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Dienas skaita no pēdējās lietošanas. Noteikumi neskar piespraustos vienumus un piezīmes.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Nekad</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 diena</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 dienas</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 dienas</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 dienas</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 dienas</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Pielāgots</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: dienas</value></data>
+  <data name="Limits" xml:space="preserve"><value>Ierobežojumi</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Lielākais vienumu skaits</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Lielākā vieta (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 nozīmē bez ierobežojuma</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Aizņemts</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Vienumi</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Vieta</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} no {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, bez ierobežojuma</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Vai lietot jauno noteikumu?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Uzreiz dzēšamie vienumi: {0}. Tos nevarēs atgūt. Piespraustie vienumi un piezīmes paliek.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Lietot un dzēst</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Saglabātie vienumi: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Notīrīt vēsturi</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Dzēš visu, izņemot piespraustos vienumus un piezīmes</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Vai notīrīt vēsturi?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Tiek dzēsti visi vienumi, izņemot piespraustos un piezīmes. To nevar atsaukt.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Dzēst visus vienumus</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Arī piespraustos un piezīmes. Iestatījumi paliek.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Vai dzēst visus vienumus?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Tiek dzēsti visi vienumi, arī piespraustie un piezīmes. To nevar atsaukt.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Viss paliek šajā datorā, šifrēts. ClipVault neizmanto tīklu un nesūta datus.</value></data>
+  <data name="Version" xml:space="preserve"><value>Versija {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafīts</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Papīrs</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Tinte</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Mežs</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terakota</value></data>
+  <data name="Theme" xml:space="preserve"><value>Dizains</value></data>
+  <data name="Accent" xml:space="preserve"><value>Akcenta krāsa</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>No dizaina</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Izvēlēties</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Lietot</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Lietot dizaina krāsu</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Fons</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automātisks</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Akrils</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Vienkrāsains</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Saraksts</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Brīvs</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Kompakts</value></data>
+  <data name="Close" xml:space="preserve"><value>Aizvērt</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Dzēst visus datus</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Vēsture, piezīmes, iestatījumi, šifrēšanas atslēga un diagnostikas žurnāls tiek izdzēsti no šī datora. ClipVault restartējas kā jauns.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Vai dzēst visus datus?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Pazūd arī piespraustie vienumi un piezīmes. To nevar atsaukt.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Saprotu, ka neko nevarēs atgūt</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Dzēst un restartēt</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault nevarēja izdzēst visus datus. Aizveriet programmas, kas izmanto tā mapi, un palaidiet to vēlreiz.</value></data>
+</root>

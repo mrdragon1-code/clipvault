@@ -1,3 +1,4 @@
+using ClipVault.Core.Localization;
 using Microsoft.UI.Xaml;
 
 namespace ClipVault.App;
@@ -9,6 +10,7 @@ public sealed partial class RecoveryWindow : Window
     public RecoveryWindow(Action reset)
     {
         InitializeComponent();
+        ReadingDirection.Apply(this, Root);
         _reset = reset;
         AppWindow.Resize(new Windows.Graphics.SizeInt32(640, 360));
     }
@@ -22,13 +24,13 @@ public sealed partial class RecoveryWindow : Window
         }
         catch (IOException)
         {
-            Error.Text = "Non riesco a spostare i file. Chiudi altri programmi che li usano e riprova.";
+            Error.Text = Strings.RecoveryMoveFailed;
             Error.Visibility = Visibility.Visible;
         }
         catch (Exception ex)
         {
             ClipVault.Core.DiagLog.Write("reset-failed-" + ex.GetType().Name);
-            Error.Text = "Il nuovo archivio non si apre. Riavvia il PC e riprova; se non basta, reinstalla ClipVault.";
+            Error.Text = Strings.RecoveryOpenFailed;
             Error.Visibility = Visibility.Visible;
         }
     }

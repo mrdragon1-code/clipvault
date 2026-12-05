@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Ireki ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pausatu kaptura</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Irten</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, kaptura pausatuta</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, ireki {1} sakatuta</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault ezin da abiarazi. Berrabiarazi ordenagailua; berriro gertatzen bada, instalatu aplikazioa berriro. Zure historia zifratua dagoen lekuan geratzen da.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Ezin da historia ireki</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Windows kontu honen gakoak ez du artxibo zifratua irekitzen. Fitxategia beste ordenagailu edo kontu batetik datorrenean gertatzen da, edo hondatuta dagoenean.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Artxibo huts batekin hasi zaitezke berriro. Oraingo fitxategiak ez dira ezabatzen: .unreadable atzizkiarekin bazterrean uzten dira.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Hasi artxibo huts batekin</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Irten</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Ezin dira fitxategiak mugitu. Itxi haiek erabiltzen ari diren beste programak eta saiatu berriro.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Artxibo berria ez da irekitzen. Berrabiarazi ordenagailua eta saiatu berriro; hori nahikoa ez bada, instalatu ClipVault berriro.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windowsek ez dio utzi ClipVaulti Win+V hartzen. Saiatu berriro edo berrabiarazi ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} beste aplikazio batek erabiltzen du. Aurreko lasterbideak aktibo jarraitzen du.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} beste aplikazio batek erabiltzen du. Aukeratu beste bat ezarpenetan.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Ezarpenak</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Bilatu</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Bilatu arbelaren historian</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Dena</value></data>
+  <data name="TabText" xml:space="preserve"><value>Testua</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Irudiak</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Bideoak</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Fitxategiak</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Oharrak</value></data>
+  <data name="ListName" xml:space="preserve"><value>Arbelaren historia</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Izenburua</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Testua</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Utzi</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Gorde oharra</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Ohar berria</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Ohar berria (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Sortu ohar bat</value></data>
+  <data name="KindText" xml:space="preserve"><value>Testua</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Esteka</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Irudia</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Fitxategia</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} fitxategi</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Bideoa</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} bideo</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Oharra</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Irudia {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(hutsik)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, ainguratuta</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Ainguratuta</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>orain</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>duela {0} min</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>atzo {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Iraungitzea: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} egun</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Ez dago emaitzarik: “{0}”</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Iragazi honekin: app:izena, type:image, today, yesterday edo date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Oharrik ez</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Oharrak ezabatu arte geratzen dira</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Ez dago erakusteko ezer</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Kaptura pausatuta dago. Aktibatu berriro jakinarazpen-areako ikonoaren menutik.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Kopiatu zerbait Ctrl+C sakatuta eta hemen aurkituko duzu</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Kaptura pausatuta</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Elementuak: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>itsatsi</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>testu soila</value></data>
+  <data name="HintSave" xml:space="preserve"><value>gorde</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>utzi</value></data>
+  <data name="Paste" xml:space="preserve"><value>Itsatsi</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Itsatsi testu soil gisa</value></data>
+  <data name="Pin" xml:space="preserve"><value>Ainguratu</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Kendu aingura</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Editatu oharra</value></data>
+  <data name="Delete" xml:space="preserve"><value>Ezabatu</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Iraungitzea</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Ordubete barru</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Egun bat barru</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>7 egun barru</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Inoiz ez (ainguratu)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Arau orokorra</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Ekintza gehiago</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Sartu</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Maius</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Ezab</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>ClipVault ezarpenak</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Orokorra</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Itxura</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Kaptura</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Pribatutasuna</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Iraungitzea</value></data>
+  <data name="NavData" xml:space="preserve"><value>Datuak</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Honi buruz</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Abiarazi Windowsekin batera</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Desaktibatu Windowsen arbelaren historia</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Historia bi aldiz gordetzea saihesten du. Aurreko balioa itzuliko da hau desaktibatzen edo aplikazioa desinstalatzen baduzu.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Irekitzeko lasterbidea</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Hautatu laukia eta sakatu teklak. Win+V sakatzeak Windowsena ordezten du.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Sakatu teklak orain. Esc teklak bertan behera uzten du.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Erabili Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Erabili Ctrl, Alt edo Win letra, zenbaki edo F tekla batekin</value></data>
+  <data name="Language" xml:space="preserve"><value>Hizkuntza</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ClipVault berrabiarazi egiten da hizkuntza aldatzeko</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Windowsen bezala</value></data>
+  <data name="Mode" xml:space="preserve"><value>Modua</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Argia</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Iluna</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Pausatu kaptura</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Pausan ez da kopiatzen duzun ezer gordetzen</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Zer gorde</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Estekak</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Fitxategiak (bidea bakarrik gordetzen da)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Bideoak (bidea bakarrik, aurrebista Windowsetik dator)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Irudirik handiena (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Irudi handiagoak ez dira gordetzen</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Gordetzen ez diren datu sentikorrak</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Bat datorren guztia berehala baztertzen da eta ez da inoiz datu-basera iristen. Pasahitz-kudeatzaileek sekretu gisa markatzen dituzten kopiak beti saltatzen dira.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Litezkeen pasahitzak</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Sarbide-tokenak (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API gakoak eta gako pribatuak</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Txartel-zenbakiak</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Saltatu aplikazio sentikorrak</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Programa hauetatik kopiatutako ezer ez da gordetzen</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Pasahitz-kudeatzaileak</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Autentifikazio-aplikazioak</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Kripto-zorroak</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Nabigatzailearen luzapenak nabigatzailearen barruan exekutatzen dira (adibidez chrome.exe), beraz ez dira ezagutzen. Lehendik gordetako elementuak geratzen dira.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Baztertutako beste aplikazioak</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Gehitu kopiak gorde behar ez diren programak</value></data>
+  <data name="AppName" xml:space="preserve"><value>Programaren izena</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Gehitu</value></data>
+  <data name="Remove" xml:space="preserve"><value>Kendu</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Idatzi programaren fitxategi-izena, adibidez keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Egunak azken erabileratik zenbatzen dira. Arau hauek ez dituzte ukitzen ainguratutako elementuak eta oharrak.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Inoiz ez</value></data>
+  <data name="Quick1" xml:space="preserve"><value>Egun 1</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 egun</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 egun</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 egun</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 egun</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Pertsonalizatua</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: egunak</value></data>
+  <data name="Limits" xml:space="preserve"><value>Mugak</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Gehieneko elementuak</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Gehieneko lekua (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 balioak mugarik ez dela esan nahi du</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Erabilita</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Elementuak</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Lekua</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, mugarik gabe</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Arau berria aplikatu?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Berehala ezabatuko diren elementuak: {0}. Ezin dira berreskuratu. Ainguratutako elementuak eta oharrak geratzen dira.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Aplikatu eta ezabatu</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Gordetako elementuak: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Garbitu historia</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Dena ezabatzen du, ainguratutako elementuak eta oharrak izan ezik</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Historia garbitu?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Elementu guztiak ezabatzen dira, ainguratuak eta oharrak izan ezik. Ezin da desegin.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Ezabatu elementu guztiak</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Ainguratuak eta oharrak ere bai. Ezarpenak geratzen dira.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Elementu guztiak ezabatu?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Elementu guztiak ezabatzen dira, ainguratuak eta oharrak barne. Ezin da desegin.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Dena ordenagailu honetan geratzen da, zifratuta. ClipVaultek ez du sarea erabiltzen eta ez du daturik bidaltzen.</value></data>
+  <data name="Version" xml:space="preserve"><value>{0} bertsioa</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafitoa</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Papera</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Tinta</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Basoa</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terrakota</value></data>
+  <data name="Theme" xml:space="preserve"><value>Gaia</value></data>
+  <data name="Accent" xml:space="preserve"><value>Azentu-kolorea</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Gaiarena</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Aukeratu</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Aplikatu</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Erabili gaiarena</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Atzeko planoa</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automatikoa</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Akrilikoa</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Solidoa</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Zerrenda</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Erosoa</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Trinkoa</value></data>
+  <data name="Close" xml:space="preserve"><value>Itxi</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Ezabatu datu guztiak</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Historia, oharrak, ezarpenak, zifratze-gakoa eta diagnostiko-erregistroa ordenagailu honetatik ezabatzen dira. ClipVault berri gisa berrabiarazten da.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Datu guztiak ezabatu?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Ainguratutako elementuak eta oharrak ere desagertzen dira. Ezin da desegin.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Ulertzen dut ezin izango dela ezer berreskuratu</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Ezabatu eta berrabiarazi</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVaultek ezin izan ditu datu guztiak ezabatu. Itxi haren karpeta erabiltzen duten programak eta abiarazi berriro.</value></data>
+</root>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Ava ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Peata salvestamine</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Välju</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, salvestamine peatatud</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, ava: {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault ei saa käivituda. Taaskäivitage arvuti; kui see kordub, installige rakendus uuesti. Krüptitud ajalugu jääb alles.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Ajalugu ei saa avada</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Selle Windowsi konto võti ei ava krüptitud arhiivi. Nii juhtub, kui fail pärineb teisest arvutist või kontolt või on rikutud.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Võite alustada tühja arhiiviga. Praeguseid faile ei kustutata: need pannakse kõrvale järelliitega .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Alusta tühja arhiiviga</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Välju</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Faile ei saa teisaldada. Sulgege teised neid kasutavad programmid ja proovige uuesti.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Uus arhiiv ei avane. Taaskäivitage arvuti ja proovige uuesti; kui sellest ei piisa, installige ClipVault uuesti.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows ei lubanud ClipVaultil Win+V kasutada. Proovige uuesti või taaskäivitage ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} on juba teise rakenduse kasutuses. Eelmine otsetee jääb kehtima.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} on juba teise rakenduse kasutuses. Valige sätetes teine.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Sätted</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Otsi</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Otsi lõikelaua ajaloost</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Kõik</value></data>
+  <data name="TabText" xml:space="preserve"><value>Tekst</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Pildid</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Videod</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Failid</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Märkmed</value></data>
+  <data name="ListName" xml:space="preserve"><value>Lõikelaua ajalugu</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Pealkiri</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Tekst</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Loobu</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Salvesta märge</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Uus märge</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Uus märge (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Loo märge</value></data>
+  <data name="KindText" xml:space="preserve"><value>Tekst</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Link</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Pilt</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Fail</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} faili</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} videot</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Märge</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Pilt {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(tühi)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, kinnitatud</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Kinnitatud</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>praegu</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} min tagasi</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>eile {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Aegub: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} p</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Päringule „{0}“ tulemusi pole</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Filtreerige: app:nimi, type:image, today, yesterday või date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Märkmeid pole</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Märkmed jäävad alles, kuni need kustutate</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Pole midagi näidata</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Salvestamine on peatatud. Lülitage see teavitusala ikooni menüüst uuesti sisse.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Kopeerige midagi klahvidega Ctrl+C ja leiate selle siit</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Salvestamine peatatud</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Üksusi: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>kleebi</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>ainult tekst</value></data>
+  <data name="HintSave" xml:space="preserve"><value>salvesta</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>loobu</value></data>
+  <data name="Paste" xml:space="preserve"><value>Kleebi</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Kleebi lihttekstina</value></data>
+  <data name="Pin" xml:space="preserve"><value>Kinnita</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Eemalda kinnitus</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Muuda märget</value></data>
+  <data name="Delete" xml:space="preserve"><value>Kustuta</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Aegumine</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>1 tunni pärast</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>1 päeva pärast</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>7 päeva pärast</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Mitte kunagi (kinnita)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Üldreegel</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Veel toiminguid</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>ClipVaulti sätted</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Üldine</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Välimus</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Salvestamine</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Privaatsus</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Aegumine</value></data>
+  <data name="NavData" xml:space="preserve"><value>Andmed</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Teave</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Käivita koos Windowsiga</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Lülita Windowsi lõikelaua ajalugu välja</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Nii ei hoita ajalugu kahes kohas. Endine väärtus taastub, kui selle välja lülitate või rakenduse desinstallite.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Avamise otsetee</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Valige väli ja vajutage klahve. Win+V asendab Windowsi oma.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Vajutage nüüd klahve. Esc katkestab.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Kasuta Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Kasutage Ctrl, Alt või Win klahvi koos tähe, numbri või F-klahviga</value></data>
+  <data name="Language" xml:space="preserve"><value>Keel</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Keele vahetamiseks ClipVault taaskäivitub</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Sama mis Windowsis</value></data>
+  <data name="Mode" xml:space="preserve"><value>Režiim</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Hele</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Tume</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Peata salvestamine</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Peatamise ajal ei salvestata midagi kopeeritut</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Mida salvestada</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Lingid</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Failid (hoitakse ainult teed)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Videod (ainult tee, eelvaade tuleb Windowsist)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Suurim pilt (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Suuremaid pilte ei salvestata</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Tundlikud andmed, mida ei salvestata</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Kõik sobiv visatakse kohe ära ega jõua kunagi andmebaasi. Paroolihaldurite salajaseks märgitud koopiad jäetakse alati vahele.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Tõenäolised paroolid</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Juurdepääsuload (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API võtmed ja privaatvõtmed</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Kaardinumbrid</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Jäta tundlikud rakendused vahele</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Neist programmidest kopeeritut ei salvestata</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Paroolihaldurid</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Autentimisrakendused</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Krüptorahakotid</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Brauserilaiendused töötavad brauseri sees (näiteks chrome.exe), seega neid ei tuvastata. Juba salvestatud üksused jäävad alles.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Muud välistatud rakendused</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Lisage programmid, mille koopiaid ei tohi salvestada</value></data>
+  <data name="AppName" xml:space="preserve"><value>Programmi nimi</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Lisa</value></data>
+  <data name="Remove" xml:space="preserve"><value>Eemalda</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Kirjutage programmi failinimi, näiteks keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Päevi loetakse viimasest kasutusest. Reeglid ei puuduta kinnitatud üksusi ega märkmeid.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Mitte kunagi</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 päev</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 päeva</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 päeva</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 päeva</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 päeva</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Kohandatud</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: päevad</value></data>
+  <data name="Limits" xml:space="preserve"><value>Piirangud</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Suurim üksuste arv</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Suurim maht (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 tähendab piiranguta</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Kasutusel</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Üksused</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Maht</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, piiranguta</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Kas rakendada uus reegel?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Kohe kustutatavad üksused: {0}. Neid ei saa taastada. Kinnitatud üksused ja märkmed jäävad alles.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Rakenda ja kustuta</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Salvestatud üksused: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Tühjenda ajalugu</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Kustutab kõik peale kinnitatud üksuste ja märkmete</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Kas tühjendada ajalugu?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Kustutatakse kõik üksused peale kinnitatute ja märkmete. Seda ei saa tagasi võtta.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Kustuta kõik üksused</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Ka kinnitatud ja märkmed. Sätted jäävad alles.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Kas kustutada kõik üksused?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Kustutatakse kõik üksused, ka kinnitatud ja märkmed. Seda ei saa tagasi võtta.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Kõik jääb sellesse arvutisse krüptituna. ClipVault ei kasuta võrku ega saada andmeid.</value></data>
+  <data name="Version" xml:space="preserve"><value>Versioon {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafiit</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Paber</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Tint</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Mets</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terrakota</value></data>
+  <data name="Theme" xml:space="preserve"><value>Kujundus</value></data>
+  <data name="Accent" xml:space="preserve"><value>Rõhuvärv</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Kujundusest</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Vali</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Rakenda</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Kasuta kujunduse värvi</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Taust</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automaatne</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Akrüül</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Ühevärviline</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Loend</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Avar</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Tihe</value></data>
+  <data name="Close" xml:space="preserve"><value>Sule</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Kustuta kõik andmed</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Ajalugu, märkmed, sätted, krüptovõti ja diagnostikalogi kustutatakse sellest arvutist. ClipVault käivitub nagu uus.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Kas kustutada kõik andmed?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Kaovad ka kinnitatud üksused ja märkmed. Seda ei saa tagasi võtta.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Saan aru, et midagi ei saa taastada</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Kustuta ja taaskäivita</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault ei saanud kõiki andmeid kustutada. Sulgege selle kausta kasutavad programmid ja käivitage see uuesti.</value></data>
+</root>

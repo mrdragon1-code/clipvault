@@ -1,6 +1,25 @@
+using ClipVault.Core.Localization;
 using static ClipVault.Core.Interop.Win32;
 
 namespace ClipVault.Core.Platform;
+
+public enum ShortcutProblem
+{
+    WinVBlocked,
+    TakenKeptPrevious,
+    Taken,
+}
+
+/// <summary>Why <paramref name="Key"/> could not be registered.</summary>
+public sealed record ShortcutIssue(ShortcutProblem Problem, Hotkey Key)
+{
+    public string Text => Problem switch
+    {
+        ShortcutProblem.WinVBlocked => Strings.ShortcutWinVBlocked,
+        ShortcutProblem.TakenKeptPrevious => Strings.ShortcutTakenKeptPrevious(Key.ToString()),
+        _ => Strings.ShortcutTaken(Key.ToString()),
+    };
+}
 
 /// <summary>A shortcut such as "Win+V" or "Ctrl+Shift+V".</summary>
 public readonly record struct Hotkey(bool Win, bool Ctrl, bool Alt, bool Shift, uint Vk)

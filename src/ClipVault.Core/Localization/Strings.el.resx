@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Άνοιγμα του ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Παύση καταγραφής</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Έξοδος</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, η καταγραφή είναι σε παύση</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, άνοιγμα με {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>Το ClipVault δεν μπορεί να ξεκινήσει. Κάντε επανεκκίνηση του υπολογιστή· αν συμβεί ξανά, εγκαταστήστε πάλι την εφαρμογή. Το κρυπτογραφημένο ιστορικό μένει στη θέση του.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Το ιστορικό δεν μπορεί να ανοίξει</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Το κλειδί αυτού του λογαριασμού Windows δεν ανοίγει το κρυπτογραφημένο αρχείο. Αυτό συμβαίνει όταν το αρχείο προέρχεται από άλλον υπολογιστή ή λογαριασμό ή έχει καταστραφεί.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Μπορείτε να ξεκινήσετε από την αρχή με κενό αρχείο. Τα τωρινά αρχεία δεν διαγράφονται: παραμερίζονται με την κατάληξη .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Έναρξη με κενό αρχείο</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Έξοδος</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Τα αρχεία δεν μπορούν να μετακινηθούν. Κλείστε άλλα προγράμματα που τα χρησιμοποιούν και δοκιμάστε ξανά.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Το νέο αρχείο δεν ανοίγει. Κάντε επανεκκίνηση του υπολογιστή και δοκιμάστε ξανά· αν δεν αρκεί, εγκαταστήστε πάλι το ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Τα Windows δεν επέτρεψαν στο ClipVault να πάρει το Win+V. Δοκιμάστε ξανά ή επανεκκινήστε το ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>Το {0} χρησιμοποιείται ήδη από άλλη εφαρμογή. Η προηγούμενη συντόμευση μένει ενεργή.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>Το {0} χρησιμοποιείται ήδη από άλλη εφαρμογή. Επιλέξτε άλλο στις ρυθμίσεις.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Ρυθμίσεις</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Αναζήτηση</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Αναζήτηση στο ιστορικό του προχείρου</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Όλα</value></data>
+  <data name="TabText" xml:space="preserve"><value>Κείμενο</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Εικόνες</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Βίντεο</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Αρχεία</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Σημειώσεις</value></data>
+  <data name="ListName" xml:space="preserve"><value>Ιστορικό προχείρου</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Τίτλος</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Κείμενο</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Άκυρο</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Αποθήκευση σημείωσης</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Νέα σημείωση</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Νέα σημείωση (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Δημιουργία σημείωσης</value></data>
+  <data name="KindText" xml:space="preserve"><value>Κείμενο</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Σύνδεσμος</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Εικόνα</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Αρχείο</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} αρχεία</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Βίντεο</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} βίντεο</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Σημείωση</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Εικόνα {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(κενό)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, καρφιτσωμένο</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Καρφιτσωμένο</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>τώρα</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>πριν από {0} λ.</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>χθες {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Λήγει: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} ημ.</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} ώ.</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} λ.</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Κανένα αποτέλεσμα για «{0}»</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Φιλτράρετε με app:όνομα, type:image, today, yesterday ή date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Καμία σημείωση</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Οι σημειώσεις μένουν μέχρι να τις διαγράψετε</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Δεν υπάρχει κάτι να εμφανιστεί</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Η καταγραφή είναι σε παύση. Ενεργοποιήστε την ξανά από το μενού του εικονιδίου στην περιοχή ειδοποιήσεων.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Αντιγράψτε κάτι με Ctrl+C και θα το βρείτε εδώ</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Καταγραφή σε παύση</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Στοιχεία: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>επικόλληση</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>απλό κείμενο</value></data>
+  <data name="HintSave" xml:space="preserve"><value>αποθήκευση</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>άκυρο</value></data>
+  <data name="Paste" xml:space="preserve"><value>Επικόλληση</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Επικόλληση ως απλό κείμενο</value></data>
+  <data name="Pin" xml:space="preserve"><value>Καρφίτσωμα</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Ξεκαρφίτσωμα</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Επεξεργασία σημείωσης</value></data>
+  <data name="Delete" xml:space="preserve"><value>Διαγραφή</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Λήξη</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Σε 1 ώρα</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Σε 1 ημέρα</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>Σε 7 ημέρες</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Ποτέ (καρφίτσωμα)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Γενικός κανόνας</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Περισσότερες ενέργειες</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>Ρυθμίσεις ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Γενικά</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Εμφάνιση</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Καταγραφή</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Απόρρητο</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Λήξη</value></data>
+  <data name="NavData" xml:space="preserve"><value>Δεδομένα</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Πληροφορίες</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Εκκίνηση με τα Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Απενεργοποίηση του ιστορικού προχείρου των Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Έτσι το ιστορικό δεν κρατιέται δύο φορές. Η προηγούμενη τιμή επιστρέφει αν το απενεργοποιήσετε ή απεγκαταστήσετε την εφαρμογή.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Συντόμευση για άνοιγμα</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Επιλέξτε το πλαίσιο και πατήστε τα πλήκτρα. Το Win+V αντικαθιστά αυτό των Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Πατήστε τώρα τα πλήκτρα. Το Esc ακυρώνει.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Χρήση του Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Χρησιμοποιήστε Ctrl, Alt ή Win μαζί με γράμμα, αριθμό ή πλήκτρο F</value></data>
+  <data name="Language" xml:space="preserve"><value>Γλώσσα</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Το ClipVault επανεκκινείται για να αλλάξει γλώσσα</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Όπως στα Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Λειτουργία</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Φωτεινή</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Σκοτεινή</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Παύση καταγραφής</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Όσο είναι σε παύση, δεν αποθηκεύεται τίποτα από όσα αντιγράφετε</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Τι αποθηκεύεται</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Σύνδεσμοι</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Αρχεία (κρατιέται μόνο η διαδρομή)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Βίντεο (μόνο η διαδρομή, η προεπισκόπηση έρχεται από τα Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Μεγαλύτερη εικόνα (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Οι μεγαλύτερες εικόνες δεν αποθηκεύονται</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Ευαίσθητα δεδομένα που δεν αποθηκεύονται</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Ό,τι ταιριάζει απορρίπτεται αμέσως και δεν φτάνει ποτέ στη βάση δεδομένων. Αντίγραφα που οι διαχειριστές κωδικών σημαίνουν ως απόρρητα παραλείπονται πάντα.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Πιθανοί κωδικοί πρόσβασης</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Διακριτικά πρόσβασης (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>Κλειδιά API και ιδιωτικά κλειδιά</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Αριθμοί καρτών</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Παράλειψη ευαίσθητων εφαρμογών</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Τίποτα που αντιγράφεται από αυτά τα προγράμματα δεν αποθηκεύεται</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Διαχειριστές κωδικών</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Εφαρμογές ελέγχου ταυτότητας</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Πορτοφόλια κρυπτονομισμάτων</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Οι επεκτάσεις τρέχουν μέσα στο πρόγραμμα περιήγησης (για παράδειγμα chrome.exe), οπότε δεν αναγνωρίζονται. Τα ήδη αποθηκευμένα στοιχεία μένουν.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Άλλες εξαιρούμενες εφαρμογές</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Προσθέστε προγράμματα των οποίων τα αντίγραφα δεν πρέπει να αποθηκεύονται</value></data>
+  <data name="AppName" xml:space="preserve"><value>Όνομα προγράμματος</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Προσθήκη</value></data>
+  <data name="Remove" xml:space="preserve"><value>Κατάργηση</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Γράψτε το όνομα αρχείου του προγράμματος, για παράδειγμα keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Οι ημέρες μετρούν από την τελευταία χρήση. Οι κανόνες δεν αγγίζουν καρφιτσωμένα στοιχεία και σημειώσεις.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Ποτέ</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 ημέρα</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 ημέρες</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 ημέρες</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 ημέρες</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 ημέρες</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Προσαρμογή</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: ημέρες</value></data>
+  <data name="Limits" xml:space="preserve"><value>Όρια</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Μέγιστα στοιχεία</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Μέγιστος χώρος (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>Το 0 σημαίνει χωρίς όριο</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Σε χρήση</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Στοιχεία</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Χώρος</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} από {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, χωρίς όριο</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Εφαρμογή του νέου κανόνα;</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Στοιχεία που διαγράφονται αμέσως: {0}. Δεν μπορούν να ανακτηθούν. Τα καρφιτσωμένα στοιχεία και οι σημειώσεις μένουν.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Εφαρμογή και διαγραφή</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Αποθηκευμένα στοιχεία: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Εκκαθάριση ιστορικού</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Διαγράφει τα πάντα εκτός από καρφιτσωμένα στοιχεία και σημειώσεις</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Εκκαθάριση του ιστορικού;</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Διαγράφονται όλα τα στοιχεία εκτός από τα καρφιτσωμένα και τις σημειώσεις. Δεν αναιρείται.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Διαγραφή όλων των στοιχείων</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Και τα καρφιτσωμένα και οι σημειώσεις. Οι ρυθμίσεις μένουν.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Διαγραφή όλων των στοιχείων;</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Διαγράφονται όλα τα στοιχεία, μαζί με τα καρφιτσωμένα και τις σημειώσεις. Δεν αναιρείται.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Όλα μένουν σε αυτόν τον υπολογιστή, κρυπτογραφημένα. Το ClipVault δεν χρησιμοποιεί το δίκτυο και δεν στέλνει δεδομένα.</value></data>
+  <data name="Version" xml:space="preserve"><value>Έκδοση {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Γραφίτης</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Χαρτί</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Μελάνι</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Δάσος</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Τερακότα</value></data>
+  <data name="Theme" xml:space="preserve"><value>Θέμα</value></data>
+  <data name="Accent" xml:space="preserve"><value>Χρώμα έμφασης</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Από το θέμα</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Επιλογή</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Εφαρμογή</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Χρώμα του θέματος</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Φόντο</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Αυτόματο</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Ακρυλικό</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Συμπαγές</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Λίστα</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Άνετη</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Συμπαγής</value></data>
+  <data name="Close" xml:space="preserve"><value>Κλείσιμο</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Διαγραφή όλων των δεδομένων</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Το ιστορικό, οι σημειώσεις, οι ρυθμίσεις, το κλειδί κρυπτογράφησης και το διαγνωστικό αρχείο καταγραφής σβήνονται από αυτόν τον υπολογιστή. Το ClipVault ξεκινά σαν καινούργιο.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Διαγραφή όλων των δεδομένων;</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Χάνονται και τα καρφιτσωμένα στοιχεία και οι σημειώσεις. Δεν αναιρείται.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Καταλαβαίνω ότι δεν θα μπορεί να ανακτηθεί τίποτα</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Διαγραφή και επανεκκίνηση</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>Το ClipVault δεν μπόρεσε να σβήσει όλα τα δεδομένα. Κλείστε τα προγράμματα που χρησιμοποιούν τον φάκελό του και ξεκινήστε το ξανά.</value></data>
+</root>

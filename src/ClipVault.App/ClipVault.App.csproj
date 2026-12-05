@@ -21,8 +21,12 @@
     <Nullable>enable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <!-- A copy that runs next to the installed app: own data folder and instance name, no registry, no Win+V.
+         On in Debug; -p:Sandbox=true gives the same in a Release publish. -->
+    <Sandbox Condition="'$(Sandbox)' == '' and '$(Configuration)' == 'Debug'">true</Sandbox>
+    <DefineConstants Condition="'$(Sandbox)' == 'true'">$(DefineConstants);SANDBOX</DefineConstants>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
-    <Version>1.1.0</Version>
+    <Version>1.2.0</Version>
   </PropertyGroup>
 
   <ItemGroup>
@@ -31,6 +35,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.2.251219" />
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2957" />
     <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
   </ItemGroup>
@@ -49,8 +54,10 @@
        every window fails with XamlParseException. Copy them from the build output. -->
   <Target Name="CopyXamlResourcesToPublish" AfterTargets="Publish">
     <ItemGroup>
-      <_XamlRes Include="$(OutDir)$(AssemblyName).pri;$(OutDir)*.xbf" />
+      <!-- Pages in subfolders keep their relative path. A publish folder under the output is not a source. -->
+      <_XamlRes Include="$(OutDir)$(AssemblyName).pri;$(OutDir)**\*.xbf" Exclude="$(OutDir)publish\**\*.xbf" />
     </ItemGroup>
-    <Copy SourceFiles="@(_XamlRes)" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(_XamlRes)" DestinationFiles="@(_XamlRes->'$(PublishDir)%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
   </Target>
 </Project>

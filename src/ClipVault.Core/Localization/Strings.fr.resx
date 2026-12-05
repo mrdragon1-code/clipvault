@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Ouvrir ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Suspendre la capture</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Quitter</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, capture suspendue</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, {1} pour ouvrir</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault ne peut pas démarrer. Redémarrez le PC ; si cela se reproduit, réinstallez l'application. Votre historique chiffré reste en place.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Impossible d'ouvrir l'historique</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>La clé de ce compte Windows n'ouvre pas l'archive chiffrée. Cela arrive quand le fichier vient d'un autre PC ou d'un autre compte, ou qu'il est endommagé.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Vous pouvez repartir avec une archive vide. Les fichiers actuels ne sont pas supprimés : ils sont mis de côté avec le suffixe .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Repartir avec une archive vide</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Quitter</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Impossible de déplacer les fichiers. Fermez les autres programmes qui les utilisent et réessayez.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>La nouvelle archive ne s'ouvre pas. Redémarrez le PC et réessayez ; si cela ne suffit pas, réinstallez ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows n'a pas laissé ClipVault prendre Win+V. Réessayez ou redémarrez ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} est déjà utilisé par une autre application. Le raccourci précédent reste actif.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} est déjà utilisé par une autre application. Choisissez-en un autre dans les paramètres.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Paramètres</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Rechercher</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Rechercher dans l'historique du presse-papiers</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Tout</value></data>
+  <data name="TabText" xml:space="preserve"><value>Texte</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Images</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Vidéos</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Fichiers</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Notes</value></data>
+  <data name="ListName" xml:space="preserve"><value>Historique du presse-papiers</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Titre</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Texte</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Annuler</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Enregistrer la note</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Nouvelle note</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Nouvelle note (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Créer une note</value></data>
+  <data name="KindText" xml:space="preserve"><value>Texte</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Lien</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Image</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Fichier</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} fichiers</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Vidéo</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} vidéos</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Note</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Image {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(vide)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0} : {1}, épinglé</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Épinglé</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>à l'instant</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>il y a {0} min</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>hier {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Expire : {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} j</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Aucun résultat pour « {0} »</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Filtrez avec app:nom, type:image, today, yesterday ou date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Aucune note</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Les notes restent jusqu'à ce que vous les supprimiez</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Rien à afficher</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>La capture est suspendue. Réactivez-la depuis le menu de l'icône dans la zone de notification.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Copiez quelque chose avec Ctrl+C et vous le retrouverez ici</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Capture suspendue</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Éléments : {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>coller</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>texte brut</value></data>
+  <data name="HintSave" xml:space="preserve"><value>enregistrer</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>annuler</value></data>
+  <data name="Paste" xml:space="preserve"><value>Coller</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Coller en texte brut</value></data>
+  <data name="Pin" xml:space="preserve"><value>Épingler</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Détacher</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Modifier la note</value></data>
+  <data name="Delete" xml:space="preserve"><value>Supprimer</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Expiration</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Dans 1 heure</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Dans 1 jour</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>Dans 7 jours</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Jamais (épingler)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Règle générale</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Plus d'actions</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Entrée</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Maj</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Suppr</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>Paramètres de ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Général</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Apparence</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Capture</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Confidentialité</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Expiration</value></data>
+  <data name="NavData" xml:space="preserve"><value>Données</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>À propos</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Démarrer avec Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Désactiver l'historique du presse-papiers de Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Évite de garder deux copies de l'historique. L'ancienne valeur revient si vous désactivez cette option ou désinstallez l'application.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Raccourci d'ouverture</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Sélectionnez la case et appuyez sur les touches. Win+V remplace celui de Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Appuyez sur les touches maintenant. Échap annule.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Utiliser Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Utilisez Ctrl, Alt ou Win avec une lettre, un chiffre ou une touche F</value></data>
+  <data name="Language" xml:space="preserve"><value>Langue</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ClipVault redémarre pour changer de langue</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Comme Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Mode</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Clair</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Sombre</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Suspendre la capture</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Rien de ce que vous copiez n'est enregistré pendant la pause</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Quoi enregistrer</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Liens</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Fichiers (seul le chemin est gardé)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Vidéos (seul le chemin, l'aperçu vient de Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Image la plus grande (Mo)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Les images plus grandes ne sont pas enregistrées</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Données sensibles à ne pas enregistrer</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Tout ce qui correspond est écarté aussitôt et n'atteint jamais la base de données. Les copies que les gestionnaires de mots de passe marquent comme secrètes sont toujours ignorées.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Mots de passe probables</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Jetons d'accès (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>Clés d'API et clés privées</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Numéros de carte</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Ignorer les applications sensibles</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Rien de ce qui est copié depuis ces programmes n'est enregistré</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Gestionnaires de mots de passe</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Applications d'authentification</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Portefeuilles crypto</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Les extensions de navigateur s'exécutent dans le navigateur (par exemple chrome.exe) et ne sont donc pas reconnues. Les éléments déjà enregistrés restent.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Autres applications exclues</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Ajoutez les programmes dont les copies ne doivent pas être enregistrées</value></data>
+  <data name="AppName" xml:space="preserve"><value>Nom du programme</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Ajouter</value></data>
+  <data name="Remove" xml:space="preserve"><value>Retirer</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Écrivez le nom du fichier du programme, par exemple keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Les jours comptent depuis la dernière utilisation. Ces règles ne touchent ni les éléments épinglés ni les notes.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Jamais</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 jour</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 jours</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 jours</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 jours</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 jours</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Personnalisé</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0} : jours</value></data>
+  <data name="Limits" xml:space="preserve"><value>Limites</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Nombre maximal d'éléments</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Espace maximal (Mo)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 signifie aucune limite</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Utilisation</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Éléments</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Espace</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} sur {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, sans limite</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} Mo</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Appliquer la nouvelle règle ?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Éléments supprimés tout de suite : {0}. Ils ne peuvent pas être récupérés. Les éléments épinglés et les notes restent.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Appliquer et supprimer</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Éléments enregistrés : {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Effacer l'historique</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Supprime tout sauf les éléments épinglés et les notes</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Effacer l'historique ?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Tous les éléments sont supprimés, sauf les éléments épinglés et les notes. Cette action est irréversible.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Supprimer tous les éléments</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Les éléments épinglés et les notes aussi. Les paramètres restent.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Supprimer tous les éléments ?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Tous les éléments sont supprimés, y compris les éléments épinglés et les notes. Cette action est irréversible.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Tout reste sur ce PC, chiffré. ClipVault n'utilise pas le réseau et n'envoie aucune donnée.</value></data>
+  <data name="Version" xml:space="preserve"><value>Version {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Graphite</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Papier</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Encre</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Forêt</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terre cuite</value></data>
+  <data name="Theme" xml:space="preserve"><value>Thème</value></data>
+  <data name="Accent" xml:space="preserve"><value>Couleur d'accent</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Celle du thème</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Choisir</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Appliquer</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Reprendre celle du thème</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Arrière-plan</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automatique</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Acrylique</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Uni</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Liste</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Aérée</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Compacte</value></data>
+  <data name="Close" xml:space="preserve"><value>Fermer</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Supprimer toutes les données</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>L'historique, les notes, les paramètres, la clé de chiffrement et le journal de diagnostic sont effacés de ce PC. ClipVault redémarre comme neuf.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Supprimer toutes les données ?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Les éléments épinglés et les notes disparaissent aussi. Cette action est irréversible.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Je comprends que rien ne pourra être récupéré</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Supprimer et redémarrer</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault n'a pas pu effacer toutes les données. Fermez les programmes qui utilisent son dossier et relancez-le.</value></data>
+</root>

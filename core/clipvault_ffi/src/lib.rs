@@ -8,14 +8,15 @@
 
 use clipvault_core::db::{Db, DbError};
 use clipvault_core::imaging::{self, ImageFormat};
-use clipvault_core::model::{IngestOutcome, Tab};
-use clipvault_core::settings::Settings;
+use clipvault_core::model::{Expiry, IngestOutcome, Tab};
+use clipvault_core::sensitive;
+use clipvault_core::settings::{RetentionConfig, Settings};
 use std::panic::{catch_unwind, AssertUnwindSafe};
 use std::path::PathBuf;
 use std::sync::Mutex;
 
 /// Bumped on every breaking change of this ABI; the C# side refuses to run on a mismatch.
-pub const CV_ABI_VERSION: u32 = 1;
+pub const CV_ABI_VERSION: u32 = 2;
 
 pub const CV_OK: i32 = 0;
 pub const CV_ERR_INVALID_ARG: i32 = -1;
@@ -270,8 +271,8 @@ pub unsafe extern "C" fn cv_get_image(db: *const CvDb, id: i64, format: i32, out
 }
 
 #[unsafe(no_mangle)]
-pub unsafe extern "C" fn cv_set_pinned(db: *const CvDb, id: i64, pinned: bool) -> i32 {
-    guard(|| unsafe { with_db(db, |d| d.set_pinned(id, pinned)) })
+pub unsafe extern "C" fn cv_set_pinned(db: *const CvDb, id: i64, pinned: bool, now_ms: i64) -> i32 {
+    guard(|| unsafe { with_db(db, |d| d.set_pinned(id, pinned, now_ms)) })
 }
 
 #[unsafe(no_mangle)]
@@ -282,6 +283,50 @@ pub unsafe extern "C" fn cv_touch(db: *const CvDb, id: i64, now_ms: i64) -> i32 
 #[unsafe(no_mangle)]
 pub unsafe extern "C" fn cv_delete(db: *const CvDb, id: i64) -> i32 {
     guard(|| unsafe { with_db(db, |d| d.delete(id)) })
+}
+
+/// `expiry`: -1 follow the category rule, 0 keep until deleted, positive delete at that instant (Unix ms).
+#[unsafe(no_mangle)]
+pub unsafe extern "C" fn cv_set_expiry(db: *const CvDb, id: i64, expiry: i64, now_ms: i64) -> i32 {
+    guard(|| {
+        let e = Expiry::from_i64(expiry).ok_or(CV_ERR_INVALID_ARG)?;
+        unsafe { with_db(db, |d| d.set_expiry(id, e, now_ms)) }
+    })
+}
+
+/// Writes JSON `{ items, counted, bytes }` for what is visible at `now_ms`.
+#[unsafe(no_mangle)]
+pub unsafe extern "C" fn cv_stats(db: *const CvDb, now_ms: i64, out_json: *mut CvBuf) -> i32 {
+    guard(|| {
+        let o = unsafe { out(out_json)? };
+        let s = unsafe { with_db(db, |d| d.stats(now_ms))? };
+        *o = into_buf(serde_json::to_vec(&s).map_err(|_| CV_ERR_INTERNAL)?);
+        Ok(())
+    })
+}
+
+/// `json`: a retention object. Writes how many visible items it would delete; deletes nothing.
+#[unsafe(no_mangle)]
+pub unsafe extern "C" fn cv_preview_retention(
+    db: *const CvDb, json: *const u8, json_len: usize, now_ms: i64, out_count: *mut u64,
+) -> i32 {
+    guard(|| {
+        let o = unsafe { out(out_count)? };
+        let j = unsafe { text(json, json_len)? };
+        let r: RetentionConfig = serde_json::from_str(j).map_err(|_| CV_ERR_JSON)?;
+        *o = unsafe { with_db(db, |d| d.preview_retention(&r, now_ms))? };
+        Ok(())
+    })
+}
+
+/// Writes the shipped list of sensitive apps as JSON `[{ category, apps }]`. Needs no database.
+#[unsafe(no_mangle)]
+pub unsafe extern "C" fn cv_sensitive_apps(out_json: *mut CvBuf) -> i32 {
+    guard(|| {
+        let o = unsafe { out(out_json)? };
+        *o = into_buf(serde_json::to_vec(sensitive::categories()).map_err(|_| CV_ERR_INTERNAL)?);
+        Ok(())
+    })
 }
 
 /// With `keep_protected`, pinned items and notes survive.
@@ -334,12 +379,7 @@ pub unsafe extern "C" fn cv_set_settings(db: *const CvDb, json: *const u8, json_
     guard(|| {
         let j = unsafe { text(json, json_len)? };
         let s: Settings = serde_json::from_str(j).map_err(|_| CV_ERR_JSON)?;
-        unsafe {
-            with_db(db, |d| {
-                d.set_settings(s)?;
-                d.purge(now_ms).map(|_| ())
-            })
-        }
+        unsafe { with_db(db, |d| d.apply_settings(s, now_ms)) }
     })
 }
 
@@ -404,7 +444,7 @@ mod tests {
             assert_eq!(cv_get_content(db, id, &mut kind, &mut b), CV_OK);
             assert_eq!((kind, buf_string(b).as_str()), (1, t));
 
-            assert_eq!(cv_set_pinned(db, id, true), CV_OK);
+            assert_eq!(cv_set_pinned(db, id, true, NOW), CV_OK);
             assert_eq!(cv_touch(db, id, NOW + 1), CV_OK);
             let mut note = 0i64;
             let (nt, nb) = ("Titolo", "corpo nota");
@@ -437,6 +477,50 @@ mod tests {
             assert_eq!(v["retention"]["imageDays"], 7);
             let bad = "{not json";
             assert_eq!(cv_set_settings(db, bad.as_ptr(), bad.len(), NOW), CV_ERR_JSON);
+            cv_close(db);
+        }
+    }
+
+    #[test]
+    fn expiry_stats_preview_and_dataset_through_abi() {
+        let dir = tempfile::tempdir().unwrap();
+        let db = open(&dir);
+        let mut r = CvIngestResult { status: 0, detail: 0, id: 0 };
+        let query = |now: i64| {
+            let mut b = empty_buf();
+            assert_eq!(unsafe { cv_query(db, null(), 0, 0, 0, 50, now, 0, &mut b) }, CV_OK);
+            serde_json::from_str::<serde_json::Value>(&buf_string(b)).unwrap()
+        };
+        unsafe {
+            for (i, t) in ["uno", "due"].iter().enumerate() {
+                assert_eq!(cv_ingest_text(db, t.as_ptr(), t.len(), null(), 0, NOW + i as i64, &mut r), CV_OK);
+            }
+            let id = r.id;
+            assert_eq!(cv_set_expiry(db, id, NOW + 1000, NOW), CV_OK);
+            assert_eq!(query(NOW + 10)["items"][0]["expiresMs"], NOW + 1000);
+            assert_eq!(query(NOW + 10)["items"][0]["expirySet"], true);
+            assert_eq!(query(NOW + 2000)["total"], 1);
+            assert_eq!(cv_set_expiry(db, id, -1, NOW), CV_OK);
+            assert_eq!(query(NOW + 2000)["total"], 2);
+            assert_eq!(cv_set_expiry(db, id, -2, NOW), CV_ERR_INVALID_ARG);
+            assert_eq!(cv_set_expiry(db, 999, 0, NOW), CV_ERR_NOT_FOUND);
+
+            let mut b = empty_buf();
+            assert_eq!(cv_stats(db, NOW + 10, &mut b), CV_OK);
+            let v: serde_json::Value = serde_json::from_str(&buf_string(b)).unwrap();
+            assert_eq!((v["items"].as_u64(), v["counted"].as_u64(), v["bytes"].as_u64()), (Some(2), Some(2), Some(6)));
+
+            let stricter = r#"{"maxItems":1}"#;
+            let mut n = 0u64;
+            assert_eq!(cv_preview_retention(db, stricter.as_ptr(), stricter.len(), NOW + 10, &mut n), CV_OK);
+            assert_eq!(n, 1);
+            assert_eq!(cv_preview_retention(db, "x".as_ptr(), 1, NOW, &mut n), CV_ERR_JSON);
+
+            let mut b = empty_buf();
+            assert_eq!(cv_sensitive_apps(&mut b), CV_OK);
+            let v: serde_json::Value = serde_json::from_str(&buf_string(b)).unwrap();
+            assert_eq!(v[0]["category"], "passwordManagers");
+            assert!(v[0]["apps"].as_array().unwrap().iter().any(|a| a == "keepass.exe"));
             cv_close(db);
         }
     }

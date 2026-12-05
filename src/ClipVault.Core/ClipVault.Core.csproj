@@ -10,10 +10,15 @@
     <Nullable>enable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <IsTrimmable>true</IsTrimmable>
+    <NeutralLanguage>en</NeutralLanguage>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <RustDir>$(MSBuildThisFileDirectory)..\..\core\</RustDir>
     <RustDll>$(RustDir)target\x86_64-pc-windows-msvc\release\clipvault_ffi.dll</RustDll>
   </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+  </ItemGroup>
 
   <ItemGroup>
     <InternalsVisibleTo Include="ClipVault.Tests" />

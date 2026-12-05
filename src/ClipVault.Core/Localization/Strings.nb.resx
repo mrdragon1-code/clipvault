@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Åpne ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Sett innsamling på pause</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Avslutt</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, innsamling på pause</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, åpne med {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault kan ikke starte. Start PC-en på nytt; skjer det igjen, installer appen på nytt. Den krypterte loggen blir liggende.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Loggen kan ikke åpnes</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Nøkkelen for denne Windows-kontoen åpner ikke det krypterte arkivet. Det skjer når filen kommer fra en annen PC eller konto, eller er skadet.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Du kan begynne på nytt med et tomt arkiv. De nåværende filene slettes ikke: de legges til side med endelsen .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Begynn med et tomt arkiv</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Avslutt</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Filene kan ikke flyttes. Lukk andre programmer som bruker dem, og prøv igjen.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Det nye arkivet kan ikke åpnes. Start PC-en på nytt og prøv igjen; hjelper det ikke, installer ClipVault på nytt.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows lot ikke ClipVault ta over Win+V. Prøv igjen eller start ClipVault på nytt.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} brukes allerede av en annen app. Den forrige snarveien er fortsatt aktiv.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} brukes allerede av en annen app. Velg en annen i innstillingene.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Innstillinger</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Søk</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Søk i utklippsloggen</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Alle</value></data>
+  <data name="TabText" xml:space="preserve"><value>Tekst</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Bilder</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Videoer</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Filer</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Notater</value></data>
+  <data name="ListName" xml:space="preserve"><value>Utklippslogg</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Tittel</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Tekst</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Avbryt</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Lagre notat</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Nytt notat</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Nytt notat (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Lag et notat</value></data>
+  <data name="KindText" xml:space="preserve"><value>Tekst</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Kobling</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Bilde</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Fil</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} filer</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} videoer</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Notat</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Bilde {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(tom)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, festet</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Festet</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>nå</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} min siden</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>i går {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Utløper: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} d</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} t</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Ingen treff for «{0}»</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Filtrer med app:navn, type:image, today, yesterday eller date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Ingen notater</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Notater blir liggende til du sletter dem</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Ingenting å vise</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Innsamlingen er på pause. Slå den på igjen fra menyen til ikonet i systemstatusfeltet.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Kopier noe med Ctrl+C, så finner du det her</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Innsamling på pause</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Elementer: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>lim inn</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>ren tekst</value></data>
+  <data name="HintSave" xml:space="preserve"><value>lagre</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>avbryt</value></data>
+  <data name="Paste" xml:space="preserve"><value>Lim inn</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Lim inn som ren tekst</value></data>
+  <data name="Pin" xml:space="preserve"><value>Fest</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Løsne</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Rediger notat</value></data>
+  <data name="Delete" xml:space="preserve"><value>Slett</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Utløp</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Om 1 time</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Om 1 dag</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>Om 7 dager</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Aldri (fest)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Generell regel</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Flere handlinger</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Skift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>Innstillinger for ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Generelt</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Utseende</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Innsamling</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Personvern</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Utløp</value></data>
+  <data name="NavData" xml:space="preserve"><value>Data</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Om</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Start med Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Slå av utklippsloggen i Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Da lagres ikke loggen to ganger. Den forrige verdien kommer tilbake hvis du slår dette av eller avinstallerer.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Snarvei for å åpne</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Merk feltet og trykk på tastene. Win+V erstatter den i Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Trykk på tastene nå. Esc avbryter.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Bruk Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Bruk Ctrl, Alt eller Win sammen med en bokstav, et tall eller en F-tast</value></data>
+  <data name="Language" xml:space="preserve"><value>Språk</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ClipVault starter på nytt for å bytte språk</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Som Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Modus</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Lys</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Mørk</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Sett innsamling på pause</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Under pausen lagres ingenting av det du kopierer</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Hva som lagres</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Koblinger</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Filer (bare banen lagres)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Videoer (bare banen, forhåndsvisningen kommer fra Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Største bilde (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Større bilder lagres ikke</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Sensitive data som ikke lagres</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Det som samsvarer, forkastes med en gang og når aldri databasen. Kopier som passordbehandlere merker som hemmelige, hoppes alltid over.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Sannsynlige passord</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Tilgangstokener (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API-nøkler og private nøkler</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Kortnumre</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Hopp over sensitive apper</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Ingenting som kopieres fra disse programmene, lagres</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Passordbehandlere</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Autentiseringsapper</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Kryptolommebøker</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Nettleserutvidelser kjører inne i nettleseren (for eksempel chrome.exe) og gjenkjennes derfor ikke. Elementer som alt er lagret, blir liggende.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Andre utelatte apper</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Legg til programmer der kopiene ikke skal lagres</value></data>
+  <data name="AppName" xml:space="preserve"><value>Programnavn</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Legg til app</value></data>
+  <data name="Remove" xml:space="preserve"><value>Fjern</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Skriv filnavnet til programmet, for eksempel keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Dagene regnes fra sist bruk. Reglene rører ikke festede elementer og notater.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Aldri</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 dag</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 dager</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 dager</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 dager</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 dager</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Egendefinert</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: dager</value></data>
+  <data name="Limits" xml:space="preserve"><value>Grenser</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Flest elementer</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Mest plass (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 betyr ingen grense</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>I bruk</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Elementer</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Plass</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} av {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, ingen grense</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Bruke den nye regelen?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Elementer som slettes med en gang: {0}. De kan ikke gjenopprettes. Festede elementer og notater blir liggende.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Bruk og slett</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Lagrede elementer: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Tøm loggen</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Sletter alt unntatt festede elementer og notater</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Tømme loggen?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Alle elementer slettes unntatt festede og notater. Dette kan ikke angres.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Slett alle elementer</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Også festede elementer og notater. Innstillingene blir liggende.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Slette alle elementer?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Alle elementer slettes, også festede og notater. Dette kan ikke angres.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Alt blir på denne PC-en, kryptert. ClipVault bruker ikke nettverket og sender ingen data.</value></data>
+  <data name="Version" xml:space="preserve"><value>Versjon {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafitt</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Papir</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Blekk</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Skog</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terrakotta</value></data>
+  <data name="Theme" xml:space="preserve"><value>Tema</value></data>
+  <data name="Accent" xml:space="preserve"><value>Uthevingsfarge</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Fra temaet</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Velg</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Bruk</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Bruk temaets</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Bakgrunn</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automatisk</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Akryl</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Ensfarget</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Liste</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Luftig</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Kompakt</value></data>
+  <data name="Close" xml:space="preserve"><value>Lukk</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Slett alle data</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Logg, notater, innstillinger, krypteringsnøkkel og diagnoselogg slettes fra denne PC-en. ClipVault starter som ny.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Slette alle data?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Festede elementer og notater forsvinner også. Dette kan ikke angres.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Jeg forstår at ingenting kan gjenopprettes</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Slett og start på nytt</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault klarte ikke å slette alle data. Lukk programmene som bruker mappen, og start det igjen.</value></data>
+</root>

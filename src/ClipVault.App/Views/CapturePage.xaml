@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="ClipVault.App.Views.CapturePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:CommunityToolkit.WinUI.Controls"
+    xmlns:loc="using:ClipVault.Core.Localization">
+
+    <StackPanel Spacing="4">
+        <TextBlock Text="{x:Bind loc:Strings.NavCapture}" Style="{StaticResource PageTitle}" />
+
+        <controls:SettingsCard Header="{x:Bind loc:Strings.PauseCapture}"
+                               Description="{x:Bind loc:Strings.PauseCaptureHint}">
+            <controls:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE769;" /></controls:SettingsCard.HeaderIcon>
+            <ToggleSwitch Style="{StaticResource CardSwitch}" IsOn="{x:Bind Vm.Paused, Mode=TwoWay}"
+                          AutomationProperties.Name="{x:Bind loc:Strings.PauseCapture}" />
+        </controls:SettingsCard>
+
+        <controls:SettingsExpander Header="{x:Bind loc:Strings.SaveWhat}" IsExpanded="True">
+            <controls:SettingsExpander.HeaderIcon><FontIcon Glyph="&#xE77F;" /></controls:SettingsExpander.HeaderIcon>
+            <controls:SettingsExpander.Items>
+                <controls:SettingsCard ContentAlignment="Left">
+                    <CheckBox Content="{x:Bind loc:Strings.TabText}" IsChecked="{x:Bind Vm.CaptureText, Mode=TwoWay}" />
+                </controls:SettingsCard>
+                <controls:SettingsCard ContentAlignment="Left">
+                    <CheckBox Content="{x:Bind loc:Strings.TabLinks}" IsChecked="{x:Bind Vm.CaptureLinks, Mode=TwoWay}" />
+                </controls:SettingsCard>
+                <controls:SettingsCard ContentAlignment="Left">
+                    <CheckBox Content="{x:Bind loc:Strings.TabImages}" IsChecked="{x:Bind Vm.CaptureImages, Mode=TwoWay}" />
+                </controls:SettingsCard>
+                <controls:SettingsCard ContentAlignment="Left">
+                    <CheckBox Content="{x:Bind loc:Strings.CaptureFilesHint}" IsChecked="{x:Bind Vm.CaptureFiles, Mode=TwoWay}" />
+                </controls:SettingsCard>
+                <controls:SettingsCard ContentAlignment="Left">
+                    <CheckBox Content="{x:Bind loc:Strings.CaptureVideosHint}" IsChecked="{x:Bind Vm.CaptureVideos, Mode=TwoWay}" />
+                </controls:SettingsCard>
+            </controls:SettingsExpander.Items>
+        </controls:SettingsExpander>
+
+        <controls:SettingsCard Header="{x:Bind loc:Strings.MaxImage}" Description="{x:Bind loc:Strings.MaxImageHint}">
+            <controls:SettingsCard.HeaderIcon><FontIcon Glyph="&#xEB9F;" /></controls:SettingsCard.HeaderIcon>
+            <NumberBox MinWidth="144" Minimum="1" Maximum="200" SpinButtonPlacementMode="Compact"
+                       Value="{x:Bind Vm.MaxImageMb, Mode=TwoWay}"
+                       AutomationProperties.Name="{x:Bind loc:Strings.MaxImage}" />
+        </controls:SettingsCard>
+    </StackPanel>
+</Page>

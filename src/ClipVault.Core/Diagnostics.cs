@@ -1,10 +1,25 @@
 namespace ClipVault.Core;
 
+/// <summary>
+/// The names that tell one running copy apart from another. The sandbox (debug builds) shares nothing with the
+/// installed app and leaves Windows settings alone.
+/// </summary>
+public sealed record AppProfile(string DataFolder, string InstanceMutex, string ShellWindowClass, bool ChangesWindows)
+{
+    public static AppProfile Real { get; } = new("ClipVault", @"Local\ClipVault.Instance", "ClipVault.Shell", true);
+
+    public static AppProfile Sandbox { get; } =
+        new("ClipVault.Sandbox", @"Local\ClipVault.Sandbox.Instance", "ClipVault.Sandbox.Shell", false);
+
+    public string DataDir => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), DataFolder);
+}
+
 public static class AppPaths
 {
-    public static string DataDir { get; } =
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "ClipVault");
+    /// <summary>Set once, first thing in Main.</summary>
+    public static AppProfile Profile { get; set; } = AppProfile.Real;
 
+    public static string DataDir => Profile.DataDir;
     public static string Database => Path.Combine(DataDir, "vault.db");
     public static string KeyFile => Path.Combine(DataDir, "key.bin");
     public static string LogFile => Path.Combine(DataDir, "events.log");
@@ -18,7 +33,8 @@ public static class DiagLog
 {
     private const long MaxBytes = 256 * 1024;
     private static readonly Lock Gate = new();
-    internal static string Path { get; set; } = AppPaths.LogFile;
+    private static string? _path;
+    internal static string Path { get => _path ?? AppPaths.LogFile; set => _path = value; }
 
     public static void Write(string code)
     {

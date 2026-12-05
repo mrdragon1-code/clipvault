@@ -10,7 +10,44 @@
                 <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls" />
                 <!-- Other merged dictionaries here -->
             </ResourceDictionary.MergedDictionaries>
-            <!-- Other app resources here -->
+
+            <ResourceDictionary.ThemeDictionaries>
+                <!-- Painted over each window's backdrop; ThemeService gives it the chosen theme's color. -->
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="WindowTintBrush" Color="Transparent" />
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="WindowTintBrush" Color="Transparent" />
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="HighContrast">
+                    <SolidColorBrush x:Key="WindowTintBrush" Color="{ThemeResource SystemColorWindowColor}" />
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+
+            <!-- One icon size across the app. -->
+            <x:Double x:Key="SettingsCardHeaderIconMaxSize">16</x:Double>
+
+            <!-- Popup rows, comfortable; ThemeService overrides them for the compact list. -->
+            <x:Double x:Key="RowIconSize">40</x:Double>
+            <x:Int32 x:Key="RowTitleLines">2</x:Int32>
+            <x:Double x:Key="RowMinHeight">56</x:Double>
+            <Thickness x:Key="RowPadding">0,4</Thickness>
+
+            <!-- Shared by the settings pages. -->
+            <Style x:Key="PageTitle" TargetType="TextBlock" BasedOn="{StaticResource TitleTextBlockStyle}">
+                <Setter Property="Margin" Value="0,0,0,12" />
+            </Style>
+            <Style x:Key="SectionTitle" TargetType="TextBlock" BasedOn="{StaticResource BodyStrongTextBlockStyle}">
+                <Setter Property="Margin" Value="0,16,0,4" />
+            </Style>
+            <Style x:Key="Hint" TargetType="TextBlock" BasedOn="{StaticResource CaptionTextBlockStyle}">
+                <Setter Property="Foreground" Value="{ThemeResource TextFillColorSecondaryBrush}" />
+                <Setter Property="TextWrapping" Value="Wrap" />
+            </Style>
+            <!-- The default switch reserves room for a header, which leaves a gap at the card's edge. -->
+            <Style x:Key="CardSwitch" TargetType="ToggleSwitch" BasedOn="{StaticResource DefaultToggleSwitchStyle}">
+                <Setter Property="MinWidth" Value="0" />
+            </Style>
         </ResourceDictionary>
     </Application.Resources>
 </Application>

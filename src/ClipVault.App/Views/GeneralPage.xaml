@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="ClipVault.App.Views.GeneralPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="using:CommunityToolkit.WinUI.Controls"
+    xmlns:loc="using:ClipVault.Core.Localization">
+
+    <StackPanel Spacing="4">
+        <TextBlock Text="{x:Bind loc:Strings.NavGeneral}" Style="{StaticResource PageTitle}" />
+
+        <controls:SettingsCard Header="{x:Bind loc:Strings.StartWithWindows}">
+            <controls:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE7E8;" /></controls:SettingsCard.HeaderIcon>
+            <ToggleSwitch Style="{StaticResource CardSwitch}" IsOn="{x:Bind Vm.StartWithWindows, Mode=TwoWay}"
+                          AutomationProperties.Name="{x:Bind loc:Strings.StartWithWindows}" />
+        </controls:SettingsCard>
+
+        <controls:SettingsCard Header="{x:Bind loc:Strings.DisableHistory}"
+                               Description="{x:Bind loc:Strings.DisableHistoryHint}">
+            <controls:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE81C;" /></controls:SettingsCard.HeaderIcon>
+            <ToggleSwitch Style="{StaticResource CardSwitch}" IsOn="{x:Bind Vm.DisableWindowsHistory, Mode=TwoWay}"
+                          AutomationProperties.Name="{x:Bind loc:Strings.DisableHistory}" />
+        </controls:SettingsCard>
+
+        <controls:SettingsCard x:Name="ShortcutCard" Header="{x:Bind loc:Strings.Shortcut}"
+                               Description="{x:Bind loc:Strings.ShortcutHint}">
+            <controls:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE765;" /></controls:SettingsCard.HeaderIcon>
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBox x:Name="ShortcutBox" IsReadOnly="True" MinWidth="144"
+                         Text="{x:Bind Vm.Shortcut, Mode=OneWay}"
+                         PreviewKeyDown="OnShortcutKeyDown" GotFocus="OnShortcutFocus" LostFocus="OnShortcutBlur"
+                         AutomationProperties.Name="{x:Bind loc:Strings.Shortcut}" />
+                <Button x:Name="ShortcutReset" Content="{x:Bind loc:Strings.ShortcutUseWinV}" Click="OnResetShortcut" />
+            </StackPanel>
+        </controls:SettingsCard>
+        <TextBlock Style="{StaticResource Hint}" Foreground="{ThemeResource SystemFillColorCriticalBrush}"
+                   Text="{x:Bind Vm.ShortcutError, Mode=OneWay}" Visibility="{x:Bind Vm.HasShortcutError, Mode=OneWay}" />
+
+        <controls:SettingsCard Header="{x:Bind loc:Strings.Language}" Description="{x:Bind loc:Strings.LanguageHint}">
+            <controls:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE774;" /></controls:SettingsCard.HeaderIcon>
+            <ComboBox MinWidth="200" ItemsSource="{x:Bind Vm.LanguageChoices}"
+                      SelectedIndex="{x:Bind Vm.LanguageIndex, Mode=TwoWay}"
+                      AutomationProperties.Name="{x:Bind loc:Strings.Language}" />
+        </controls:SettingsCard>
+    </StackPanel>
+</Page>

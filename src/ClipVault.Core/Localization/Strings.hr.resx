@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Otvori ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pauziraj snimanje</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Izlaz</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, snimanje pauzirano</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, otvorite s {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault se ne može pokrenuti. Ponovno pokrenite računalo; ako se ponovi, ponovno instalirajte aplikaciju. Šifrirana povijest ostaje gdje jest.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Povijest se ne može otvoriti</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Ključ ovog računa za Windows ne otvara šifriranu arhivu. To se događa kad datoteka dolazi s drugog računala ili računa ili je oštećena.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Možete početi ispočetka s praznom arhivom. Trenutačne datoteke se ne brišu: odlažu se sa sufiksom .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Počni s praznom arhivom</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Izlaz</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Datoteke se ne mogu premjestiti. Zatvorite druge programe koji ih koriste i pokušajte ponovno.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Nova se arhiva ne otvara. Ponovno pokrenite računalo i pokušajte opet; ako to nije dovoljno, ponovno instalirajte ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows nije dopustio da ClipVault preuzme Win+V. Pokušajte ponovno ili ponovno pokrenite ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} već koristi druga aplikacija. Prethodni prečac ostaje aktivan.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} već koristi druga aplikacija. Odaberite drugi u postavkama.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Postavke</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Pretraži</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Pretraži povijest međuspremnika</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Sve</value></data>
+  <data name="TabText" xml:space="preserve"><value>Tekst</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Slike</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Videozapisi</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Datoteke</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Bilješke</value></data>
+  <data name="ListName" xml:space="preserve"><value>Povijest međuspremnika</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Naslov</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Tekst</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Odustani</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Spremi bilješku</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Nova bilješka</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Nova bilješka (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Izradi bilješku</value></data>
+  <data name="KindText" xml:space="preserve"><value>Tekst</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Veza</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Slika</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Datoteka</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>Datoteke: {0}</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Videozapis</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>Videozapisi: {0}</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Bilješka</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Slika {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(prazno)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, prikvačeno</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Prikvačeno</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>sada</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>prije {0} min</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>jučer {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Istječe: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} d</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Nema rezultata za „{0}”</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Filtrirajte s app:naziv, type:image, today, yesterday ili date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Nema bilješki</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Bilješke ostaju dok ih ne izbrišete</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Nema ničega za prikaz</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Snimanje je pauzirano. Ponovno ga uključite iz izbornika ikone u području obavijesti.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Kopirajte nešto s Ctrl+C i naći ćete to ovdje</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Snimanje pauzirano</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Stavke: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>zalijepi</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>samo tekst</value></data>
+  <data name="HintSave" xml:space="preserve"><value>spremi</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>odustani</value></data>
+  <data name="Paste" xml:space="preserve"><value>Zalijepi</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Zalijepi kao običan tekst</value></data>
+  <data name="Pin" xml:space="preserve"><value>Prikvači</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Otkvači</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Uredi bilješku</value></data>
+  <data name="Delete" xml:space="preserve"><value>Izbriši</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Istek</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>Za 1 sat</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>Za 1 dan</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>Za 7 dana</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Nikad (prikvači)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Opće pravilo</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Više radnji</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>Postavke za ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Općenito</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Izgled</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Snimanje</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Privatnost</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Istek</value></data>
+  <data name="NavData" xml:space="preserve"><value>Podaci</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>O aplikaciji</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Pokreni sa sustavom Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Isključi povijest međuspremnika sustava Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Tako se povijest ne čuva dvaput. Prethodna vrijednost vraća se ako ovo isključite ili deinstalirate aplikaciju.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Prečac za otvaranje</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Odaberite okvir i pritisnite tipke. Win+V zamjenjuje prečac sustava Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Sada pritisnite tipke. Esc poništava.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Koristi Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Koristite Ctrl, Alt ili Win zajedno sa slovom, brojkom ili tipkom F</value></data>
+  <data name="Language" xml:space="preserve"><value>Jezik</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ClipVault se ponovno pokreće radi promjene jezika</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Kao Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Način</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Svijetli</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Tamni</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Pauziraj snimanje</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Za vrijeme pauze ne sprema se ništa što kopirate</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Što spremati</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Veze</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Datoteke (čuva se samo put)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Videozapisi (samo put, pregled dolazi iz sustava Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Najveća slika (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Veće slike se ne spremaju</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Osjetljivi podaci koji se ne spremaju</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Sve što odgovara odmah se odbacuje i nikad ne dolazi do baze. Kopije koje upravitelji lozinki označe kao tajne uvijek se preskaču.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Vjerojatne lozinke</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Pristupni tokeni (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API ključevi i privatni ključevi</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Brojevi kartica</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Preskači osjetljive aplikacije</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Ništa kopirano iz ovih programa ne sprema se</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Upravitelji lozinki</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Aplikacije za provjeru autentičnosti</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Kripto novčanici</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Proširenja preglednika rade unutar preglednika (na primjer chrome.exe) pa se ne prepoznaju. Već spremljene stavke ostaju.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Ostale isključene aplikacije</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Dodajte programe čije se kopije ne smiju spremati</value></data>
+  <data name="AppName" xml:space="preserve"><value>Naziv programa</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Dodaj</value></data>
+  <data name="Remove" xml:space="preserve"><value>Ukloni</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Upišite naziv datoteke programa, na primjer keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Dani se broje od zadnje upotrebe. Pravila ne diraju prikvačene stavke ni bilješke.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Nikad</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 dan</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 dana</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 dana</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 dana</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 dana</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Prilagođeno</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: dani</value></data>
+  <data name="Limits" xml:space="preserve"><value>Ograničenja</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Najviše stavki</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Najviše prostora (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 znači bez ograničenja</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Zauzeće</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Stavke</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Prostor</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} od {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, bez ograničenja</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Primijeniti novo pravilo?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Stavke koje se odmah brišu: {0}. Ne mogu se vratiti. Prikvačene stavke i bilješke ostaju.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Primijeni i izbriši</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Spremljene stavke: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Očisti povijest</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Briše sve osim prikvačenih stavki i bilješki</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Očistiti povijest?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Brišu se sve stavke osim prikvačenih i bilješki. To se ne može poništiti.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Izbriši sve stavke</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>I prikvačene i bilješke. Postavke ostaju.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Izbrisati sve stavke?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Brišu se sve stavke, uključujući prikvačene i bilješke. To se ne može poništiti.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Sve ostaje na ovom računalu, šifrirano. ClipVault ne koristi mrežu i ne šalje podatke.</value></data>
+  <data name="Version" xml:space="preserve"><value>Verzija {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafit</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Papir</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Tinta</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Šuma</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terakota</value></data>
+  <data name="Theme" xml:space="preserve"><value>Tema</value></data>
+  <data name="Accent" xml:space="preserve"><value>Boja isticanja</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Iz teme</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Odaberi</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Primijeni</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Koristi boju teme</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Pozadina</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automatski</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Akril</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Puna</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Popis</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Prozračan</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Zbijen</value></data>
+  <data name="Close" xml:space="preserve"><value>Zatvori</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Izbriši sve podatke</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Povijest, bilješke, postavke, ključ šifriranja i dijagnostički zapisnik brišu se s ovog računala. ClipVault se pokreće kao nov.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Izbrisati sve podatke?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Nestaju i prikvačene stavke i bilješke. To se ne može poništiti.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Razumijem da se ništa neće moći vratiti</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Izbriši i ponovno pokreni</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault nije uspio izbrisati sve podatke. Zatvorite programe koji koriste njegovu mapu i ponovno ga pokrenite.</value></data>
+</root>

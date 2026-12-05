@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Avaa ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Keskeytä tallennus</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Lopeta</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, tallennus keskeytetty</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, avaa: {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault ei käynnisty. Käynnistä tietokone uudelleen; jos sama toistuu, asenna sovellus uudelleen. Salattu historia pysyy paikallaan.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Historiaa ei voi avata</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Tämän Windows-tilin avain ei avaa salattua arkistoa. Näin käy, kun tiedosto on toiselta tietokoneelta tai tililtä tai se on vioittunut.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Voit aloittaa alusta tyhjällä arkistolla. Nykyisiä tiedostoja ei poisteta: ne siirretään syrjään .unreadable-päätteellä.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Aloita tyhjällä arkistolla</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Lopeta</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Tiedostoja ei voi siirtää. Sulje muut niitä käyttävät ohjelmat ja yritä uudelleen.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Uusi arkisto ei avaudu. Käynnistä tietokone uudelleen ja yritä taas; jos se ei riitä, asenna ClipVault uudelleen.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows ei antanut ClipVaultin ottaa Win+V-näppäintä. Yritä uudelleen tai käynnistä ClipVault uudelleen.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} on jo toisen sovelluksen käytössä. Aiempi pikanäppäin pysyy käytössä.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} on jo toisen sovelluksen käytössä. Valitse asetuksissa toinen.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Asetukset</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Haku</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Hae leikepöydän historiasta</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Kaikki</value></data>
+  <data name="TabText" xml:space="preserve"><value>Teksti</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Kuvat</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Videot</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Tiedostot</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Muistiinpanot</value></data>
+  <data name="ListName" xml:space="preserve"><value>Leikepöydän historia</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Otsikko</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Teksti</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Peruuta</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Tallenna muistiinpano</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Uusi muistiinpano</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Uusi muistiinpano (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Luo muistiinpano</value></data>
+  <data name="KindText" xml:space="preserve"><value>Teksti</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Linkki</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Kuva</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Tiedosto</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} tiedostoa</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} videota</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Muistiinpano</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Kuva {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(tyhjä)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, kiinnitetty</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Kiinnitetty</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>nyt</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} min sitten</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>eilen {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Vanhenee: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} pv</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} t</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Ei tuloksia haulle ”{0}”</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Suodata: app:nimi, type:image, today, yesterday tai date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Ei muistiinpanoja</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Muistiinpanot säilyvät, kunnes poistat ne</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Ei näytettävää</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Tallennus on keskeytetty. Ota se käyttöön ilmaisinalueen kuvakkeen valikosta.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Kopioi jotain näppäimillä Ctrl+C, niin löydät sen täältä</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Tallennus keskeytetty</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Kohteet: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>liitä</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>vain teksti</value></data>
+  <data name="HintSave" xml:space="preserve"><value>tallenna</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>peruuta</value></data>
+  <data name="Paste" xml:space="preserve"><value>Liitä</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Liitä pelkkänä tekstinä</value></data>
+  <data name="Pin" xml:space="preserve"><value>Kiinnitä</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Irrota</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Muokkaa muistiinpanoa</value></data>
+  <data name="Delete" xml:space="preserve"><value>Poista</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Vanheneminen</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>1 tunnin kuluttua</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>1 päivän kuluttua</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>7 päivän kuluttua</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Ei koskaan (kiinnitä)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Yleinen sääntö</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Lisää toimintoja</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Vaihto</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>ClipVaultin asetukset</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Yleiset</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Ulkoasu</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Tallennus</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Tietosuoja</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Vanheneminen</value></data>
+  <data name="NavData" xml:space="preserve"><value>Tiedot</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Tietoja</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Käynnistä Windowsin mukana</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Poista Windowsin leikepöytähistoria käytöstä</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Näin historiaa ei säilytetä kahdesti. Aiempi arvo palautuu, jos poistat tämän käytöstä tai poistat sovelluksen.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Avauksen pikanäppäin</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Valitse kenttä ja paina näppäimiä. Win+V korvaa Windowsin oman.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Paina näppäimiä nyt. Esc peruuttaa.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Käytä Win+V:tä</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Käytä Ctrl-, Alt- tai Win-näppäintä kirjaimen, numeron tai F-näppäimen kanssa</value></data>
+  <data name="Language" xml:space="preserve"><value>Kieli</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>ClipVault käynnistyy uudelleen kielen vaihtamiseksi</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Sama kuin Windowsissa</value></data>
+  <data name="Mode" xml:space="preserve"><value>Tila</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Vaalea</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Tumma</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Keskeytä tallennus</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Keskeytyksen aikana mitään kopioimaasi ei tallenneta</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Mitä tallennetaan</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Linkit</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Tiedostot (vain polku säilytetään)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Videot (vain polku, esikatselu tulee Windowsista)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Suurin kuva (Mt)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Suurempia kuvia ei tallenneta</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Arkaluonteiset tiedot, joita ei tallenneta</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Osuva sisältö hylätään heti eikä se koskaan päädy tietokantaan. Salasanaohjelmien salaisiksi merkitsemät kopiot ohitetaan aina.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Todennäköiset salasanat</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Käyttötunnukset (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API-avaimet ja yksityiset avaimet</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Korttinumerot</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Ohita arkaluonteiset sovellukset</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Näistä ohjelmista kopioitua ei tallenneta</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Salasanaohjelmat</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Todennussovellukset</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Kryptolompakot</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Selainlaajennukset toimivat selaimen sisällä (esimerkiksi chrome.exe), joten niitä ei tunnisteta. Jo tallennetut kohteet säilyvät.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Muut poissuljetut sovellukset</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Lisää ohjelmat, joiden kopioita ei saa tallentaa</value></data>
+  <data name="AppName" xml:space="preserve"><value>Ohjelman nimi</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Lisää</value></data>
+  <data name="Remove" xml:space="preserve"><value>Poista</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Kirjoita ohjelman tiedostonimi, esimerkiksi keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Päivät lasketaan viimeisestä käytöstä. Säännöt eivät koske kiinnitettyjä kohteita eivätkä muistiinpanoja.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Ei koskaan</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 päivä</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 päivää</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 päivää</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 päivää</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 päivää</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Mukautettu</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: päivät</value></data>
+  <data name="Limits" xml:space="preserve"><value>Rajat</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Kohteita enintään</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Tilaa enintään (Mt)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 tarkoittaa, ettei rajaa ole</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Käytössä</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Kohteet</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Tila</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, ei rajaa</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} Mt</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Otetaanko uusi sääntö käyttöön?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Heti poistettavat kohteet: {0}. Niitä ei voi palauttaa. Kiinnitetyt kohteet ja muistiinpanot säilyvät.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Käytä ja poista</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Tallennetut kohteet: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Tyhjennä historia</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Poistaa kaiken paitsi kiinnitetyt kohteet ja muistiinpanot</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Tyhjennetäänkö historia?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Kaikki kohteet poistetaan paitsi kiinnitetyt ja muistiinpanot. Tätä ei voi kumota.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Poista kaikki kohteet</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Myös kiinnitetyt ja muistiinpanot. Asetukset säilyvät.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Poistetaanko kaikki kohteet?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Kaikki kohteet poistetaan, myös kiinnitetyt ja muistiinpanot. Tätä ei voi kumota.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Kaikki pysyy tällä tietokoneella salattuna. ClipVault ei käytä verkkoa eikä lähetä tietoja.</value></data>
+  <data name="Version" xml:space="preserve"><value>Versio {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafiitti</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Paperi</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Muste</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Metsä</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terrakotta</value></data>
+  <data name="Theme" xml:space="preserve"><value>Teema</value></data>
+  <data name="Accent" xml:space="preserve"><value>Korostusväri</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Teeman mukaan</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Valitse</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Käytä</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Käytä teeman väriä</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Tausta</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automaattinen</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Akryyli</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Yksivärinen</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Luettelo</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Väljä</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Tiivis</value></data>
+  <data name="Close" xml:space="preserve"><value>Sulje</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Poista kaikki tiedot</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Historia, muistiinpanot, asetukset, salausavain ja vianmäärityksen loki poistetaan tältä tietokoneelta. ClipVault käynnistyy kuin uutena.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Poistetaanko kaikki tiedot?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Myös kiinnitetyt kohteet ja muistiinpanot katoavat. Tätä ei voi kumota.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Ymmärrän, ettei mitään voi palauttaa</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Poista ja käynnistä uudelleen</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault ei voinut poistaa kaikkia tietoja. Sulje sen kansiota käyttävät ohjelmat ja käynnistä se uudelleen.</value></data>
+</root>

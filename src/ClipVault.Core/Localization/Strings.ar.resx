@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>فتح ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>إيقاف الالتقاط مؤقتًا</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>إنهاء</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>&#x200F;{0}، الالتقاط متوقف مؤقتًا</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>&#x200F;{0}، اضغط {1} للفتح</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>تعذّر تشغيل ClipVault. أعد تشغيل الكمبيوتر، وإن تكرر ذلك فأعد تثبيت التطبيق. يبقى سجلّك المشفّر في مكانه.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>تعذّر فتح السجل</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>مفتاح حساب Windows هذا لا يفتح الأرشيف المشفّر. يحدث ذلك عندما يأتي الملف من كمبيوتر أو حساب آخر، أو عندما يكون تالفًا.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>يمكنك البدء من جديد بأرشيف فارغ. لا تُحذف الملفات الحالية، بل تُنحّى جانبًا باللاحقة ‎.unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>البدء بأرشيف فارغ</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>إنهاء</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>تعذّر نقل الملفات. أغلق البرامج الأخرى التي تستخدمها ثم حاول مجددًا.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>الأرشيف الجديد لا يُفتح. أعد تشغيل الكمبيوتر وحاول مجددًا، وإن لم يكفِ ذلك فأعد تثبيت ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>لم يسمح Windows لـ ClipVault بأخذ Win+V. حاول مجددًا أو أعد تشغيل ClipVault.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>&#x200F;{0} مستخدم من تطبيق آخر. يبقى الاختصار السابق فعالًا.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>&#x200F;{0} مستخدم من تطبيق آخر. اختر غيره من الإعدادات.</value></data>
+  <data name="Settings" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>بحث</value></data>
+  <data name="SearchName" xml:space="preserve"><value>البحث في سجل الحافظة</value></data>
+  <data name="TabAll" xml:space="preserve"><value>الكل</value></data>
+  <data name="TabText" xml:space="preserve"><value>نص</value></data>
+  <data name="TabImages" xml:space="preserve"><value>صور</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>فيديو</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>ملفات</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>ملاحظات</value></data>
+  <data name="ListName" xml:space="preserve"><value>سجل الحافظة</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>العنوان</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>النص</value></data>
+  <data name="Cancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>حفظ الملاحظة</value></data>
+  <data name="NewNote" xml:space="preserve"><value>ملاحظة جديدة</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>ملاحظة جديدة (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>إنشاء ملاحظة</value></data>
+  <data name="KindText" xml:space="preserve"><value>نص</value></data>
+  <data name="KindLink" xml:space="preserve"><value>رابط</value></data>
+  <data name="KindImage" xml:space="preserve"><value>صورة</value></data>
+  <data name="KindFile" xml:space="preserve"><value>ملف</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>الملفات: {0}</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>فيديو</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>مقاطع الفيديو: {0}</value></data>
+  <data name="KindNote" xml:space="preserve"><value>ملاحظة</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>صورة {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(فارغ)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>&#x200F;{0}: {1}، مثبّت</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>مثبّت</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>الآن</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>قبل {0} د</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>أمس {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>ينتهي: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>&#x200F;{0} ي</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>&#x200F;{0} س</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>&#x200F;{0} د</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>لا نتائج لـ «{0}»</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>يمكنك التصفية بـ app:الاسم أو type:image أو today أو yesterday أو date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>لا ملاحظات</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>تبقى الملاحظات حتى تحذفها</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>لا شيء لعرضه</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>الالتقاط متوقف مؤقتًا. أعد تشغيله من قائمة أيقونة منطقة الإعلام</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>انسخ شيئًا بـ Ctrl+C وستجده هنا</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>الالتقاط متوقف مؤقتًا</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>العناصر: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>لصق</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>نص عادي</value></data>
+  <data name="HintSave" xml:space="preserve"><value>حفظ</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="Paste" xml:space="preserve"><value>لصق</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>لصق كنص عادي</value></data>
+  <data name="Pin" xml:space="preserve"><value>تثبيت</value></data>
+  <data name="Unpin" xml:space="preserve"><value>إلغاء التثبيت</value></data>
+  <data name="EditNote" xml:space="preserve"><value>تعديل الملاحظة</value></data>
+  <data name="Delete" xml:space="preserve"><value>حذف</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>انتهاء الصلاحية</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>بعد ساعة</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>بعد يوم</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>بعد 7 أيام</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>أبدًا (تثبيت)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>القاعدة العامة</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>إجراءات أخرى</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>إعدادات ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>عام</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>المظهر</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>الالتقاط</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>الخصوصية</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>انتهاء الصلاحية</value></data>
+  <data name="NavData" xml:space="preserve"><value>البيانات</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>حول</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>التشغيل مع Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>إيقاف سجل الحافظة في Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>لتجنّب حفظ السجل مرتين. تعود القيمة السابقة إذا أوقفت هذا الخيار أو أزلت التطبيق.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>اختصار الفتح</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>حدّد المربع واضغط المفاتيح. يحلّ Win+V محل اختصار Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>اضغط المفاتيح الآن. مفتاح Esc يلغي.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>استخدام Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>استخدم Ctrl أو Alt أو Win مع حرف أو رقم أو مفتاح F</value></data>
+  <data name="Language" xml:space="preserve"><value>اللغة</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>يعاد تشغيل ClipVault لتغيير اللغة</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>مثل Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>الوضع</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>فاتح</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>داكن</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>إيقاف الالتقاط مؤقتًا</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>لا يُحفظ شيء مما تنسخه أثناء الإيقاف</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>ما الذي يُحفظ</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>روابط</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>الملفات (يُحفظ المسار فقط)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>الفيديو (المسار فقط، والمعاينة من Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>أكبر صورة (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>لا تُحفظ الصور الأكبر</value></data>
+  <data name="SecretData" xml:space="preserve"><value>بيانات حساسة لا تُحفظ</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>كل ما يطابق يُهمل فورًا ولا يصل إلى قاعدة البيانات أبدًا. النسخ التي تعلّمها برامج إدارة كلمات المرور على أنها سرية تُتجاهل دائمًا.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>كلمات مرور محتملة</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>رموز الوصول (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>مفاتيح API والمفاتيح الخاصة</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>أرقام البطاقات</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>تجاهل التطبيقات الحساسة</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>لا يُحفظ شيء منسوخ من هذه البرامج</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>برامج إدارة كلمات المرور</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>تطبيقات المصادقة</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>محافظ العملات المشفرة</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>تعمل إضافات المتصفح داخل المتصفح (مثل chrome.exe)، لذا لا يتم التعرّف عليها. تبقى العناصر المحفوظة سابقًا.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>تطبيقات أخرى مستبعدة</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>أضف البرامج التي يجب ألا تُحفظ نسخها</value></data>
+  <data name="AppName" xml:space="preserve"><value>اسم البرنامج</value></data>
+  <data name="AddApp" xml:space="preserve"><value>إضافة تطبيق</value></data>
+  <data name="Remove" xml:space="preserve"><value>إزالة</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>اكتب اسم ملف البرنامج، مثل keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>تُحسب الأيام من آخر استخدام. لا تمس هذه القواعد العناصر المثبتة ولا الملاحظات.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>أبدًا</value></data>
+  <data name="Quick1" xml:space="preserve"><value>يوم واحد</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 أيام</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 يومًا</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 يومًا</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 يومًا</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>مخصص</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>&#x200F;{0}: الأيام</value></data>
+  <data name="Limits" xml:space="preserve"><value>الحدود</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>أقصى عدد للعناصر</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>أقصى مساحة (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 يعني بلا حد</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>المستخدم</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>العناصر</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>المساحة</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>&#x200F;{0} من {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>&#x200F;{0}، بلا حد</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>&#x200E;{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>تطبيق القاعدة الجديدة؟</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>العناصر التي تُحذف فورًا: {0}. لا يمكن استرجاعها. تبقى العناصر المثبتة والملاحظات.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>تطبيق وحذف</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>العناصر المحفوظة: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>مسح السجل</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>يحذف كل شيء ما عدا العناصر المثبتة والملاحظات</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>مسح السجل؟</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>تُحذف كل العناصر ما عدا المثبتة والملاحظات. لا يمكن التراجع.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>حذف كل العناصر</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>بما فيها المثبتة والملاحظات. تبقى الإعدادات.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>حذف كل العناصر؟</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>تُحذف كل العناصر، بما فيها المثبتة والملاحظات. لا يمكن التراجع.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>يبقى كل شيء على هذا الكمبيوتر مشفّرًا. لا يستخدم ClipVault الشبكة ولا يرسل أي بيانات.</value></data>
+  <data name="Version" xml:space="preserve"><value>الإصدار {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>غرافيت</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>ورق</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>حبر</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>غابة</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>طين محروق</value></data>
+  <data name="Theme" xml:space="preserve"><value>السمة</value></data>
+  <data name="Accent" xml:space="preserve"><value>لون التمييز</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>من السمة</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>اختيار</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>تطبيق</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>استخدام لون السمة</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>الخلفية</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>تلقائي</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>أكريليك</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>لون ثابت</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>القائمة</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>مريحة</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>متراصة</value></data>
+  <data name="Close" xml:space="preserve"><value>إغلاق</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>حذف كل البيانات</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>يُمحى من هذا الكمبيوتر السجل والملاحظات والإعدادات ومفتاح التشفير وسجل التشخيص. يعاد تشغيل ClipVault كأنه جديد.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>حذف كل البيانات؟</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>تختفي العناصر المثبتة والملاحظات أيضًا. لا يمكن التراجع.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>أفهم أنه لا يمكن استرجاع أي شيء</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>حذف وإعادة التشغيل</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>تعذّر على ClipVault محو كل البيانات. أغلق البرامج التي تستخدم مجلده ثم شغّله مجددًا.</value></data>
+</root>

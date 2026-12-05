@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>Otvoriť ClipVault</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Pozastaviť zachytávanie</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Ukončiť</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, zachytávanie pozastavené</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, otvoríte klávesmi {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault sa nedá spustiť. Reštartujte počítač; ak sa to zopakuje, preinštalujte aplikáciu. Šifrovaná história ostáva na mieste.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Históriu nemožno otvoriť</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Kľúč tohto konta Windows neotvorí šifrovaný archív. Stáva sa to, keď súbor pochádza z iného počítača alebo konta, alebo je poškodený.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Môžete začať odznova s prázdnym archívom. Súčasné súbory sa neodstránia: odložia sa s príponou .unreadable.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Začať s prázdnym archívom</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Ukončiť</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Súbory nemožno presunúť. Zatvorte ostatné programy, ktoré ich používajú, a skúste to znova.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Nový archív sa neotvorí. Reštartujte počítač a skúste to znova; ak to nestačí, preinštalujte ClipVault.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows nedovolil aplikácii ClipVault prevziať Win+V. Skúste to znova alebo ClipVault reštartujte.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} už používa iná aplikácia. Predchádzajúca skratka ostáva aktívna.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} už používa iná aplikácia. Vyberte v nastaveniach inú.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Nastavenia</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Hľadať</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Hľadať v histórii schránky</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Všetko</value></data>
+  <data name="TabText" xml:space="preserve"><value>Text</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Obrázky</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Videá</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Súbory</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Poznámky</value></data>
+  <data name="ListName" xml:space="preserve"><value>História schránky</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Názov</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Text</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Zrušiť</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Uložiť poznámku</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Nová poznámka</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Nová poznámka (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Vytvoriť poznámku</value></data>
+  <data name="KindText" xml:space="preserve"><value>Text</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Odkaz</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Obrázok</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Súbor</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>Súbory: {0}</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>Videá: {0}</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Poznámka</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Obrázok {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(prázdne)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, pripnuté</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Pripnuté</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>teraz</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>pred {0} min</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>včera {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Vyprší: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} d</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>Žiadne výsledky pre „{0}“</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>Filtrujte pomocou app:názov, type:image, today, yesterday alebo date:2026-11-28</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Žiadne poznámky</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Poznámky ostávajú, kým ich neodstránite</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Nie je čo zobraziť</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Zachytávanie je pozastavené. Znova ho zapnite v ponuke ikony v oblasti oznámení.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Skopírujte niečo pomocou Ctrl+C a nájdete to tu</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Zachytávanie pozastavené</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Položky: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>prilepiť</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>iba text</value></data>
+  <data name="HintSave" xml:space="preserve"><value>uložiť</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>zrušiť</value></data>
+  <data name="Paste" xml:space="preserve"><value>Prilepiť</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Prilepiť ako obyčajný text</value></data>
+  <data name="Pin" xml:space="preserve"><value>Pripnúť</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Odopnúť</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Upraviť poznámku</value></data>
+  <data name="Delete" xml:space="preserve"><value>Odstrániť</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Vypršanie</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>O 1 hodinu</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>O 1 deň</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>O 7 dní</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Nikdy (pripnúť)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Všeobecné pravidlo</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Ďalšie akcie</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>Nastavenia ClipVault</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Všeobecné</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Vzhľad</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Zachytávanie</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Súkromie</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Vypršanie</value></data>
+  <data name="NavData" xml:space="preserve"><value>Údaje</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Informácie</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Spúšťať s Windows</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Vypnúť históriu schránky Windows</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>História sa tak neukladá dvakrát. Predchádzajúca hodnota sa vráti, keď túto voľbu vypnete alebo aplikáciu odinštalujete.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Skratka na otvorenie</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Vyberte pole a stlačte klávesy. Win+V nahradí skratku Windows.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Teraz stlačte klávesy. Esc zruší.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Použiť Win+V</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Použite Ctrl, Alt alebo Win spolu s písmenom, číslicou alebo klávesom F</value></data>
+  <data name="Language" xml:space="preserve"><value>Jazyk</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Pre zmenu jazyka sa ClipVault reštartuje</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Rovnaký ako Windows</value></data>
+  <data name="Mode" xml:space="preserve"><value>Režim</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Svetlý</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Tmavý</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Pozastaviť zachytávanie</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Počas pozastavenia sa nič skopírované neukladá</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Čo ukladať</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Odkazy</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Súbory (uchováva sa iba cesta)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Videá (iba cesta, ukážka pochádza z Windows)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>Najväčší obrázok (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Väčšie obrázky sa neukladajú</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Citlivé údaje, ktoré neukladať</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Všetko, čo sa zhoduje, sa hneď zahodí a do databázy sa nikdy nedostane. Kópie, ktoré správcovia hesiel označia ako tajné, sa preskakujú vždy.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Pravdepodobné heslá</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Prístupové tokeny (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>Kľúče API a súkromné kľúče</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Čísla kariet</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Preskakovať citlivé aplikácie</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Nič skopírované z týchto programov sa neukladá</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Správcovia hesiel</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Overovacie aplikácie</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Kryptopeňaženky</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Rozšírenia prehliadača bežia v prehliadači (napríklad chrome.exe), preto sa nerozpoznajú. Už uložené položky ostávajú.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Ďalšie vylúčené aplikácie</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Pridajte programy, ktorých kópie sa nemajú ukladať</value></data>
+  <data name="AppName" xml:space="preserve"><value>Názov programu</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Pridať</value></data>
+  <data name="Remove" xml:space="preserve"><value>Odobrať</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Napíšte názov súboru programu, napríklad keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Dni sa počítajú od posledného použitia. Pravidlá sa netýkajú pripnutých položiek ani poznámok.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Nikdy</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 deň</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 dní</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 dní</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 dní</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 dní</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Vlastné</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: dni</value></data>
+  <data name="Limits" xml:space="preserve"><value>Limity</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>Najviac položiek</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>Najviac miesta (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 znamená bez limitu</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Využitie</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Položky</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Miesto</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} z {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, bez limitu</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Použiť nové pravidlo?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Hneď odstránené položky: {0}. Nedajú sa obnoviť. Pripnuté položky a poznámky ostávajú.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Použiť a odstrániť</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Uložené položky: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Vymazať históriu</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Odstráni všetko okrem pripnutých položiek a poznámok</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Vymazať históriu?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Odstránia sa všetky položky okrem pripnutých a poznámok. Nedá sa to vrátiť späť.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Odstrániť všetky položky</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Aj pripnuté a poznámky. Nastavenia ostávajú.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Odstrániť všetky položky?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Odstránia sa všetky položky vrátane pripnutých a poznámok. Nedá sa to vrátiť späť.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Všetko ostáva v tomto počítači, zašifrované. ClipVault nepoužíva sieť a neodosiela žiadne údaje.</value></data>
+  <data name="Version" xml:space="preserve"><value>Verzia {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafit</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Papier</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Atrament</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Les</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Terakota</value></data>
+  <data name="Theme" xml:space="preserve"><value>Motív</value></data>
+  <data name="Accent" xml:space="preserve"><value>Farba zvýraznenia</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Z motívu</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Vybrať</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Použiť</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Použiť farbu motívu</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Pozadie</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Automatické</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Akryl</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Plné</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Zoznam</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Vzdušný</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Kompaktný</value></data>
+  <data name="Close" xml:space="preserve"><value>Zavrieť</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Odstrániť všetky údaje</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>História, poznámky, nastavenia, šifrovací kľúč a diagnostický záznam sa z tohto počítača vymažú. ClipVault sa spustí ako nový.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Odstrániť všetky údaje?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Zmiznú aj pripnuté položky a poznámky. Nedá sa to vrátiť späť.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Rozumiem, že nič sa nebude dať obnoviť</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Odstrániť a reštartovať</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault nedokázal vymazať všetky údaje. Zatvorte programy, ktoré používajú jeho priečinok, a spustite ho znova.</value></data>
+</root>

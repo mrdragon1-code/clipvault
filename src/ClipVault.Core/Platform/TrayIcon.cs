@@ -1,3 +1,4 @@
+using ClipVault.Core.Localization;
 using static ClipVault.Core.Interop.Win32;
 
 namespace ClipVault.Core.Platform;
@@ -21,7 +22,8 @@ public sealed unsafe class TrayIcon : IDisposable
     private readonly MessageThread _thread;
     private readonly uint _taskbarCreated = RegisterWindowMessageW("TaskbarCreated");
     private readonly Func<uint, nint, nint, nint?> _handler;
-    private readonly nint _icon;
+    private readonly string _iconPath;
+    private nint _icon;
     private string _tip;
     private bool _added;
 
@@ -32,7 +34,7 @@ public sealed unsafe class TrayIcon : IDisposable
     {
         _thread = thread;
         _tip = tip;
-        _icon = LoadImageW(0, iconPath, IMAGE_ICON, 0, 0, LR_LOADFROMFILE | LR_DEFAULTSIZE);
+        _iconPath = iconPath;
         _handler = OnMessage;
         _thread.AddHandler(_handler);
         _thread.Invoke(() => Add());
@@ -44,9 +46,22 @@ public sealed unsafe class TrayIcon : IDisposable
         _thread.Post(() => Notify(NIM_MODIFY));
     }
 
+    /// <summary>The notification area draws the small icon of the screen its taskbar is on.</summary>
+    internal static int IconSize(uint dpi) => GetSystemMetricsForDpi(SM_CXSMICON, dpi);
+
+    private void LoadIcon()
+    {
+        nint taskbar = FindWindowExW(0, 0, "Shell_TrayWnd", null);
+        int size = IconSize(taskbar != 0 ? GetDpiForWindow(taskbar) : 96);
+        if (_icon != 0) DestroyIcon(_icon);
+        _icon = LoadImageW(0, _iconPath, IMAGE_ICON, size, size, LR_LOADFROMFILE);
+    }
+
     private void Add()
     {
-        _added = Notify(NIM_ADD);
+        // Loaded here: Windows also announces a new taskbar when the main screen changes scale.
+        LoadIcon();
+        _added = Notify(NIM_ADD) || Notify(NIM_MODIFY);
         if (_added)
         {
             var d = Data();
@@ -99,15 +114,15 @@ public sealed unsafe class TrayIcon : IDisposable
         nint menu = CreatePopupMenu();
         try
         {
-            AppendMenuW(menu, MF_STRING, (nuint)TrayCommand.Open, "Apri ClipVault");
-            AppendMenuW(menu, MF_STRING, (nuint)TrayCommand.Settings, "Impostazioni");
-            AppendMenuW(menu, MF_STRING | (IsPaused() ? MF_CHECKED : 0), (nuint)TrayCommand.TogglePause, "Pausa cattura");
+            AppendMenuW(menu, MF_STRING, (nuint)TrayCommand.Open, Strings.TrayOpen);
+            AppendMenuW(menu, MF_STRING, (nuint)TrayCommand.Settings, Strings.Settings);
+            AppendMenuW(menu, MF_STRING | (IsPaused() ? MF_CHECKED : 0), (nuint)TrayCommand.TogglePause, Strings.TrayPause);
             AppendMenuW(menu, MF_SEPARATOR, 0, null);
-            AppendMenuW(menu, MF_STRING, (nuint)TrayCommand.Exit, "Esci");
+            AppendMenuW(menu, MF_STRING, (nuint)TrayCommand.Exit, Strings.TrayExit);
             GetCursorPos(out POINT pt);
             // Required so the menu closes when the user clicks elsewhere.
             SetForegroundWindow(_thread.Hwnd);
-            int cmd = TrackPopupMenuEx(menu, TPM_RIGHTBUTTON | TPM_RETURNCMD | TPM_NONOTIFY, pt.X, pt.Y, _thread.Hwnd, 0);
+            int cmd = TrackPopupMenuEx(menu, MenuFlags(AppLanguage.IsRightToLeft), pt.X, pt.Y, _thread.Hwnd, 0);
             if (cmd != 0) Command?.Invoke((TrayCommand)cmd);
         }
         finally
@@ -115,6 +130,9 @@ public sealed unsafe class TrayIcon : IDisposable
             DestroyMenu(menu);
         }
     }
+
+    internal static uint MenuFlags(bool rightToLeft) =>
+        TPM_RIGHTBUTTON | TPM_RETURNCMD | TPM_NONOTIFY | (rightToLeft ? TPM_LAYOUTRTL : 0);
 
     public void Dispose()
     {

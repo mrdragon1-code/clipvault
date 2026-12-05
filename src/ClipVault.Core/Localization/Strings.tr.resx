@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>ClipVault'u aç</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>Yakalamayı duraklat</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Çıkış</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}, yakalama duraklatıldı</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}, açmak için {1}</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault başlatılamıyor. Bilgisayarı yeniden başlatın; tekrarlanırsa uygulamayı yeniden yükleyin. Şifreli geçmişiniz yerinde kalır.</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>Geçmiş açılamıyor</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>Bu Windows hesabının anahtarı şifreli arşivi açmıyor. Dosya başka bir bilgisayar veya hesaptan geldiğinde ya da bozulduğunda böyle olur.</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>Boş bir arşivle baştan başlayabilirsiniz. Mevcut dosyalar silinmez: .unreadable ekiyle kenara alınır.</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>Boş arşivle başla</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>Çıkış</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>Dosyalar taşınamıyor. Onları kullanan diğer programları kapatıp yeniden deneyin.</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>Yeni arşiv açılmıyor. Bilgisayarı yeniden başlatıp tekrar deneyin; yetmezse ClipVault'u yeniden yükleyin.</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows, ClipVault'un Win+V kısayolunu almasına izin vermedi. Yeniden deneyin veya ClipVault'u yeniden başlatın.</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} başka bir uygulama tarafından kullanılıyor. Önceki kısayol etkin kalır.</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} başka bir uygulama tarafından kullanılıyor. Ayarlar'dan başka birini seçin.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>Ara</value></data>
+  <data name="SearchName" xml:space="preserve"><value>Pano geçmişinde ara</value></data>
+  <data name="TabAll" xml:space="preserve"><value>Tümü</value></data>
+  <data name="TabText" xml:space="preserve"><value>Metin</value></data>
+  <data name="TabImages" xml:space="preserve"><value>Görüntüler</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>Videolar</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>Dosyalar</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>Notlar</value></data>
+  <data name="ListName" xml:space="preserve"><value>Pano geçmişi</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>Başlık</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>Metin</value></data>
+  <data name="Cancel" xml:space="preserve"><value>İptal</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>Notu kaydet</value></data>
+  <data name="NewNote" xml:space="preserve"><value>Yeni not</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>Yeni not (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>Not oluştur</value></data>
+  <data name="KindText" xml:space="preserve"><value>Metin</value></data>
+  <data name="KindLink" xml:space="preserve"><value>Bağlantı</value></data>
+  <data name="KindImage" xml:space="preserve"><value>Görüntü</value></data>
+  <data name="KindFile" xml:space="preserve"><value>Dosya</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>{0} dosya</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>Video</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>{0} video</value></data>
+  <data name="KindNote" xml:space="preserve"><value>Not</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>Görüntü {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(boş)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}, sabitlendi</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>Sabitlendi</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>şimdi</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} dk önce</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>dün {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>Sona erme: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} g</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} sa</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} dk</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>“{0}” için sonuç yok</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>app:ad, type:image, today, yesterday veya date:2026-11-28 ile süzebilirsiniz</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>Not yok</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>Notlar siz silene kadar kalır</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>Gösterilecek bir şey yok</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>Yakalama duraklatıldı. Bildirim alanındaki simgenin menüsünden yeniden açın.</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Ctrl+C ile bir şey kopyalayın, burada bulacaksınız</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>Yakalama duraklatıldı</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>Öğeler: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>yapıştır</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>düz metin</value></data>
+  <data name="HintSave" xml:space="preserve"><value>kaydet</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>iptal</value></data>
+  <data name="Paste" xml:space="preserve"><value>Yapıştır</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>Düz metin olarak yapıştır</value></data>
+  <data name="Pin" xml:space="preserve"><value>Sabitle</value></data>
+  <data name="Unpin" xml:space="preserve"><value>Sabitlemeyi kaldır</value></data>
+  <data name="EditNote" xml:space="preserve"><value>Notu düzenle</value></data>
+  <data name="Delete" xml:space="preserve"><value>Sil</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>Süre</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>1 saat sonra</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>1 gün sonra</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>7 gün sonra</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>Asla (sabitle)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>Genel kural</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Diğer işlemler</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>ClipVault ayarları</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>Genel</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>Görünüm</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>Yakalama</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>Gizlilik</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>Süre sonu</value></data>
+  <data name="NavData" xml:space="preserve"><value>Veriler</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>Hakkında</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Windows ile başlat</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Windows pano geçmişini kapat</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>Geçmişin iki kez tutulmasını önler. Bunu kapatır veya uygulamayı kaldırırsanız önceki değer geri gelir.</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>Açma kısayolu</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>Kutuyu seçip tuşlara basın. Win+V, Windows'unkinin yerini alır.</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>Şimdi tuşlara basın. Esc iptal eder.</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Win+V kullan</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Ctrl, Alt veya Win tuşunu bir harf, rakam ya da F tuşuyla birlikte kullanın</value></data>
+  <data name="Language" xml:space="preserve"><value>Dil</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>Dili değiştirmek için ClipVault yeniden başlar</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Windows ile aynı</value></data>
+  <data name="Mode" xml:space="preserve"><value>Mod</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>Açık</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>Koyu</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>Yakalamayı duraklat</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>Duraklatılmışken kopyaladığınız hiçbir şey kaydedilmez</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>Neler kaydedilsin</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>Bağlantılar</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>Dosyalar (yalnızca yol tutulur)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>Videolar (yalnızca yol, önizleme Windows'tan gelir)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>En büyük görüntü (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>Daha büyük görüntüler kaydedilmez</value></data>
+  <data name="SecretData" xml:space="preserve"><value>Kaydedilmeyecek hassas veriler</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>Eşleşen her şey hemen atılır ve veritabanına hiç ulaşmaz. Parola yöneticilerinin gizli olarak işaretlediği kopyalar her zaman atlanır.</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>Olası parolalar</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>Erişim belirteçleri (JWT, Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API anahtarları ve özel anahtarlar</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>Kart numaraları</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>Hassas uygulamaları atla</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>Bu programlardan kopyalanan hiçbir şey kaydedilmez</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>Parola yöneticileri</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>Kimlik doğrulayıcılar</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>Kripto cüzdanları</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>Tarayıcı uzantıları tarayıcının içinde çalışır (örneğin chrome.exe), bu yüzden tanınmaz. Kaydedilmiş öğeler kalır.</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>Hariç tutulan diğer uygulamalar</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>Kopyaları kaydedilmemesi gereken programları ekleyin</value></data>
+  <data name="AppName" xml:space="preserve"><value>Program adı</value></data>
+  <data name="AddApp" xml:space="preserve"><value>Uygulama ekle</value></data>
+  <data name="Remove" xml:space="preserve"><value>Kaldır</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>Programın dosya adını yazın, örneğin keepassxc.exe</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>Günler son kullanımdan sayılır. Bu kurallar sabitlenen öğelere ve notlara dokunmaz.</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>Asla</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 gün</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 gün</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 gün</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 gün</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 gün</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>Özel</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: gün</value></data>
+  <data name="Limits" xml:space="preserve"><value>Sınırlar</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>En fazla öğe</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>En fazla alan (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0, sınır yok demektir</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>Kullanımda</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>Öğeler</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Alan</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}, sınırsız</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>Yeni kural uygulansın mı?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>Hemen silinecek öğeler: {0}. Geri getirilemez. Sabitlenen öğeler ve notlar kalır.</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>Uygula ve sil</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>Kayıtlı öğeler: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Geçmişi temizle</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>Sabitlenen öğeler ve notlar dışında her şeyi siler</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>Geçmiş temizlensin mi?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>Sabitlenenler ve notlar dışında tüm öğeler silinir. Bu geri alınamaz.</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>Tüm öğeleri sil</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>Sabitlenenler ve notlar da. Ayarlar kalır.</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>Tüm öğeler silinsin mi?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>Sabitlenenler ve notlar dahil tüm öğeler silinir. Bu geri alınamaz.</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>Her şey bu bilgisayarda şifreli olarak kalır. ClipVault ağı kullanmaz ve veri göndermez.</value></data>
+  <data name="Version" xml:space="preserve"><value>Sürüm {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>Grafit</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>Kâğıt</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>Mürekkep</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>Orman</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>Kiremit</value></data>
+  <data name="Theme" xml:space="preserve"><value>Tema</value></data>
+  <data name="Accent" xml:space="preserve"><value>Vurgu rengi</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>Temadan</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>Seç</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>Uygula</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>Temanınkini kullan</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>Arka plan</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>Otomatik</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>Akrilik</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>Düz</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>Liste</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Rahat</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Sıkışık</value></data>
+  <data name="Close" xml:space="preserve"><value>Kapat</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>Tüm verileri sil</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>Geçmiş, notlar, ayarlar, şifreleme anahtarı ve tanılama günlüğü bu bilgisayardan silinir. ClipVault yeni gibi başlar.</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>Tüm veriler silinsin mi?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>Sabitlenen öğeler ve notlar da gider. Bu geri alınamaz.</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>Hiçbir şeyin geri getirilemeyeceğini anlıyorum</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>Sil ve yeniden başlat</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault tüm verileri silemedi. Klasörünü kullanan programları kapatıp onu yeniden başlatın.</value></data>
+</root>

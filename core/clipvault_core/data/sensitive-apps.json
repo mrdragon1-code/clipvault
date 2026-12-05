@@ -1,0 +1,37 @@
+[
+  {
+    "category": "passwordManagers",
+    "apps": [
+      "1password.exe",
+      "bitwarden.exe",
+      "dashlane.exe",
+      "enpass.exe",
+      "keepass.exe",
+      "keepassxc.exe",
+      "keeperpasswordmanager.exe",
+      "keeweb.exe",
+      "lastpass.exe",
+      "nordpass.exe",
+      "passwordboss.exe",
+      "proton pass.exe",
+      "protonpass.exe",
+      "roboform.exe",
+      "stickypassword.exe"
+    ]
+  },
+  {
+    "category": "authenticators",
+    "apps": ["authenticator.exe", "authy desktop.exe", "winauth.exe"]
+  },
+  {
+    "category": "wallets",
+    "apps": [
+      "electrum-*.exe",
+      "ledger live.exe",
+      "ledger wallet.exe",
+      "monero-wallet-gui.exe",
+      "trezor suite.exe",
+      "wassabee.exe"
+    ]
+  }
+]

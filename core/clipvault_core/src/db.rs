@@ -2,15 +2,16 @@
 
 use crate::filters;
 use crate::imaging::{self, ImageError, ImageFormat};
-use crate::model::{is_link, is_video_path, IngestOutcome, ItemSummary, Kind, Page, Tab};
+use crate::model::{is_link, is_video_path, Expiry, IngestOutcome, ItemSummary, Kind, Page, Stats, Tab};
 use crate::query;
-use crate::settings::{Settings, DAY_MS};
+use crate::sensitive;
+use crate::settings::{RetentionConfig, Settings, DAY_MS};
 use rusqlite::{params, params_from_iter, Connection, OptionalExtension, ToSql};
 use std::path::Path;
 use zeroize::Zeroizing;
 
 pub const KEY_LEN: usize = 32;
-const SCHEMA_VERSION: i32 = 1;
+const SCHEMA_VERSION: i32 = 2;
 /// Text captures bigger than this are skipped (about 2 million characters).
 pub const MAX_TEXT_BYTES: usize = 8 * 1024 * 1024;
 /// Only the start of a text is indexed for search.
@@ -116,6 +117,14 @@ impl Db {
             [json],
         )?;
         self.settings = s;
+        Ok(())
+    }
+
+    /// Saves the settings and applies retention right away. Once saved they are in force, so a purge that fails
+    /// (full disk, I/O) is not reported as a failed save: the periodic one retries it.
+    pub fn apply_settings(&mut self, s: Settings, now_ms: i64) -> Result<()> {
+        self.set_settings(s)?;
+        let _ = self.purge(now_ms);
         Ok(())
     }
 
@@ -247,7 +256,7 @@ impl Db {
     }
 
     fn precheck(&self, app: Option<&str>) -> Option<IngestOutcome> {
-        if app.is_some_and(|a| self.settings.is_app_excluded(a)) {
+        if app.is_some_and(|a| self.settings.is_app_excluded(a) || sensitive::matches(&self.settings.sensitive, a)) {
             return Some(IngestOutcome::ExcludedApp);
         }
         None
@@ -266,7 +275,10 @@ impl Db {
                 .optional()?;
             if let Some(id) = existing {
                 tx.execute(
-                    "UPDATE items SET last_used_ms = ?2, source_app = COALESCE(?3, source_app) WHERE id = ?1",
+                    // A deadline that has passed is forgotten: copying the same thing again brings it back.
+                    "UPDATE items SET last_used_ms = ?2, source_app = COALESCE(?3, source_app),
+                                      expires_ms = CASE WHEN expires_ms <= ?2 THEN NULL ELSE expires_ms END
+                     WHERE id = ?1",
                     params![id, n.now_ms, n.app],
                 )?;
                 tx.commit()?;
@@ -298,8 +310,8 @@ impl Db {
         }
         tx.commit()?;
         // The item is saved at this point; a failed eviction must not turn that into an error.
-        // The next purge (hourly or on the next insert) tries again.
-        let _ = self.enforce_limits();
+        // The next purge or insert tries again.
+        let _ = self.enforce_limits(n.now_ms);
         Ok(IngestOutcome::Stored(id))
     }
 
@@ -323,7 +335,9 @@ impl Db {
             }
             Some(id) => {
                 let n = self.conn.execute(
-                    "UPDATE items SET title = ?2, content = ?3, search_text = ?4, size_bytes = ?5, last_used_ms = ?6
+                    // A deadline that passed while the note was open is dropped: what was just written stays.
+                    "UPDATE items SET title = ?2, content = ?3, search_text = ?4, size_bytes = ?5, last_used_ms = ?6,
+                     expires_ms = CASE WHEN expires_ms > ?6 THEN expires_ms END
                      WHERE id = ?1 AND kind = ?7",
                     params![id, title, body, st, (body.len() + title.map_or(0, str::len)) as i64, now_ms, Kind::Note as i32],
                 )?;
@@ -332,9 +346,41 @@ impl Db {
         }
     }
 
-    pub fn set_pinned(&mut self, id: i64, pinned: bool) -> Result<()> {
-        let n = self.conn.execute("UPDATE items SET pinned = ?2 WHERE id = ?1", params![id, pinned])?;
-        if n == 0 { Err(DbError::NotFound) } else { Ok(()) }
+    /// Pinning forgets a deadline chosen earlier.
+    pub fn set_pinned(&mut self, id: i64, pinned: bool, now_ms: i64) -> Result<()> {
+        let n = self.conn.execute(
+            "UPDATE items SET pinned = ?2, expires_ms = CASE WHEN ?2 THEN NULL ELSE expires_ms END WHERE id = ?1",
+            params![id, pinned],
+        )?;
+        if n == 0 {
+            return Err(DbError::NotFound);
+        }
+        if pinned { Ok(()) } else { self.restart_if_expired(id, now_ms) }
+    }
+
+    /// Chooses how long one item stays. A deadline applies to notes too and removes a pin.
+    pub fn set_expiry(&mut self, id: i64, expiry: Expiry, now_ms: i64) -> Result<()> {
+        let (pinned, at) = match expiry {
+            Expiry::Rule => (false, None),
+            Expiry::Never => (true, None),
+            Expiry::At(t) => (false, Some(t)),
+        };
+        let n = self.conn.execute("UPDATE items SET pinned = ?2, expires_ms = ?3 WHERE id = ?1", params![id, pinned, at])?;
+        if n == 0 {
+            return Err(DbError::NotFound);
+        }
+        if matches!(expiry, Expiry::Rule) { self.restart_if_expired(id, now_ms) } else { Ok(()) }
+    }
+
+    /// An item that goes back to the rule of its category already past it starts its days over: otherwise
+    /// taking the pin off something old would delete it on the spot.
+    fn restart_if_expired(&self, id: i64, now_ms: i64) -> Result<()> {
+        let alive = alive_sql(&self.settings.retention);
+        self.conn.execute(
+            &format!("UPDATE items SET last_used_ms = ? WHERE id = ? AND NOT ({alive})"),
+            params![now_ms, id, now_ms],
+        )?;
+        Ok(())
     }
 
     /// Marks an item as just used (pasted), moving it to the top.
@@ -371,78 +417,89 @@ impl Db {
 
     /// Removes expired items, then enforces count and size limits. Returns removed count.
     pub fn purge(&mut self, now_ms: i64) -> Result<u64> {
-        let r = self.settings.retention.clone();
-        let mut removed = 0u64;
-        for (kind, days) in [
-            (Kind::Text, r.text_days),
-            (Kind::Link, r.link_days),
-            (Kind::Image, r.image_days),
-            (Kind::File, r.file_days),
-            (Kind::Video, r.video_days),
-        ] {
-            if days == 0 {
-                continue;
-            }
-            let cutoff = now_ms - i64::from(days) * DAY_MS;
-            removed += self.conn.execute(
-                "DELETE FROM items WHERE pinned = 0 AND kind = ?1 AND last_used_ms < ?2",
-                params![kind as i32, cutoff],
-            )? as u64;
-        }
-        removed += self.enforce_limits()?;
+        let alive = alive_sql(&self.settings.retention);
+        let mut removed = self.conn.execute(&format!("DELETE FROM items WHERE NOT ({alive})"), [now_ms])? as u64;
+        removed += self.enforce_limits(now_ms)?;
         Ok(removed)
     }
 
-    /// Evicts the least recently used unprotected items until count and size are within limits.
-    fn enforce_limits(&mut self) -> Result<u64> {
-        let r = &self.settings.retention;
+    /// Evicts what `limit_victims` names under the current rules.
+    fn enforce_limits(&mut self, now_ms: i64) -> Result<u64> {
+        let ids = self.limit_victims(&self.settings.retention, now_ms)?;
+        if ids.is_empty() {
+            return Ok(0);
+        }
+        let tx = self.conn.transaction()?;
+        for id in &ids {
+            tx.execute("DELETE FROM items WHERE id = ?1", [id])?;
+        }
+        tx.commit()?;
+        Ok(ids.len() as u64)
+    }
+
+    /// Items the count and size limits of `r` would evict at `now_ms`: the least recently used among those
+    /// not yet expired, never pins or notes.
+    fn limit_victims(&self, r: &RetentionConfig, now_ms: i64) -> Result<Vec<i64>> {
         let (max_items, max_bytes) = (u64::from(r.max_items), r.max_bytes);
-        let note = Kind::Note as i32;
-        let mut removed = 0u64;
-        if max_items > 0 {
-            let count: i64 = self.conn.query_row(
-                "SELECT count(*) FROM items WHERE pinned = 0 AND kind <> ?1", [note], |r| r.get(0))?;
-            let excess = (count as u64).saturating_sub(max_items);
-            if excess > 0 {
-                removed += self.conn.execute(
-                    "DELETE FROM items WHERE id IN (
-                        SELECT id FROM items WHERE pinned = 0 AND kind <> ?1 ORDER BY last_used_ms ASC, id ASC LIMIT ?2)",
-                    params![note, excess as i64],
-                )? as u64;
-            }
+        let alive = alive_sql(r);
+        let eligible = format!("pinned = 0 AND kind <> {} AND {alive}", Kind::Note as i32);
+        let count: i64 =
+            self.conn.query_row(&format!("SELECT count(*) FROM items WHERE {eligible}"), [now_ms], |r| r.get(0))?;
+        let total: i64 = self.conn.query_row(
+            &format!("SELECT COALESCE(sum(size_bytes), 0) FROM items WHERE {alive}"),
+            [now_ms],
+            |r| r.get(0),
+        )?;
+        let mut excess = if max_items > 0 { (count as u64).saturating_sub(max_items) } else { 0 };
+        let mut over = if max_bytes > 0 { (total as u64).saturating_sub(max_bytes) } else { 0 };
+        let mut ids = Vec::new();
+        if excess == 0 && over == 0 {
+            return Ok(ids);
         }
-        if max_bytes > 0 {
-            let total: i64 = self.conn.query_row("SELECT COALESCE(sum(size_bytes), 0) FROM items", [], |r| r.get(0))?;
-            let mut over = (total as u64).saturating_sub(max_bytes);
-            if over > 0 {
-                let mut ids = Vec::new();
-                {
-                    let mut st = self.conn.prepare(
-                        "SELECT id, size_bytes FROM items WHERE pinned = 0 AND kind <> ?1 ORDER BY last_used_ms ASC, id ASC")?;
-                    let mut rows = st.query([note])?;
-                    while over > 0 {
-                        let Some(row) = rows.next()? else { break };
-                        ids.push(row.get::<_, i64>(0)?);
-                        over = over.saturating_sub(row.get::<_, i64>(1)? as u64);
-                    }
-                }
-                let tx = self.conn.transaction()?;
-                for id in &ids {
-                    tx.execute("DELETE FROM items WHERE id = ?1", [id])?;
-                }
-                tx.commit()?;
-                removed += ids.len() as u64;
-            }
+        let mut st = self
+            .conn
+            .prepare(&format!("SELECT id, size_bytes FROM items WHERE {eligible} ORDER BY last_used_ms ASC, id ASC"))?;
+        let mut rows = st.query([now_ms])?;
+        while excess > 0 || over > 0 {
+            let Some(row) = rows.next()? else { break };
+            ids.push(row.get(0)?);
+            excess = excess.saturating_sub(1);
+            over = over.saturating_sub(row.get::<_, i64>(1)? as u64);
         }
-        Ok(removed)
+        Ok(ids)
+    }
+
+    /// How many items visible now would be deleted if `r` replaced the current rules.
+    pub fn preview_retention(&self, r: &RetentionConfig, now_ms: i64) -> Result<u64> {
+        let r = Settings { retention: r.clone(), ..self.settings.clone() }.normalized().retention;
+        let (alive_now, alive_then) = (alive_sql(&self.settings.retention), alive_sql(&r));
+        let expiring: i64 = self.conn.query_row(
+            &format!("SELECT count(*) FROM items WHERE {alive_now} AND NOT ({alive_then})"),
+            [now_ms, now_ms],
+            |r| r.get(0),
+        )?;
+        Ok(expiring as u64 + self.limit_victims(&r, now_ms)?.len() as u64)
+    }
+
+    pub fn stats(&self, now_ms: i64) -> Result<Stats> {
+        let alive = alive_sql(&self.settings.retention);
+        let sql = format!(
+            "SELECT count(*), COALESCE(sum(pinned = 0 AND kind <> {}), 0), COALESCE(sum(size_bytes), 0)
+             FROM items WHERE {alive}",
+            Kind::Note as i32
+        );
+        Ok(self.conn.query_row(&sql, [now_ms], |r| {
+            Ok(Stats { items: r.get::<_, i64>(0)? as u64, counted: r.get::<_, i64>(1)? as u64, bytes: r.get::<_, i64>(2)? as u64 })
+        })?)
     }
 
     // ---------- reading ----------
 
     pub fn query(&self, raw: &str, tab: Tab, offset: u32, limit: u32, now_ms: i64, tz_offset_min: i32) -> Result<Page> {
         let q = query::parse(raw, now_ms, tz_offset_min);
-        let mut wh: Vec<String> = Vec::new();
-        let mut args: Vec<Box<dyn ToSql>> = Vec::new();
+        // Expired items are gone for the user even before the next purge removes them.
+        let mut wh: Vec<String> = vec![alive_sql(&self.settings.retention)];
+        let mut args: Vec<Box<dyn ToSql>> = vec![Box::new(now_ms)];
 
         let mut kinds: Vec<i32> = tab.kinds().iter().map(|k| *k as i32).collect();
         if let Some(k) = q.kind {
@@ -475,7 +532,7 @@ impl Db {
             wh.push("search_text LIKE ? ESCAPE '\\'".into());
             args.push(Box::new(format!("%{}%", like_escape(&t))));
         }
-        let where_sql = if wh.is_empty() { String::new() } else { format!("WHERE {}", wh.join(" AND ")) };
+        let where_sql = format!("WHERE {}", wh.join(" AND "));
 
         let total: i64 = self.conn.query_row(
             &format!("SELECT count(*) FROM items {where_sql}"),
@@ -485,8 +542,9 @@ impl Db {
         let limit = limit.clamp(1, 500);
         let sql = format!(
             "SELECT id, kind, created_ms, last_used_ms, pinned, source_app, title, substr(content, 1, ?), has_thumb,
-                    width, height, size_bytes, file_count
-             FROM items {where_sql} ORDER BY pinned DESC, last_used_ms DESC, id DESC LIMIT ? OFFSET ?"
+                    width, height, size_bytes, file_count, {}, expires_ms IS NOT NULL
+             FROM items {where_sql} ORDER BY pinned DESC, last_used_ms DESC, id DESC LIMIT ? OFFSET ?",
+            expiry_sql(&self.settings.retention)
         );
         let mut st = self.conn.prepare_cached(&sql)?;
         let mut all: Vec<&dyn ToSql> = Vec::with_capacity(args.len() + 3);
@@ -514,6 +572,8 @@ impl Db {
                     height: r.get(10)?,
                     size_bytes: r.get::<_, i64>(11)? as u64,
                     file_count: r.get(12)?,
+                    expires_ms: r.get(13)?,
+                    expiry_set: r.get(14)?,
                 })
             })?
             .collect::<std::result::Result<Vec<_>, _>>()?;
@@ -566,6 +626,31 @@ struct NewItem<'a> {
     height: u32,
     file_count: u32,
     blobs: Option<(&'a [u8], &'a [u8])>,
+}
+
+/// SQL for the instant an item goes away because of its age, NULL if it never does. A pin never expires; a
+/// deadline chosen for the item wins over its category; notes have no category rule. This is the only
+/// definition, shared by the list, the purge, the preview and the counts.
+fn expiry_sql(r: &RetentionConfig) -> String {
+    let mut s = String::from("CASE WHEN pinned = 1 THEN NULL WHEN expires_ms IS NOT NULL THEN expires_ms");
+    for (kind, days) in [
+        (Kind::Text, r.text_days),
+        (Kind::Link, r.link_days),
+        (Kind::Image, r.image_days),
+        (Kind::File, r.file_days),
+        (Kind::Video, r.video_days),
+    ] {
+        if days > 0 {
+            s.push_str(&format!(" WHEN kind = {} THEN last_used_ms + {}", kind as i32, i64::from(days) * DAY_MS));
+        }
+    }
+    s.push_str(" END");
+    s
+}
+
+/// Condition true for items not yet expired at the instant bound to its single `?`.
+fn alive_sql(r: &RetentionConfig) -> String {
+    format!("COALESCE({}, {}) > ?", expiry_sql(r), i64::MAX)
 }
 
 fn content_hash(kind: Kind, bytes: &[u8]) -> [u8; 32] {
@@ -686,6 +771,10 @@ fn migrate(conn: &Connection) -> Result<()> {
              COMMIT;",
         )?;
     }
+    if v < 2 {
+        // `expires_ms`: a deadline chosen for one item; NULL follows the category rule.
+        conn.execute_batch("BEGIN; ALTER TABLE items ADD COLUMN expires_ms INTEGER; PRAGMA user_version = 2; COMMIT;")?;
+    }
     Ok(())
 }
 
@@ -694,7 +783,6 @@ mod tests {
     use super::*;
     use crate::filters::SecretKind;
     use crate::imaging::tests::dib;
-    use crate::settings::RetentionConfig;
 
     const K: [u8; 32] = [7; 32];
     const T0: i64 = 1_795_867_200_000;
@@ -774,7 +862,7 @@ mod tests {
         let new_text = stored(d.ingest_text("new text", None, T0 - 29 * DAY_MS).unwrap());
         let old_img = stored(d.ingest_image(&dib(2, 2, [1, 1, 1]), ImageFormat::Dib, None, T0 - 8 * DAY_MS).unwrap());
         let pinned = stored(d.ingest_text("pinned", None, T0 - 400 * DAY_MS).unwrap());
-        d.set_pinned(pinned, true).unwrap();
+        d.set_pinned(pinned, true, T0).unwrap();
         let note = d.upsert_note(None, "", "note", T0 - 400 * DAY_MS).unwrap();
         assert_eq!(d.purge(T0).unwrap(), 2);
         assert!(d.content(old_text).is_err());
@@ -824,7 +912,7 @@ mod tests {
         s.retention = RetentionConfig { max_items: 3, max_bytes: 0, ..RetentionConfig::default() };
         d.set_settings(s).unwrap();
         let first = stored(d.ingest_text("one", None, T0).unwrap());
-        d.set_pinned(first, true).unwrap();
+        d.set_pinned(first, true, T0).unwrap();
         d.upsert_note(None, "", "a note", T0).unwrap();
         for (i, t) in ["two", "three", "four", "five"].iter().enumerate() {
             d.ingest_text(t, None, T0 + i as i64 + 1).unwrap();
@@ -848,7 +936,7 @@ mod tests {
     fn clear_all_variants() {
         let mut d = db();
         let p = stored(d.ingest_text("keep me", None, T0).unwrap());
-        d.set_pinned(p, true).unwrap();
+        d.set_pinned(p, true, T0).unwrap();
         d.upsert_note(None, "", "note", T0).unwrap();
         d.ingest_text("drop me", None, T0).unwrap();
         assert_eq!(d.clear_all(true).unwrap(), 1);
@@ -911,6 +999,207 @@ mod tests {
         assert_eq!(Db::open(&path, &K).unwrap().settings().theme, "dark");
     }
 
+    const HOUR: i64 = 60 * 60 * 1000;
+
+    fn visible(d: &Db, now: i64) -> Vec<i64> {
+        d.query("", Tab::All, 0, 50, now, 0).unwrap().items.iter().map(|i| i.id).collect()
+    }
+
+    fn summary(d: &Db, id: i64, now: i64) -> ItemSummary {
+        d.query("", Tab::All, 0, 50, now, 0).unwrap().items.into_iter().find(|i| i.id == id).expect("item listed")
+    }
+
+    #[test]
+    fn version_1_database_is_upgraded_in_place() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("old.db");
+        let id = {
+            let mut d = Db::open(&path, &K).unwrap();
+            let id = stored(d.ingest_text("scritto con la 1.1.0", None, T0).unwrap());
+            d.conn.execute_batch("ALTER TABLE items DROP COLUMN expires_ms; PRAGMA user_version = 1;").unwrap();
+            id
+        };
+        let d = Db::open(&path, &K).unwrap();
+        assert_eq!(visible(&d, T0), vec![id]);
+        assert_eq!(d.query("scritto", Tab::All, 0, 10, T0, 0).unwrap().total, 1, "search index survives");
+        assert!(!summary(&d, id, T0).expiry_set);
+    }
+
+    #[test]
+    fn expired_items_disappear_before_any_purge() {
+        let mut d = db();
+        let by_rule = stored(d.ingest_text("regola", None, T0 - 31 * DAY_MS).unwrap());
+        let by_hand = stored(d.ingest_text("a mano", None, T0).unwrap());
+        d.set_expiry(by_hand, Expiry::At(T0 + HOUR), T0).unwrap();
+        assert_eq!(visible(&d, T0), vec![by_hand], "past the category rule");
+        assert_eq!(visible(&d, T0 + HOUR), Vec::<i64>::new(), "past its own instant");
+        assert_eq!(d.query("", Tab::All, 0, 50, T0 + HOUR, 0).unwrap().total, 0);
+        assert_eq!(d.count().unwrap(), 2, "still stored until purge");
+        assert_eq!(d.purge(T0 + HOUR).unwrap(), 2);
+        assert!(d.content(by_rule).is_err() && d.content(by_hand).is_err());
+    }
+
+    #[test]
+    fn list_reports_when_an_item_will_go() {
+        let mut d = db();
+        let text = stored(d.ingest_text("testo", None, T0).unwrap());
+        let image = stored(d.ingest_image(&dib(2, 2, [1, 1, 1]), ImageFormat::Dib, None, T0).unwrap());
+        let note = d.upsert_note(None, "", "nota", T0).unwrap();
+        assert_eq!(summary(&d, text, T0).expires_ms, Some(T0 + 30 * DAY_MS));
+        assert_eq!(summary(&d, image, T0).expires_ms, Some(T0 + 7 * DAY_MS));
+        assert_eq!(summary(&d, note, T0).expires_ms, None);
+        d.set_expiry(text, Expiry::At(T0 + HOUR), T0).unwrap();
+        let s = summary(&d, text, T0);
+        assert_eq!((s.expires_ms, s.expiry_set), (Some(T0 + HOUR), true));
+    }
+
+    /// Taking the protection off something old must not delete it on the spot.
+    #[test]
+    fn an_old_item_that_loses_its_pin_starts_its_days_over() {
+        let mut d = db();
+        let long_ago = T0 - 40 * DAY_MS;
+        let unpinned = stored(d.ingest_text("fissata", None, long_ago).unwrap());
+        let by_rule = stored(d.ingest_text("a regola", None, long_ago).unwrap());
+        let recent = stored(d.ingest_text("recente", None, T0 - DAY_MS).unwrap());
+        for id in [unpinned, by_rule, recent] {
+            d.set_pinned(id, true, long_ago).unwrap();
+        }
+        d.set_pinned(unpinned, false, T0).unwrap();
+        d.set_expiry(by_rule, Expiry::Rule, T0).unwrap();
+        d.set_pinned(recent, false, T0).unwrap();
+        assert_eq!(d.purge(T0).unwrap(), 0);
+        assert_eq!(summary(&d, unpinned, T0).expires_ms, Some(T0 + 30 * DAY_MS));
+        assert_eq!(summary(&d, by_rule, T0).expires_ms, Some(T0 + 30 * DAY_MS));
+        assert_eq!(summary(&d, recent, T0).expires_ms, Some(T0 + 29 * DAY_MS), "a live item keeps its age");
+    }
+
+    #[test]
+    fn a_note_saved_after_its_deadline_is_kept() {
+        let mut d = db();
+        let note = d.upsert_note(None, "", "bozza", T0).unwrap();
+        d.set_expiry(note, Expiry::At(T0 + HOUR), T0).unwrap();
+        d.upsert_note(Some(note), "", "prima della scadenza", T0 + 1).unwrap();
+        assert_eq!(summary(&d, note, T0 + 1).expires_ms, Some(T0 + HOUR), "a deadline still ahead stays");
+        d.upsert_note(Some(note), "", "scritta dopo", T0 + 2 * HOUR).unwrap();
+        assert_eq!(summary(&d, note, T0 + 2 * HOUR).expires_ms, None);
+        assert_eq!(d.purge(T0 + 2 * HOUR).unwrap(), 0);
+    }
+
+    #[test]
+    fn own_expiry_choices_and_pins() {
+        let mut d = db();
+        let id = stored(d.ingest_text("voce", None, T0).unwrap());
+        d.set_expiry(id, Expiry::Never, T0).unwrap();
+        let s = summary(&d, id, T0);
+        assert_eq!((s.pinned, s.expires_ms, s.expiry_set), (true, None, false), "never is a pin");
+        d.set_expiry(id, Expiry::At(T0 + HOUR), T0).unwrap();
+        assert!(!summary(&d, id, T0).pinned, "a deadline removes the pin");
+        d.set_pinned(id, true, T0).unwrap();
+        d.set_pinned(id, false, T0).unwrap();
+        assert!(!summary(&d, id, T0).expiry_set, "pinning forgets the deadline");
+        d.set_expiry(id, Expiry::At(T0 + HOUR), T0).unwrap();
+        d.set_expiry(id, Expiry::Rule, T0).unwrap();
+        assert_eq!(summary(&d, id, T0).expires_ms, Some(T0 + 30 * DAY_MS));
+        assert_eq!(d.set_expiry(9999, Expiry::Rule, T0), Err(DbError::NotFound));
+    }
+
+    #[test]
+    fn own_expiry_also_removes_notes() {
+        let mut d = db();
+        let note = d.upsert_note(None, "", "temporanea", T0).unwrap();
+        d.set_expiry(note, Expiry::At(T0 + HOUR), T0).unwrap();
+        assert_eq!(d.purge(T0 + 2 * HOUR).unwrap(), 1);
+        assert!(d.content(note).is_err());
+    }
+
+    #[test]
+    fn copying_again_revives_an_expired_item() {
+        let mut d = db();
+        let id = stored(d.ingest_text("di nuovo", None, T0).unwrap());
+        d.set_expiry(id, Expiry::At(T0 + 5 * HOUR), T0).unwrap();
+        d.ingest_text("di nuovo", None, T0 + HOUR).unwrap();
+        assert!(summary(&d, id, T0 + HOUR).expiry_set, "a deadline still ahead is kept");
+        assert_eq!(d.ingest_text("di nuovo", None, T0 + 6 * HOUR).unwrap(), IngestOutcome::Duplicate(id));
+        assert!(!summary(&d, id, T0 + 6 * HOUR).expiry_set);
+    }
+
+    #[test]
+    fn expired_items_do_not_push_out_live_ones() {
+        let mut d = db();
+        let mut s = d.settings().clone();
+        s.retention.max_items = 2;
+        d.set_settings(s).unwrap();
+        let live = stored(d.ingest_text("viva", None, T0).unwrap());
+        let gone = stored(d.ingest_text("scaduta", None, T0 + 1).unwrap());
+        d.set_expiry(gone, Expiry::At(T0 + 2), T0).unwrap();
+        let newest = stored(d.ingest_text("nuova", None, T0 + 3).unwrap());
+        assert_eq!(visible(&d, T0 + 3), vec![newest, live]);
+    }
+
+    #[test]
+    fn preview_counts_exactly_what_the_change_deletes() {
+        let seeded = || {
+            let mut d = db();
+            for age in [20, 10, 5, 3, 2, 1] {
+                d.ingest_text(&format!("voce numero {age}"), None, T0 - age * DAY_MS).unwrap();
+            }
+            d.upsert_note(None, "", "nota", T0 - 100 * DAY_MS).unwrap();
+            d
+        };
+        for (days, max_items, max_bytes, expected) in [(15, 0, 0, 1), (0, 2, 0, 4), (0, 0, 29, 5), (4, 2, 0, 4), (365, 0, 0, 0)] {
+            let mut d = seeded();
+            let r = RetentionConfig { text_days: days, max_items, max_bytes, ..RetentionConfig::default() };
+            assert_eq!(d.preview_retention(&r, T0).unwrap(), expected, "days {days} items {max_items} bytes {max_bytes}");
+            assert_eq!(d.count().unwrap(), 7, "a preview never deletes");
+            let mut s = d.settings().clone();
+            s.retention = r;
+            d.set_settings(s).unwrap();
+            assert_eq!(d.purge(T0).unwrap(), expected, "the purge does what the preview said");
+        }
+    }
+
+    #[test]
+    fn preview_ignores_items_that_are_already_expired() {
+        let mut d = db();
+        d.ingest_text("già scaduta", None, T0 - 40 * DAY_MS).unwrap();
+        d.ingest_text("viva", None, T0).unwrap();
+        let current = d.settings().retention.clone();
+        assert_eq!(d.preview_retention(&current, T0).unwrap(), 0);
+    }
+
+    #[test]
+    fn stats_count_only_what_is_still_there() {
+        let mut d = db();
+        d.ingest_text("scaduta", None, T0 - 31 * DAY_MS).unwrap();
+        d.ingest_text("abc", None, T0).unwrap();
+        let p = stored(d.ingest_text("fissa", None, T0).unwrap());
+        d.set_pinned(p, true, T0).unwrap();
+        d.upsert_note(None, "", "nota", T0).unwrap();
+        let s = d.stats(T0).unwrap();
+        assert_eq!((s.items, s.counted, s.bytes), (3, 1, 3 + 5 + 4));
+    }
+
+    #[test]
+    fn sensitive_apps_are_left_out_until_switched_off() {
+        let mut d = db();
+        assert_eq!(d.ingest_text("a", Some("KeePassXC.exe"), T0).unwrap(), IngestOutcome::ExcludedApp);
+        assert_eq!(d.ingest_files(&[r"C:\x.txt"], Some("bitwarden.exe"), T0).unwrap(), IngestOutcome::ExcludedApp);
+        assert_eq!(d.ingest_image(&dib(2, 2, [0, 0, 0]), ImageFormat::Dib, Some("trezor suite.exe"), T0).unwrap(), IngestOutcome::ExcludedApp);
+        assert_eq!(d.ingest_text("b", Some("electrum-4.5.5.exe"), T0).unwrap(), IngestOutcome::ExcludedApp);
+        assert!(matches!(d.ingest_text("c", Some("notepad.exe"), T0).unwrap(), IngestOutcome::Stored(_)));
+
+        let mut s = d.settings().clone();
+        s.sensitive.wallets = false;
+        d.set_settings(s).unwrap();
+        assert!(matches!(d.ingest_text("d", Some("electrum-4.5.5.exe"), T0).unwrap(), IngestOutcome::Stored(_)));
+        assert_eq!(d.ingest_text("e", Some("keepass.exe"), T0).unwrap(), IngestOutcome::ExcludedApp);
+
+        let mut s = d.settings().clone();
+        s.sensitive.enabled = false;
+        d.set_settings(s).unwrap();
+        assert!(matches!(d.ingest_text("f", Some("keepass.exe"), T0).unwrap(), IngestOutcome::Stored(_)));
+    }
+
     #[test]
     fn performance_10k_items() {
         let mut d = db();
@@ -937,5 +1226,18 @@ mod tests {
         // Generous bounds for debug builds on CI; release is far below.
         assert!(first_ms < 100, "first page took {first_ms} ms");
         assert!(search_ms < 100, "search took {search_ms} ms");
+    }
+
+    #[test]
+    fn settings_stay_saved_when_the_purge_after_them_fails() {
+        let mut d = db();
+        d.ingest_text("old text", None, T0 - 31 * DAY_MS).unwrap();
+        d.conn
+            .execute_batch("CREATE TRIGGER stuck BEFORE DELETE ON items BEGIN SELECT RAISE(ABORT, 'stuck'); END")
+            .unwrap();
+        let wanted = Settings { paused: true, ..d.settings().clone() };
+        d.apply_settings(wanted, T0).unwrap();
+        assert!(d.settings().paused);
+        assert!(d.purge(T0).is_err(), "the trigger must make the purge fail");
     }
 }

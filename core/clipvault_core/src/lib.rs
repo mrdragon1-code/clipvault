@@ -5,4 +5,5 @@ pub mod filters;
 pub mod imaging;
 pub mod model;
 pub mod query;
+pub mod sensitive;
 pub mod settings;

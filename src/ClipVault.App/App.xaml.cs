@@ -1,8 +1,12 @@
-﻿using System.Security.Cryptography;
+﻿using System.Diagnostics;
+using System.Security.Cryptography;
 using ClipVault.Core;
+using ClipVault.Core.Localization;
 using ClipVault.Core.Platform;
 using ClipVault.Core.Security;
+using ClipVault.Core.Theming;
 using ClipVault.Core.Vault;
+using ClipVault.Core.ViewModels;
 using Microsoft.UI.Dispatching;
 using Microsoft.UI.Xaml;
 
@@ -19,16 +23,17 @@ public partial class App : Application
     private WinVHook? _winV;
     private RegisteredHotkey? _hotkey;
     private Hotkey _activeKey;
+    private string _activeShortcut = ""; // the stored text of the working shortcut
     private Timer? _purgeTimer;
     private PopupWindow? _popup;
     private SettingsWindow? _settingsWindow;
 
     public Vault Vault { get; private set; } = null!;
     public PasteService Paste { get; private set; } = null!;
-    public Settings Settings { get; private set; } = new();
-    /// <summary>Empty when the shortcut works; otherwise a short reason for the settings page.</summary>
-    public string ShortcutProblem { get; private set; } = "";
-    public event Action? SettingsChanged;
+    public SettingsStore Store { get; private set; } = null!;
+    public Settings Settings => Store.Current;
+    /// <summary>Null when the shortcut works.</summary>
+    public ShortcutIssue? ShortcutIssue { get; private set; }
 
     public App()
     {
@@ -52,18 +57,21 @@ public partial class App : Application
         {
             // Without this the process would stay alive with no UI and hold the single-instance mutex.
             DiagLog.Write("startup-failed-" + e.GetType().Name);
-            Core.Interop.Win32.MessageBoxW(0,
-                "ClipVault non riesce ad avviarsi. Prova a riavviare il PC; se succede ancora, reinstalla l'app. " +
-                "La tua cronologia cifrata resta dov'è.", "ClipVault", 0x10);
+            MessageBoxes.ShowError(Strings.StartupFailed);
             Exit();
         }
     }
 
     private void Start()
     {
+        AppLanguage.Use(""); // follows Windows until the saved choice can be read
         if (!OpenVault()) return;
+        Store = new SettingsStore(Vault, new ThreadPoolWorker());
+        Store.Changed += OnSettingsChanged;
+        AppLanguage.Use(Settings.Language);
+        ThemeService.Apply(Look.From(Settings));
 
-        _shell = new MessageThread(Program.ShellWindowClass, "ClipVault shell");
+        _shell = new MessageThread(AppPaths.Profile.ShellWindowClass, "ClipVault shell");
         _shell.Error += e => DiagLog.Write("shell-error-" + e.GetType().Name);
         _shell.AddHandler((msg, _, _) =>
         {
@@ -73,7 +81,6 @@ public partial class App : Application
             return 0;
         });
         Paste = new PasteService(_shell);
-        Settings = Vault.GetSettings();
 
         _monitor = new ClipboardMonitor(_shell, Vault) { Paused = Settings.Paused };
         _monitor.Diagnostic += DiagLog.Write;
@@ -87,8 +94,8 @@ public partial class App : Application
         ApplySystemSettings(Settings);
         ApplyShortcut(Settings.Hotkey);
 
-        // Retention: at start and then hourly; inserts enforce count and size limits immediately.
-        _purgeTimer = new Timer(_ => SafePurge(), null, TimeSpan.Zero, TimeSpan.FromHours(1));
+        // Expired items are already hidden from the list; this removes them. Inserts enforce the limits.
+        _purgeTimer = new Timer(_ => SafePurge(), null, TimeSpan.Zero, TimeSpan.FromMinutes(1));
 
         if (!Program.Background) ShowSettings();
     }
@@ -97,9 +104,21 @@ public partial class App : Application
     {
         try
         {
+#if SANDBOX
+            bool isNew = !File.Exists(AppPaths.Database);
+#endif
             byte[] key = KeyStore.LoadOrCreate(AppPaths.KeyFile);
             try { Vault = Vault.Open(AppPaths.Database, key); }
             finally { CryptographicOperations.ZeroMemory(key); }
+#if SANDBOX
+            // A test copy must not start collecting what is copied on this PC.
+            if (isNew)
+            {
+                var paused = Vault.GetSettings();
+                paused.Paused = true;
+                Vault.SetSettings(paused);
+            }
+#endif
             return true;
         }
         catch (Exception e) when (e is CryptographicException or VaultException { IsWrongKey: true })
@@ -127,7 +146,11 @@ public partial class App : Application
         catch (VaultException e) { DiagLog.Write($"purge-failed:{e.Code}"); }
     }
 
-    private string TrayTip() => Settings.Paused ? "ClipVault, cattura in pausa" : $"ClipVault, {Settings.Hotkey} per aprire";
+    private string TrayTip()
+    {
+        string name = AppPaths.Profile.ChangesWindows ? "ClipVault" : "ClipVault (sandbox)";
+        return Settings.Paused ? Strings.TrayTipPaused(name) : Strings.TrayTipOpen(name, Settings.Hotkey);
+    }
 
     private void OnTray(TrayCommand c)
     {
@@ -135,11 +158,7 @@ public partial class App : Application
         {
             case TrayCommand.Open: ShowPopup(); break;
             case TrayCommand.Settings: ShowSettings(); break;
-            case TrayCommand.TogglePause:
-                var s = Settings.Clone();
-                s.Paused = !s.Paused;
-                SaveSettings(s);
-                break;
+            case TrayCommand.TogglePause: _ = Store.UpdateAsync(s => s.Paused = !s.Paused); break;
             case TrayCommand.Exit: Shutdown(); break;
         }
     }
@@ -148,51 +167,76 @@ public partial class App : Application
 
     public void ShowSettings()
     {
-        if (_settingsWindow == null)
-        {
-            _settingsWindow = new SettingsWindow();
-            _settingsWindow.Closed += (_, _) => _settingsWindow = null;
-        }
+        _settingsWindow ??= NewSettingsWindow("general");
         _settingsWindow.Activate();
     }
 
-    /// <summary>Stores settings (Rust clamps them) and applies what lives on the Windows side.</summary>
-    public void SaveSettings(Settings s)
+    private SettingsWindow NewSettingsWindow(string section)
     {
-        var old = Settings;
-        Vault.SetSettings(s);
-        Settings = Vault.GetSettings();
-        if (_monitor != null) _monitor.Paused = Settings.Paused;
-        ApplySystemSettings(Settings);
-        if (old.Hotkey != Settings.Hotkey && !ApplyShortcut(Settings.Hotkey))
+        var window = new SettingsWindow(section);
+        window.Closed += (_, _) =>
+        {
+            if (_settingsWindow == window) _settingsWindow = null;
+        };
+        return window;
+    }
+
+    /// <summary>Accent, theme and row size reach only new windows, so the open ones are replaced.</summary>
+    private void RecreateWindows()
+    {
+        _popup?.CloseForExit();
+        _popup = new PopupWindow();
+        _popup.SetTheme(ThemeOf(Settings));
+        if (_settingsWindow is not { } old) return;
+        _settingsWindow = NewSettingsWindow(old.CurrentSection);
+        _settingsWindow.AppWindow.MoveAndResize(new(old.AppWindow.Position.X, old.AppWindow.Position.Y,
+            old.AppWindow.Size.Width, old.AppWindow.Size.Height));
+        _settingsWindow.Activate();
+        old.Close();
+    }
+
+    /// <summary>Applies what lives on the Windows side after every saved change.</summary>
+    private void OnSettingsChanged(Settings before, Settings now)
+    {
+        if (_monitor != null) _monitor.Paused = now.Paused;
+        ApplySystemSettings(now);
+        var look = Look.From(now);
+        if (look != Look.From(before))
+        {
+            ThemeService.Apply(look);
+            _ui.TryEnqueue(RecreateWindows); // not while the control that made the change is still busy
+        }
+        if (before.Hotkey != now.Hotkey && !ApplyShortcut(now.Hotkey) && (_winV != null || _hotkey != null))
         {
             // Keep settings truthful: the previous shortcut is the one still working.
-            var keep = Settings.Clone();
-            keep.Hotkey = old.Hotkey;
-            Vault.SetSettings(keep);
-            Settings = Vault.GetSettings();
+            string working = _activeShortcut;
+            _ = Store.UpdateAsync(s => { if (s.Hotkey == now.Hotkey) s.Hotkey = working; });
         }
         _tray?.SetTip(TrayTip());
-        SettingsChanged?.Invoke();
     }
 
     private void ApplySystemSettings(Settings s)
     {
         try
         {
-            string exe = Environment.ProcessPath!;
-            if (s.StartWithWindows != SystemIntegration.IsStartupEnabled(exe)) SystemIntegration.SetStartup(s.StartWithWindows, exe);
-            if (s.DisableWindowsHistory != SystemIntegration.IsWindowsHistoryDisabledByUs())
-                SystemIntegration.SetWindowsHistoryDisabled(s.DisableWindowsHistory);
+            if (AppPaths.Profile.ChangesWindows)
+            {
+                string exe = Environment.ProcessPath!;
+                if (s.StartWithWindows != SystemIntegration.IsStartupEnabled(exe)) SystemIntegration.SetStartup(s.StartWithWindows, exe);
+                if (s.DisableWindowsHistory != SystemIntegration.IsWindowsHistoryDisabledByUs())
+                    SystemIntegration.SetWindowsHistoryDisabled(s.DisableWindowsHistory);
+            }
         }
         catch (Exception e) when (e is UnauthorizedAccessException or IOException or System.Security.SecurityException)
         {
             DiagLog.Write("registry-failed-" + e.GetType().Name);
         }
-        var theme = s.Theme switch { "light" => ElementTheme.Light, "dark" => ElementTheme.Dark, _ => ElementTheme.Default };
-        _popup?.SetTheme(theme);
-        _settingsWindow?.SetTheme(theme);
+        _popup?.SetTheme(ThemeOf(s));
+        _settingsWindow?.SetTheme(ThemeOf(s));
     }
+
+    internal static ElementTheme ThemeOf(Settings s) =>
+        s.Theme switch { "light" => ElementTheme.Light, "dark" => ElementTheme.Dark, _ => ElementTheme.Default };
 
     /// <summary>
     /// Registers the new shortcut first and only then releases the old one, so a shortcut that another app
@@ -201,7 +245,13 @@ public partial class App : Application
     private bool ApplyShortcut(string text)
     {
         if (!Hotkey.TryParse(text, out var key)) key = Hotkey.Default;
-        if (key == _activeKey && (_winV != null || _hotkey != null)) return true; // nothing to change
+        // Win+V is taken with a keyboard hook; a test copy leaves it to the installed app.
+        if (key.IsWinV && !AppPaths.Profile.ChangesWindows) Hotkey.TryParse("Ctrl+Alt+Shift+V", out key);
+        if (key == _activeKey && (_winV != null || _hotkey != null))
+        {
+            _activeShortcut = text;
+            return true; // nothing to change
+        }
         bool hadOne = _winV != null || _hotkey != null;
         WinVHook? newHook = null;
         RegisteredHotkey? newHotkey = null;
@@ -223,11 +273,8 @@ public partial class App : Application
         }
         catch (Exception e)
         {
-            ShortcutProblem = key.IsWinV
-                ? "Windows non ha permesso di intercettare Win+V. Riprova o riavvia ClipVault."
-                : hadOne
-                    ? $"{key} è già usata da un'altra app. Resta attiva la scorciatoia precedente."
-                    : $"{key} è già usata da un'altra app. Scegline un'altra nelle impostazioni.";
+            ShortcutIssue = new(key.IsWinV ? ShortcutProblem.WinVBlocked
+                : hadOne ? ShortcutProblem.TakenKeptPrevious : ShortcutProblem.Taken, key);
             DiagLog.Write("shortcut-failed-" + e.GetType().Name);
             return false;
         }
@@ -245,8 +292,16 @@ public partial class App : Application
             _hotkey = newHotkey;
         }
         _activeKey = key;
-        ShortcutProblem = "";
+        _activeShortcut = text;
+        ShortcutIssue = null;
         return true;
+    }
+
+    /// <summary>Starts a new copy, which waits for this one to leave, then quits.</summary>
+    public void Restart()
+    {
+        Process.Start(new ProcessStartInfo(Environment.ProcessPath!, "--restart") { UseShellExecute = false });
+        Shutdown();
     }
 
     public void Shutdown()

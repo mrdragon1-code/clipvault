@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="TrayOpen" xml:space="preserve"><value>ClipVault を開く</value></data>
+  <data name="TrayPause" xml:space="preserve"><value>取り込みを一時停止</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>終了</value></data>
+  <data name="TrayTipPaused" xml:space="preserve"><value>{0}、取り込み一時停止中</value></data>
+  <data name="TrayTipOpen" xml:space="preserve"><value>{0}、{1} で開く</value></data>
+  <data name="StartupFailed" xml:space="preserve"><value>ClipVault を起動できません。PC を再起動してください。繰り返す場合はアプリを再インストールしてください。暗号化された履歴はそのまま残ります。</value></data>
+  <data name="RecoveryTitle" xml:space="preserve"><value>履歴を開けません</value></data>
+  <data name="RecoveryReason" xml:space="preserve"><value>この Windows アカウントの鍵では暗号化されたアーカイブを開けません。ファイルが別の PC やアカウントのものか、破損している場合に起こります。</value></data>
+  <data name="RecoveryOffer" xml:space="preserve"><value>空のアーカイブでやり直せます。現在のファイルは削除せず、.unreadable を付けて退避します。</value></data>
+  <data name="RecoveryReset" xml:space="preserve"><value>空のアーカイブで始める</value></data>
+  <data name="RecoveryExit" xml:space="preserve"><value>終了</value></data>
+  <data name="RecoveryMoveFailed" xml:space="preserve"><value>ファイルを移動できません。使用中の他のプログラムを閉じて、もう一度お試しください。</value></data>
+  <data name="RecoveryOpenFailed" xml:space="preserve"><value>新しいアーカイブを開けません。PC を再起動してもう一度お試しください。解決しない場合は ClipVault を再インストールしてください。</value></data>
+  <data name="ShortcutWinVBlocked" xml:space="preserve"><value>Windows が ClipVault に Win+V の使用を許可しませんでした。もう一度試すか、ClipVault を再起動してください。</value></data>
+  <data name="ShortcutTakenKeptPrevious" xml:space="preserve"><value>{0} は別のアプリが使用中です。以前のショートカットがそのまま有効です。</value></data>
+  <data name="ShortcutTaken" xml:space="preserve"><value>{0} は別のアプリが使用中です。設定で別のキーを選んでください。</value></data>
+  <data name="Settings" xml:space="preserve"><value>設定</value></data>
+  <data name="SearchPlaceholder" xml:space="preserve"><value>検索</value></data>
+  <data name="SearchName" xml:space="preserve"><value>クリップボード履歴を検索</value></data>
+  <data name="TabAll" xml:space="preserve"><value>すべて</value></data>
+  <data name="TabText" xml:space="preserve"><value>テキスト</value></data>
+  <data name="TabImages" xml:space="preserve"><value>画像</value></data>
+  <data name="TabVideos" xml:space="preserve"><value>動画</value></data>
+  <data name="TabFiles" xml:space="preserve"><value>ファイル</value></data>
+  <data name="TabNotes" xml:space="preserve"><value>メモ</value></data>
+  <data name="ListName" xml:space="preserve"><value>クリップボード履歴</value></data>
+  <data name="NoteTitleHeader" xml:space="preserve"><value>タイトル</value></data>
+  <data name="NoteBodyHeader" xml:space="preserve"><value>本文</value></data>
+  <data name="Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="SaveNote" xml:space="preserve"><value>メモを保存</value></data>
+  <data name="NewNote" xml:space="preserve"><value>新しいメモ</value></data>
+  <data name="NewNoteTip" xml:space="preserve"><value>新しいメモ (Ctrl+N)</value></data>
+  <data name="CreateNote" xml:space="preserve"><value>メモを作成</value></data>
+  <data name="KindText" xml:space="preserve"><value>テキスト</value></data>
+  <data name="KindLink" xml:space="preserve"><value>リンク</value></data>
+  <data name="KindImage" xml:space="preserve"><value>画像</value></data>
+  <data name="KindFile" xml:space="preserve"><value>ファイル</value></data>
+  <data name="KindFiles" xml:space="preserve"><value>ファイル {0} 件</value></data>
+  <data name="KindVideo" xml:space="preserve"><value>動画</value></data>
+  <data name="KindVideos" xml:space="preserve"><value>動画 {0} 件</value></data>
+  <data name="KindNote" xml:space="preserve"><value>メモ</value></data>
+  <data name="ImageSize" xml:space="preserve"><value>画像 {0} × {1}</value></data>
+  <data name="EmptyPreview" xml:space="preserve"><value>(空)</value></data>
+  <data name="ItemPinned" xml:space="preserve"><value>{0}: {1}、ピン留め済み</value></data>
+  <data name="PinnedMark" xml:space="preserve"><value>ピン留め済み</value></data>
+  <data name="TimeNow" xml:space="preserve"><value>たった今</value></data>
+  <data name="TimeMinutesAgo" xml:space="preserve"><value>{0} 分前</value></data>
+  <data name="TimeYesterday" xml:space="preserve"><value>昨日 {0}</value></data>
+  <data name="Expires" xml:space="preserve"><value>期限: {0}</value></data>
+  <data name="DurationDays" xml:space="preserve"><value>{0} 日</value></data>
+  <data name="DurationHours" xml:space="preserve"><value>{0} 時間</value></data>
+  <data name="DurationMinutes" xml:space="preserve"><value>{0} 分</value></data>
+  <data name="EmptySearchTitle" xml:space="preserve"><value>「{0}」の結果はありません</value></data>
+  <data name="EmptySearchHint" xml:space="preserve"><value>app:名前、type:image、today、yesterday、date:2026-11-28 で絞り込めます</value></data>
+  <data name="EmptyNotesTitle" xml:space="preserve"><value>メモはありません</value></data>
+  <data name="EmptyNotesHint" xml:space="preserve"><value>メモは削除するまで残ります</value></data>
+  <data name="EmptyTitle" xml:space="preserve"><value>表示する項目はありません</value></data>
+  <data name="EmptyPausedHint" xml:space="preserve"><value>取り込みは一時停止中です。通知領域のアイコンのメニューから再開してください</value></data>
+  <data name="EmptyHint" xml:space="preserve"><value>Ctrl+C で何かコピーすると、ここに表示されます</value></data>
+  <data name="CapturePaused" xml:space="preserve"><value>取り込み一時停止中</value></data>
+  <data name="ItemCount" xml:space="preserve"><value>項目: {0}</value></data>
+  <data name="HintPaste" xml:space="preserve"><value>貼り付け</value></data>
+  <data name="HintPlain" xml:space="preserve"><value>テキストのみ</value></data>
+  <data name="HintSave" xml:space="preserve"><value>保存</value></data>
+  <data name="HintCancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="Paste" xml:space="preserve"><value>貼り付け</value></data>
+  <data name="PastePlain" xml:space="preserve"><value>書式なしで貼り付け</value></data>
+  <data name="Pin" xml:space="preserve"><value>ピン留め</value></data>
+  <data name="Unpin" xml:space="preserve"><value>ピン留めを外す</value></data>
+  <data name="EditNote" xml:space="preserve"><value>メモを編集</value></data>
+  <data name="Delete" xml:space="preserve"><value>削除</value></data>
+  <data name="ExpiryMenu" xml:space="preserve"><value>有効期限</value></data>
+  <data name="ExpiryHour" xml:space="preserve"><value>1 時間後</value></data>
+  <data name="ExpiryDay" xml:space="preserve"><value>1 日後</value></data>
+  <data name="ExpiryWeek" xml:space="preserve"><value>7 日後</value></data>
+  <data name="ExpiryNever" xml:space="preserve"><value>無期限 (ピン留め)</value></data>
+  <data name="ExpiryDefault" xml:space="preserve"><value>共通ルール</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>その他の操作</value></data>
+  <data name="KeyEnter" xml:space="preserve"><value>Enter</value></data>
+  <data name="KeyShift" xml:space="preserve"><value>Shift</value></data>
+  <data name="KeyDelete" xml:space="preserve"><value>Del</value></data>
+  <data name="SettingsWindowTitle" xml:space="preserve"><value>ClipVault の設定</value></data>
+  <data name="NavGeneral" xml:space="preserve"><value>全般</value></data>
+  <data name="NavAppearance" xml:space="preserve"><value>外観</value></data>
+  <data name="NavCapture" xml:space="preserve"><value>取り込み</value></data>
+  <data name="NavPrivacy" xml:space="preserve"><value>プライバシー</value></data>
+  <data name="NavExpiry" xml:space="preserve"><value>有効期限</value></data>
+  <data name="NavData" xml:space="preserve"><value>データ</value></data>
+  <data name="NavAbout" xml:space="preserve"><value>バージョン情報</value></data>
+  <data name="StartWithWindows" xml:space="preserve"><value>Windows と一緒に起動</value></data>
+  <data name="DisableHistory" xml:space="preserve"><value>Windows のクリップボード履歴をオフにする</value></data>
+  <data name="DisableHistoryHint" xml:space="preserve"><value>履歴を二重に保存しないためです。この設定をオフにするかアンインストールすると元の値に戻ります。</value></data>
+  <data name="Shortcut" xml:space="preserve"><value>開くショートカット</value></data>
+  <data name="ShortcutHint" xml:space="preserve"><value>欄を選んでキーを押してください。Win+V は Windows のものを置き換えます。</value></data>
+  <data name="ShortcutRecording" xml:space="preserve"><value>キーを押してください。Esc で取り消します。</value></data>
+  <data name="ShortcutUseWinV" xml:space="preserve"><value>Win+V を使う</value></data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve"><value>Ctrl、Alt、Win のいずれかを英字、数字、F キーと組み合わせてください</value></data>
+  <data name="Language" xml:space="preserve"><value>言語</value></data>
+  <data name="LanguageHint" xml:space="preserve"><value>言語を変えるため ClipVault は再起動します</value></data>
+  <data name="FollowWindows" xml:space="preserve"><value>Windows と同じ</value></data>
+  <data name="Mode" xml:space="preserve"><value>モード</value></data>
+  <data name="ModeLight" xml:space="preserve"><value>ライト</value></data>
+  <data name="ModeDark" xml:space="preserve"><value>ダーク</value></data>
+  <data name="PauseCapture" xml:space="preserve"><value>取り込みを一時停止</value></data>
+  <data name="PauseCaptureHint" xml:space="preserve"><value>一時停止中はコピーした内容を保存しません</value></data>
+  <data name="SaveWhat" xml:space="preserve"><value>保存する内容</value></data>
+  <data name="TabLinks" xml:space="preserve"><value>リンク</value></data>
+  <data name="CaptureFilesHint" xml:space="preserve"><value>ファイル (パスのみ保持)</value></data>
+  <data name="CaptureVideosHint" xml:space="preserve"><value>動画 (パスのみ。プレビューは Windows が作成)</value></data>
+  <data name="MaxImage" xml:space="preserve"><value>画像の上限サイズ (MB)</value></data>
+  <data name="MaxImageHint" xml:space="preserve"><value>これより大きい画像は保存しません</value></data>
+  <data name="SecretData" xml:space="preserve"><value>保存しない機密データ</value></data>
+  <data name="SecretDataHint" xml:space="preserve"><value>一致する内容はすぐに破棄し、データベースには入りません。パスワードマネージャーが秘密と指定したコピーは常に除外します。</value></data>
+  <data name="FilterPasswords" xml:space="preserve"><value>パスワードらしき文字列</value></data>
+  <data name="FilterTokens" xml:space="preserve"><value>アクセストークン (JWT、Bearer)</value></data>
+  <data name="FilterApiKeys" xml:space="preserve"><value>API キーと秘密鍵</value></data>
+  <data name="FilterCards" xml:space="preserve"><value>カード番号</value></data>
+  <data name="FilterIbans" xml:space="preserve"><value>IBAN</value></data>
+  <data name="SensitiveApps" xml:space="preserve"><value>機密アプリを除外</value></data>
+  <data name="SensitiveAppsHint" xml:space="preserve"><value>これらのプログラムからのコピーは保存しません</value></data>
+  <data name="CategoryPasswordManagers" xml:space="preserve"><value>パスワードマネージャー</value></data>
+  <data name="CategoryAuthenticators" xml:space="preserve"><value>認証アプリ</value></data>
+  <data name="CategoryWallets" xml:space="preserve"><value>暗号資産ウォレット</value></data>
+  <data name="SensitiveLimits" xml:space="preserve"><value>ブラウザー拡張機能はブラウザー内 (chrome.exe など) で動くため認識できません。保存済みの項目は残ります。</value></data>
+  <data name="OtherApps" xml:space="preserve"><value>その他の除外アプリ</value></data>
+  <data name="OtherAppsHint" xml:space="preserve"><value>コピーを保存したくないプログラムを追加してください</value></data>
+  <data name="AppName" xml:space="preserve"><value>プログラム名</value></data>
+  <data name="AddApp" xml:space="preserve"><value>アプリを追加</value></data>
+  <data name="Remove" xml:space="preserve"><value>削除</value></data>
+  <data name="AppNameInvalid" xml:space="preserve"><value>プログラムのファイル名を入力してください (例: keepassxc.exe)</value></data>
+  <data name="ExpiryHint" xml:space="preserve"><value>日数は最後に使ってから数えます。ピン留めした項目とメモは対象外です。</value></data>
+  <data name="QuickNever" xml:space="preserve"><value>無期限</value></data>
+  <data name="Quick1" xml:space="preserve"><value>1 日</value></data>
+  <data name="Quick7" xml:space="preserve"><value>7 日</value></data>
+  <data name="Quick30" xml:space="preserve"><value>30 日</value></data>
+  <data name="Quick90" xml:space="preserve"><value>90 日</value></data>
+  <data name="Quick365" xml:space="preserve"><value>365 日</value></data>
+  <data name="QuickCustom" xml:space="preserve"><value>カスタム</value></data>
+  <data name="CustomDaysName" xml:space="preserve"><value>{0}: 日数</value></data>
+  <data name="Limits" xml:space="preserve"><value>上限</value></data>
+  <data name="MaxItems" xml:space="preserve"><value>最大項目数</value></data>
+  <data name="MaxSpace" xml:space="preserve"><value>最大容量 (MB)</value></data>
+  <data name="ZeroNoLimit" xml:space="preserve"><value>0 は無制限です</value></data>
+  <data name="SpaceInUse" xml:space="preserve"><value>使用状況</value></data>
+  <data name="UsedItems" xml:space="preserve"><value>項目</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>容量</value></data>
+  <data name="UsedOf" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="UsedUnlimited" xml:space="preserve"><value>{0}、上限なし</value></data>
+  <data name="Megabytes" xml:space="preserve"><value>{0} MB</value></data>
+  <data name="StricterTitle" xml:space="preserve"><value>新しいルールを適用しますか?</value></data>
+  <data name="StricterBody" xml:space="preserve"><value>すぐに削除される項目: {0}。元に戻せません。ピン留めした項目とメモは残ります。</value></data>
+  <data name="ApplyAndDelete" xml:space="preserve"><value>適用して削除</value></data>
+  <data name="DataSummary" xml:space="preserve"><value>保存した項目: {0} · {1}</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>履歴を消去</value></data>
+  <data name="ClearHistoryHint" xml:space="preserve"><value>ピン留めした項目とメモ以外をすべて削除します</value></data>
+  <data name="ClearHistoryTitle" xml:space="preserve"><value>履歴を消去しますか?</value></data>
+  <data name="ClearHistoryBody" xml:space="preserve"><value>ピン留めとメモを除くすべての項目を削除します。元に戻せません。</value></data>
+  <data name="ClearItems" xml:space="preserve"><value>すべての項目を削除</value></data>
+  <data name="ClearItemsHint" xml:space="preserve"><value>ピン留めとメモも削除します。設定は残ります。</value></data>
+  <data name="ClearItemsTitle" xml:space="preserve"><value>すべての項目を削除しますか?</value></data>
+  <data name="ClearItemsBody" xml:space="preserve"><value>ピン留めとメモを含むすべての項目を削除します。元に戻せません。</value></data>
+  <data name="AboutPrivacy" xml:space="preserve"><value>すべてはこの PC に暗号化して保存します。ClipVault はネットワークを使わず、データを送信しません。</value></data>
+  <data name="Version" xml:space="preserve"><value>バージョン {0}</value></data>
+  <data name="PresetGraphite" xml:space="preserve"><value>グラファイト</value></data>
+  <data name="PresetPaper" xml:space="preserve"><value>紙</value></data>
+  <data name="PresetInk" xml:space="preserve"><value>インク</value></data>
+  <data name="PresetForest" xml:space="preserve"><value>森</value></data>
+  <data name="PresetTerracotta" xml:space="preserve"><value>テラコッタ</value></data>
+  <data name="Theme" xml:space="preserve"><value>テーマ</value></data>
+  <data name="Accent" xml:space="preserve"><value>アクセントカラー</value></data>
+  <data name="AccentFromTheme" xml:space="preserve"><value>テーマの色</value></data>
+  <data name="AccentChoose" xml:space="preserve"><value>選択</value></data>
+  <data name="AccentApply" xml:space="preserve"><value>適用</value></data>
+  <data name="AccentReset" xml:space="preserve"><value>テーマの色に戻す</value></data>
+  <data name="Backdrop" xml:space="preserve"><value>背景</value></data>
+  <data name="BackdropAuto" xml:space="preserve"><value>自動</value></data>
+  <data name="BackdropMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackdropAcrylic" xml:space="preserve"><value>アクリル</value></data>
+  <data name="BackdropSolid" xml:space="preserve"><value>単色</value></data>
+  <data name="ListDensity" xml:space="preserve"><value>一覧</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>ゆったり</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>コンパクト</value></data>
+  <data name="Close" xml:space="preserve"><value>閉じる</value></data>
+  <data name="ResetAll" xml:space="preserve"><value>すべてのデータを削除</value></data>
+  <data name="ResetAllHint" xml:space="preserve"><value>履歴、メモ、設定、暗号鍵、診断ログをこの PC から消去します。ClipVault は初期状態で再起動します。</value></data>
+  <data name="ResetAllTitle" xml:space="preserve"><value>すべてのデータを削除しますか?</value></data>
+  <data name="ResetAllBody" xml:space="preserve"><value>ピン留めした項目とメモも消えます。元に戻せません。</value></data>
+  <data name="ResetAllCheck" xml:space="preserve"><value>何も復元できないことを理解しました</value></data>
+  <data name="ResetAllAction" xml:space="preserve"><value>削除して再起動</value></data>
+  <data name="ResetFailed" xml:space="preserve"><value>ClipVault はすべてのデータを消去できませんでした。フォルダーを使用中のプログラムを閉じて、もう一度起動してください。</value></data>
+</root>
